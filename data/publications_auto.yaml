@@ -45,7 +45,7 @@ items:
   journal: 'Frontiers in Plant Science 17: 1876304'
   doi: 10.3389/fpls.2026.1876304
   url: ''
-  citations: 4
+  citations: 3
   openalex: W7169581936
 - type: article
   year: 2026
@@ -333,7 +333,7 @@ items:
   journal: 'BMC Plant Biology 25(1): 554'
   doi: 10.1186/s12870-025-06588-6
   url: ''
-  citations: 19
+  citations: 20
   openalex: W4409871087
 - type: article
   year: 2025
@@ -369,7 +369,7 @@ items:
   journal: 'Crops 5(4): 41'
   doi: 10.3390/crops5040041
   url: ''
-  citations: 2
+  citations: 1
   openalex: W4412195985
 - type: article
   year: 2025
@@ -378,7 +378,7 @@ items:
   journal: 'Crops 5(5): 63'
   doi: 10.3390/crops5050063
   url: ''
-  citations: 18
+  citations: 15
   openalex: W4414287647
 - type: article
   year: 2025
@@ -396,7 +396,7 @@ items:
   journal: 'BMC Genomics 26(1): 802'
   doi: 10.1186/s12864-025-12024-8
   url: ''
-  citations: 7
+  citations: 9
   openalex: W4413936355
 - type: article
   year: 2025
@@ -414,7 +414,7 @@ items:
   journal: 'Genes 15(11): 1447'
   doi: 10.3390/genes15111447
   url: ''
-  citations: 9
+  citations: 8
   openalex: W4404248524
 - type: article
   year: 2024
@@ -486,7 +486,7 @@ items:
   journal: 'Plants 13(18): 2667'
   doi: 10.3390/plants13182667
   url: ''
-  citations: 9
+  citations: 8
   openalex: W4402747386
 - type: article
   year: 2024
@@ -531,7 +531,7 @@ items:
   journal: 'Agronomy 14(7): 1478'
   doi: 10.3390/agronomy14071478
   url: ''
-  citations: 11
+  citations: 10
   openalex: W4400409295
 - type: article
   year: 2024
@@ -585,7 +585,7 @@ items:
   journal: 'Agronomy 13(8): 2054'
   doi: 10.3390/agronomy13082054
   url: ''
-  citations: 9
+  citations: 8
   openalex: W4385490696
 - type: article
   year: 2023
@@ -612,7 +612,7 @@ items:
   journal: 'Plants 12(12): 2375'
   doi: 10.3390/plants12122375
   url: ''
-  citations: 36
+  citations: 37
   openalex: W4381433139
 - type: article
   year: 2023
@@ -621,7 +621,7 @@ items:
   journal: 'Agronomy 13(6): 1560'
   doi: 10.3390/agronomy13061560
   url: ''
-  citations: 22
+  citations: 21
   openalex: W4379648473
 - type: article
   year: 2023
@@ -657,7 +657,7 @@ items:
   journal: 'Plants 11(15): 1904'
   doi: 10.3390/plants11151904
   url: ''
-  citations: 13
+  citations: 15
   openalex: W4287149240
 - type: article
   year: 2022
@@ -675,7 +675,7 @@ items:
   journal: 'Agronomy 12(10): 2431'
   doi: 10.3390/agronomy12102431
   url: ''
-  citations: 19
+  citations: 18
   openalex: W4303579221
 - type: article
   year: 2021
@@ -702,7 +702,7 @@ items:
   journal: 'PeerJ 9: e11857'
   doi: 10.7717/peerj.11857
   url: ''
-  citations: 27
+  citations: 30
   openalex: W3183405503
 - type: article
   year: 2021
@@ -720,7 +720,7 @@ items:
   journal: 'Plants 10(10): 2025'
   doi: 10.3390/plants10102025
   url: ''
-  citations: 27
+  citations: 29
   openalex: W3203716752
 - type: article
   year: 2021
@@ -729,7 +729,7 @@ items:
   journal: 'PeerJ 9: e10733'
   doi: 10.7717/peerj.10733
   url: ''
-  citations: 44
+  citations: 46
   openalex: W3132071276
 - type: article
   year: 2020
@@ -783,7 +783,7 @@ items:
   journal: 'Vavilov Journal of Genetics and Breeding 24(6): 605–612'
   doi: 10.18699/vj20.654
   url: ''
-  citations: 32
+  citations: 33
   openalex: W3096811185
 - type: article
   year: 2020
@@ -810,7 +810,7 @@ items:
   journal: 'PLoS ONE 15(6): e0234863'
   doi: 10.1371/journal.pone.0234863
   url: ''
-  citations: 78
+  citations: 80
   openalex: W3037354310
 - type: article
   year: 2020
@@ -828,7 +828,7 @@ items:
   journal: 'PLoS ONE 15(10): e0240121'
   doi: 10.1371/journal.pone.0240121
   url: ''
-  citations: 21
+  citations: 22
   openalex: W3090878890
 - type: article
   year: 2019
@@ -837,7 +837,7 @@ items:
   journal: 'International Journal of Biology and Chemistry 12(1): 33–40'
   doi: 10.26577/ijbch-2019-1-i5
   url: ''
-  citations: 31
+  citations: 30
   openalex: W2990020442
 - type: article
   year: 2019
@@ -846,7 +846,7 @@ items:
   journal: 'PLoS ONE 14(8): e0221064'
   doi: 10.1371/journal.pone.0221064
   url: ''
-  citations: 83
+  citations: 80
   openalex: W2967320423
 - type: article
   year: 2019
@@ -864,7 +864,7 @@ items:
   journal: Pakistan Journal of Botany 52(3)
   doi: 10.30848/pjb2020-3(39)
   url: ''
-  citations: 4
+  citations: 5
   openalex: W3011531233
 - type: article
   year: 2019
@@ -873,7 +873,7 @@ items:
   journal: 'International Journal of Biology and Chemistry 12(1): 11–17'
   doi: 10.26577/ijbch-2019-i1-3
   url: ''
-  citations: 10
+  citations: 9
   openalex: W2984029591
 - type: article
   year: 2019
@@ -909,7 +909,7 @@ items:
   journal: 'PLoS ONE 13(10): e0205421'
   doi: 10.1371/journal.pone.0205421
   url: ''
-  citations: 71
+  citations: 70
   openalex: W2896466518
 - type: article
   year: 2018
@@ -922,7 +922,7 @@ items:
   openalex: W2899464373
 - type: article
   year: 2018
-  title: Phylogenetic Taxonomy of Artemisia L. Species from Kazakhstan Based on Matk Analyses
+  title: Phylogenetic Taxonomy of Artemisia L. Species from Kazakhstan Based on Mat k Analyses
   authors: '**Turuspekov Y.**, Genievskaya Y., Baibulatova A., Затыбеков А., Kotuhov Y., Ishmuratova M., Imanbayeva A.A., Абугалиева С.'
   journal: 'Proceedings of the Latvian Academy of Sciences Section B Natural Exact and Applied Sciences 72(1): 29–37'
   doi: 10.1515/prolas-2017-0068
@@ -945,7 +945,7 @@ items:
   journal: 'BMC Plant Biology 17(S1): 190'
   doi: 10.1186/s12870-017-1131-2
   url: ''
-  citations: 107
+  citations: 106
   openalex: W2770985158
 - type: article
   year: 2017
@@ -954,7 +954,7 @@ items:
   journal: 'BMC Plant Biology 17(S1): 179'
   doi: 10.1186/s12870-017-1125-0
   url: ''
-  citations: 81
+  citations: 82
   openalex: W2770077244
 - type: article
   year: 2017
@@ -981,7 +981,7 @@ items:
   journal: 'PLoS ONE 11(12): e0166894'
   doi: 10.1371/journal.pone.0166894
   url: ''
-  citations: 61
+  citations: 59
   openalex: W2559355749
 - type: article
   year: 2016
