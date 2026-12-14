@@ -69,7 +69,7 @@ items:
   year: 2026
   title: Genetic diversity of Allium atrosanguineum populations in Kazakhstan using simple sequence repeat markers
   authors: Ibraimov A., Yermagambetova M., Абугалиева С., **Turuspekov Y.**, Almerekova S.
-  journal: Journal of Asia-Pacific Biodiversity
+  journal: 'Journal of Asia-Pacific Biodiversity 19(4): 676–685'
   doi: 10.1016/j.japb.2026.03.009
   url: ''
   citations: 0
@@ -81,7 +81,7 @@ items:
   journal: 'Frontiers in Agronomy 8: 1839648'
   doi: 10.3389/fagro.2026.1839648
   url: ''
-  citations: 1
+  citations: 2
   openalex: W7202253379
 - type: article
   year: 2026
@@ -171,7 +171,7 @@ items:
   journal: 1(1)
   doi: 10.66273/3134-6359.2026.1.1.001
   url: ''
-  citations: 0
+  citations: 1
   openalex: W7134140246
 - type: article
   year: 2026
@@ -279,7 +279,7 @@ items:
   journal: 'Vavilov Journal of Genetics and Breeding 29(6): 883–895'
   doi: 10.18699/vjgb-25-95
   url: ''
-  citations: 4
+  citations: 3
   openalex: W4415027085
 - type: article
   year: 2025
@@ -324,7 +324,7 @@ items:
   journal: 'BMC Plant Biology 26(1): 42'
   doi: 10.1186/s12870-025-07749-3
   url: ''
-  citations: 2
+  citations: 3
   openalex: W4416932697
 - type: article
   year: 2025
@@ -333,7 +333,7 @@ items:
   journal: 'BMC Plant Biology 25(1): 554'
   doi: 10.1186/s12870-025-06588-6
   url: ''
-  citations: 20
+  citations: 21
   openalex: W4409871087
 - type: article
   year: 2025
@@ -378,7 +378,7 @@ items:
   journal: 'Crops 5(5): 63'
   doi: 10.3390/crops5050063
   url: ''
-  citations: 15
+  citations: 16
   openalex: W4414287647
 - type: article
   year: 2025
@@ -423,7 +423,7 @@ items:
   journal: 'Siberian Journal of Life Sciences and Agriculture 16(6): 313–338'
   doi: 10.12731/2658-6649-2024-16-6-995
   url: ''
-  citations: 3
+  citations: 2
   openalex: W4409851825
 - type: article
   year: 2024
@@ -441,7 +441,7 @@ items:
   journal: 'PLoS ONE 19(1): e0295550'
   doi: 10.1371/journal.pone.0295550
   url: ''
-  citations: 10
+  citations: 11
   openalex: W4391215523
 - type: article
   year: 2024
@@ -540,7 +540,7 @@ items:
   journal: 'PeerJ 12: e16735'
   doi: 10.7717/peerj.16735
   url: ''
-  citations: 20
+  citations: 19
   openalex: W4390748747
 - type: article
   year: 2024
@@ -558,7 +558,7 @@ items:
   journal: 'Acta Botanica Yunnanica 46(5): 600–610'
   doi: 10.1016/j.pld.2024.06.001
   url: ''
-  citations: 13
+  citations: 14
   openalex: W4399732054
 - type: article
   year: 2024
@@ -576,7 +576,7 @@ items:
   journal: 'Experimental biology 100(3): 56–68'
   doi: 10.26577/bb.2024.v100.i3.05
   url: ''
-  citations: 1
+  citations: 2
   openalex: W4403498102
 - type: article
   year: 2023
@@ -621,7 +621,7 @@ items:
   journal: 'Agronomy 13(6): 1560'
   doi: 10.3390/agronomy13061560
   url: ''
-  citations: 21
+  citations: 20
   openalex: W4379648473
 - type: article
   year: 2023
@@ -644,7 +644,7 @@ items:
 - type: article
   year: 2022
   title: Genetic Variation in Populations of Picea schrenkiana Fisch. et C.A. Mey. Based on Simple Sequence Repeat Markers
-  authors: Yermagambetova M., Almerekova S., Крекова Я.А., Абугалиева С., **Turuspekov Y.**
+  authors: Yermagambetova M., Almerekova S., Крекова Я., Абугалиева С., **Turuspekov Y.**
   journal: 'Moscow University Biological Sciences Bulletin 77(2): 76–83'
   doi: 10.3103/s0096392522020134
   url: ''
@@ -675,7 +675,7 @@ items:
   journal: 'Agronomy 12(10): 2431'
   doi: 10.3390/agronomy12102431
   url: ''
-  citations: 18
+  citations: 17
   openalex: W4303579221
 - type: article
   year: 2021
@@ -702,7 +702,7 @@ items:
   journal: 'PeerJ 9: e11857'
   doi: 10.7717/peerj.11857
   url: ''
-  citations: 30
+  citations: 29
   openalex: W3183405503
 - type: article
   year: 2021
@@ -720,7 +720,7 @@ items:
   journal: 'Plants 10(10): 2025'
   doi: 10.3390/plants10102025
   url: ''
-  citations: 29
+  citations: 30
   openalex: W3203716752
 - type: article
   year: 2021
@@ -801,7 +801,7 @@ items:
   journal: 'Agronomy 10(9): 1285'
   doi: 10.3390/agronomy10091285
   url: ''
-  citations: 43
+  citations: 44
   openalex: W3082589888
 - type: article
   year: 2020
@@ -810,7 +810,7 @@ items:
   journal: 'PLoS ONE 15(6): e0234863'
   doi: 10.1371/journal.pone.0234863
   url: ''
-  citations: 80
+  citations: 68
   openalex: W3037354310
 - type: article
   year: 2020
@@ -846,7 +846,7 @@ items:
   journal: 'PLoS ONE 14(8): e0221064'
   doi: 10.1371/journal.pone.0221064
   url: ''
-  citations: 80
+  citations: 81
   openalex: W2967320423
 - type: article
   year: 2019
@@ -873,13 +873,13 @@ items:
   journal: 'International Journal of Biology and Chemistry 12(1): 11–17'
   doi: 10.26577/ijbch-2019-i1-3
   url: ''
-  citations: 9
+  citations: 8
   openalex: W2984029591
 - type: article
   year: 2019
   title: Resistance of common wheat (Triticum aestivum L.) mapping population Pamyati Azieva × Paragon to leaf and stem rusts in conditions of South-East Kazakhstan
   authors: Genievskaya Y., Amalova A., Sarbayev A., Griffths S., Абугалиева С., **Turuspekov Y.**
-  journal: Eurasian Journal of Ecology 61(4)
+  journal: 'Eurasian Journal of Ecology 61(4): 14–23'
   doi: 10.26577/eje.2019.v61.i4.02
   url: ''
   citations: 3
@@ -909,7 +909,7 @@ items:
   journal: 'PLoS ONE 13(10): e0205421'
   doi: 10.1371/journal.pone.0205421
   url: ''
-  citations: 70
+  citations: 71
   openalex: W2896466518
 - type: article
   year: 2018
@@ -945,7 +945,7 @@ items:
   journal: 'BMC Plant Biology 17(S1): 190'
   doi: 10.1186/s12870-017-1131-2
   url: ''
-  citations: 106
+  citations: 105
   openalex: W2770985158
 - type: article
   year: 2017
@@ -954,7 +954,7 @@ items:
   journal: 'BMC Plant Biology 17(S1): 179'
   doi: 10.1186/s12870-017-1125-0
   url: ''
-  citations: 82
+  citations: 81
   openalex: W2770077244
 - type: article
   year: 2017
@@ -999,7 +999,7 @@ items:
   journal: 'BMC Plant Biology 16(S1): 6'
   doi: 10.1186/s12870-015-0686-z
   url: ''
-  citations: 86
+  citations: 87
   openalex: W2257330926
 - type: article
   year: 2016
