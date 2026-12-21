@@ -324,7 +324,7 @@ items:
   journal: 'BMC Plant Biology 26(1): 42'
   doi: 10.1186/s12870-025-07749-3
   url: ''
-  citations: 3
+  citations: 4
   openalex: W4416932697
 - type: article
   year: 2025
@@ -342,12 +342,12 @@ items:
   journal: 'Plants 14(11): 1728'
   doi: 10.3390/plants14111728
   url: ''
-  citations: 5
+  citations: 6
   openalex: W4411062840
 - type: article
   year: 2025
   title: Molecular phylogenetic analysis of six Ribes L. species from Kazakhstan based on DNA barcodes of nuclear and chloroplast genomes
-  authors: Almerekova S., Yermagambetova M., Sumbembayev A., Ivashchenko A., Imanbayeva A.A., **Turuspekov Y.**
+  authors: Almerekova S., Yermagambetova M., Sumbembayev A.A., Ivashchenko A., Imanbayeva A.A., **Turuspekov Y.**
   journal: 'Fundamental and Experimental Biology 11930(3): 138–147'
   doi: 10.31489/2025feb3/138-147
   url: ''
@@ -378,7 +378,7 @@ items:
   journal: 'Crops 5(5): 63'
   doi: 10.3390/crops5050063
   url: ''
-  citations: 16
+  citations: 17
   openalex: W4414287647
 - type: article
   year: 2025
@@ -396,7 +396,7 @@ items:
   journal: 'BMC Genomics 26(1): 802'
   doi: 10.1186/s12864-025-12024-8
   url: ''
-  citations: 9
+  citations: 11
   openalex: W4413936355
 - type: article
   year: 2025
@@ -464,7 +464,7 @@ items:
 - type: article
   year: 2024
   title: DNA BARCODING OF HIPPOPHAE RHAMNOIDES L. COLLECTED FROM NATURAL AND INTRODUCED POPULATIONS IN KAZAKHSTAN
-  authors: Almerekova S., Yermagambetova M., Sumbembayev A., Imanbayeva A.A., **Turuspekov Y.**
+  authors: Almerekova S., Yermagambetova M., Sumbembayev A.A., Imanbayeva A.A., **Turuspekov Y.**
   journal: 'Eurasian journal of applied biotechnology: 9–19'
   doi: 10.11134/btp.3.2024.2
   url: ''
@@ -558,7 +558,7 @@ items:
   journal: 'Acta Botanica Yunnanica 46(5): 600–610'
   doi: 10.1016/j.pld.2024.06.001
   url: ''
-  citations: 14
+  citations: 15
   openalex: W4399732054
 - type: article
   year: 2024
@@ -594,7 +594,7 @@ items:
   journal: 'Plants 12(16): 2961'
   doi: 10.3390/plants12162961
   url: ''
-  citations: 14
+  citations: 16
   openalex: W4385872601
 - type: article
   year: 2023
@@ -702,7 +702,7 @@ items:
   journal: 'PeerJ 9: e11857'
   doi: 10.7717/peerj.11857
   url: ''
-  citations: 29
+  citations: 30
   openalex: W3183405503
 - type: article
   year: 2021
@@ -904,6 +904,15 @@ items:
   openalex: W2946142458
 - type: article
   year: 2018
+  title: ANALYSIS OF RESISTANCE TO SEPTORIA GLYCINES IN SOYBEAN WORLD COLLECTION HARVESTED IN SOUTH-EASTERN KAZAKHSTAN
+  authors: Затыбеков А., Агибаев А., Didorenko S.V., Абугалиева С., **Туруспеков Е.**
+  journal: 'Izvestiâ Nacionalʹnoj akademii nauk Respubliki Kazahstan 47(5): 44–52'
+  doi: 10.32014/2018.2224-526x.6
+  url: ''
+  citations: 34
+  openalex: W2898485381
+- type: article
+  year: 2018
   title: Marker-trait associations in two-rowed spring barley accessions from Kazakhstan and the USA
   authors: Genievskaya Y., Almerekova S., Sariev B., Chudinov V., Тохетова Л., Sereda G., Ortaev A., Цыганков В.И., Blake T.K., Chao S., Sato K., Абугалиева С., **Turuspekov Y.**
   journal: 'PLoS ONE 13(10): e0205421'
@@ -945,7 +954,7 @@ items:
   journal: 'BMC Plant Biology 17(S1): 190'
   doi: 10.1186/s12870-017-1131-2
   url: ''
-  citations: 105
+  citations: 108
   openalex: W2770985158
 - type: article
   year: 2017
@@ -1013,7 +1022,7 @@ items:
 - type: article
   year: 2015
   title: Phylogenetic analysis of wheat cultivars in Kazakhstan based on the wheat 90 K single nucleotide polymorphism array
-  authors: '**Turuspekov Y.**, Plieske J., Ganal M.W., Akhunov E., Абугалиева С.'
+  authors: '**Turuspekov Y.**, Plieske J., Ganal M.W., Akhunov E.D., Абугалиева С.'
   journal: 'Plant Genetic Resources 15(1): 29–35'
   doi: 10.1017/s1479262115000325
   url: ''
