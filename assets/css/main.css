@@ -18,9 +18,6 @@
   --k3: #D9A62E;
   --k4: #5F86C0;
 
-  --logo-plant: #4E9A35;
-  --logo-lab: #1F5A3A;
-
   --sans: "Onest Variable", "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --wrap: 1240px;
@@ -46,8 +43,6 @@
     --k2: #7BC25E;
     --k3: #E2B44A;
     --k4: #7EA3DA;
-    --logo-plant: #7BC25E;
-    --logo-lab: #5DB386;
   }
 }
 
@@ -94,10 +89,15 @@ p { margin: 0 0 1em; }
 
 /* ───────── Логотип ───────── */
 .logo { display: block; height: 36px; width: auto; }
-.logo-plant { fill: var(--logo-plant); }
-.logo-molgen { fill: var(--ink); }
-.logo-lab { fill: var(--logo-lab); }
-.logo-sub { fill: var(--muted); }
+/* IPBB + колос; цвета колоса и названия меняются в тёмной теме */
+.logo { --lg-deep: #1F5A3A; --lg-name: #1F5A3A; --lg-leaf: #5BA53C; --lg-gold: #D9A62E; --lg-sub: #5B665F; }
+@media (prefers-color-scheme: dark) { .logo { --lg-deep: #4FB287; --lg-name: #E9F0EA; --lg-leaf: #8CCB6C; --lg-gold: #E2B44A; --lg-sub: #9EAEA4; } }
+.lg-deep { fill: var(--lg-deep); }
+.lg-stem { stroke: var(--lg-deep); }
+.lg-name, .lg-rule { fill: var(--lg-name); }
+.lg-leaf { fill: var(--lg-leaf); }
+.lg-gold { fill: var(--lg-gold); }
+.lg-sub { fill: var(--lg-sub); }
 
 /* ───────── Шапка ───────── */
 .site-header {
@@ -608,8 +608,10 @@ h2 { font-size: clamp(1.3rem, 2vw, 1.7rem); }
 h3 { font-size: 1.08rem; }
 
 .header-row { min-height: 64px; }
-.logo { height: 38px; }
-@media (max-width: 480px) { .logo { height: 32px; } }
+.logo { height: 46px; }
+.brand { flex: none; }
+@media (max-width: 480px) { .logo { height: 37px; } }
+@media (max-width: 359px) { .logo { height: 30px; } }
 .menu a { font-size: 0.9rem; padding: 7px 11px; }
 @media (max-width: 1260px) { .site-nav { top: 64px; } }
 
@@ -667,7 +669,7 @@ h3 { font-size: 1.08rem; }
 .block { margin-top: 40px; }
 
 .footer-panel { padding: clamp(24px, 3vw, 36px); border-radius: var(--r-md); }
-.footer-brand .logo { height: 40px; margin-bottom: 12px; }
+.footer-brand .logo { height: auto; width: 100%; max-width: 300px; margin-bottom: 12px; }
 .footer-grid p, .footer-links { font-size: 0.88rem; }
 
 /* ───────── Карта ───────── */
