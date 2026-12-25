@@ -1,6 +1,7 @@
 {{ define "main" }}
 {{ $lang := site.Language.Lang }}
-<section class="hero wrap">
+<section class="hero hero-cloud wrap">
+  <div>
   <p class="hero-institute">{{ site.Params.institute }}</p>
   <h1 class="hero-title">{{ site.Title }}</h1>
   {{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}
@@ -8,6 +9,13 @@
     {{ with site.GetPage "/research" }}<a class="btn" href="{{ .RelPermalink }}">{{ i18n "explore_research" }}</a>{{ end }}
     {{ with site.GetPage "/tools" }}<a class="btn btn-ghost" href="{{ .RelPermalink }}">CropPopStructure</a>{{ end }}
   </p>
+  </div>
+  {{/* Облако слов (assets/wordcloud/cloud.svg), подсветка при наведении — assets/js/word-cloud.js */}}
+  {{ with resources.Get "wordcloud/cloud.svg" }}
+  <div class="hero-words">{{ replace .Content "__LABEL__" (i18n "wc_label") | safeHTML }}</div>
+  {{ $js := resources.Get "js/word-cloud.js" | minify | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" defer></script>
+  {{ end }}
 </section>
 
 

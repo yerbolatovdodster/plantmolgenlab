@@ -1266,3 +1266,14 @@ h3 { font-size: 1.08rem; }
 @media (max-width: 900px) { .kzm-list { columns: 2; } }
 @media (max-width: 560px) { .kzm-list { columns: 1; } }
 .kzm-ob.is-home-ob { fill: #8DC27A; }
+
+/* ── Облако слов на главной ── */
+.hero-cloud { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 470px); gap: clamp(20px, 3vw, 40px); align-items: center; }
+.hero-words { margin-block: -52px -24px; }
+.wc { display: block; width: 100%; height: auto; overflow: visible; }
+.wc-w { pointer-events: none; }
+@media (prefers-color-scheme: dark) { .wc-w { filter: brightness(1.2); } }
+@media (max-width: 960px) {
+  .hero-cloud { grid-template-columns: minmax(0, 1fr); }
+  .hero-words { margin-block: 12px 0; max-width: 470px; }
+}
