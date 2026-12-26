@@ -27,6 +27,7 @@ items:
 
       Example: [taxonomy of *Allium* species from
       Kazakhstan](https://doi.org/10.1186/s12870-017-1194-0).
+    below: false
     scheme: barcoding
   - direction: wild-flora
     title_ru: Сравнительная геномика
@@ -64,6 +65,7 @@ items:
       species](https://doi.org/10.3390/ijms25147874), [twelve *Allium*
       species](https://doi.org/10.1038/s41598-026-58942-9).
     image: /images/Снимок экрана 2026-12-26 204806.png
+    below: false
     scheme: genomics
   - direction: wild-flora
     title_ru: Молекулярная филогенетика
@@ -99,7 +101,8 @@ items:
       species](https://doi.org/10.3389/fpls.2026.1860819), [incomplete lineage
       sorting and gene flow in
       *Allium*](https://doi.org/10.1186/s12870-026-09260-9).
-    image: /images/Снимок экрана 2026-12-26 222447.png
+    image: /images/allium_dated_tree_clean.svg
+    below: false
     scheme: phylogeny
   - direction: wild-flora
     title_ru: Популяционная генетика
@@ -167,4 +170,5 @@ items:
       Some samples also have ITS and *matK* DNA sequences, which links the
       botanical description to genetic data.
     image: /images/ДНК-баркодирование.jpg
+    below: false
     scheme: herbarium
