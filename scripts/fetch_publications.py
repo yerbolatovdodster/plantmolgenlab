@@ -90,6 +90,12 @@ def short_name(display_name):
     return f"{parts[-1]} {initials}"
 
 
+def name_key(name):
+    """'Turuspekov Y.K.' → 'turuspekov y' (фамилия и первая буква имени)"""
+    surname, _, initials = name.partition(" ")
+    return f"{surname} {initials[:1]}".lower()
+
+
 def format_authors(authorships, lab_orcids, lab_names=(), limit=15):
     names = []
     for a in authorships or []:
@@ -98,7 +104,7 @@ def format_authors(authorships, lab_orcids, lab_names=(), limit=15):
         if not name:
             continue
         # у части авторов в OpenAlex нет ORCID, поэтому сверяем и имя из карточки сотрудника
-        if clean_orcid(author.get("orcid")) in lab_orcids or name in lab_names:
+        if clean_orcid(author.get("orcid")) in lab_orcids or name_key(name) in lab_names:
             name = f"**{name}**"  # сотрудники лаборатории выделяются жирным
         names.append(name)
     if len(names) > limit:
@@ -180,7 +186,7 @@ def main(getter=http_get_json, out_path=OUT):
         print(f"{orcid}: {len(works)} работ в OpenAlex")
         works_by_orcid[orcid] = works
 
-    lab_names = {short_name(m.get("name_en")) for m in team.get("members", []) if clean_orcid(m.get("orcid")) and " " in (m.get("name_en") or "")}
+    lab_names = {name_key(short_name(m.get("name_en"))) for m in team.get("members", []) if clean_orcid(m.get("orcid")) and " " in (m.get("name_en") or "")}
     items = convert(works_by_orcid, lab_orcids, lab_names)
     header = (
         "# ФАЙЛ СОЗДАЁТСЯ АВТОМАТИЧЕСКИ (scripts/fetch_publications.py, раз в неделю).\n"
