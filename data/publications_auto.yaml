@@ -27,8 +27,26 @@ items:
   journal: 'International Journal of Molecular Sciences 27(13): 5680'
   doi: 10.3390/ijms27135680
   url: ''
-  citations: 0
+  citations: 1
   openalex: W7165732802
+- type: article
+  year: 2026
+  title: Complete chloroplast genome sequence data of Iris kuschakewiczii B.Fedtsch., an endemic species of the Northern Tien Shan mountains
+  authors: Alikhanova A., Almerekova S., **Turuspekov Y.**
+  journal: 'Data in Brief 65: 112563'
+  doi: 10.1016/j.dib.2026.112563
+  url: ''
+  citations: 2
+  openalex: W7128519965
+- type: article
+  year: 2026
+  title: Complete plastome data of rare Allium microdictyon, an edible and medicinally important wild onion from the Kazakhstan Altay
+  authors: Almerekova S., Ibraimov A., Yermagambetova M., Абугалиева С., **Turuspekov Y.**
+  journal: 'Data in Brief 67: 112928'
+  doi: 10.1016/j.dib.2026.112928
+  url: ''
+  citations: 0
+  openalex: W7163406131
 - type: article
   year: 2026
   title: DEVELOPMENT OF MUTANT FORMS OF AGRIOPHYLLUM SQUARROSUM (L.) MOQ. VIA EMS MUTAGENESIS FOR DOMESTICATION IN ARID ENVIRONMENTS
@@ -59,7 +77,7 @@ items:
 - type: article
   year: 2026
   title: 'FLUORESCENCE IMAGING CAPABILITIES IN SECONDARY LYMPHEDEMA FOLLOWING COMPREHENSIVE TREATMENT OF MALIGNANT NEOPLASMS: A CASE SERIES'
-  authors: Gazizova Y., Kairov U., Бегимбетова Д., Макишев А.К., **Turuspekov Y.**
+  authors: Gazizova Y., Kairov U.E., Begimbetova D.A., Макишев А.К., **Turuspekov Y.**
   journal: 'Eurasian journal of applied biotechnology: 372–380'
   doi: 10.11134/btp.3.2026.39
   url: ''
@@ -108,7 +126,7 @@ items:
   journal: 'Biomolecules 16(7): 950'
   doi: 10.3390/biom16070950
   url: ''
-  citations: 0
+  citations: 1
   openalex: W7166801455
 - type: article
   year: 2026
@@ -122,7 +140,7 @@ items:
 - type: article
   year: 2026
   title: Microsatellite-based genetic diversity evaluation of Zea mays L. accessions from different geographical origins
-  authors: Ibraimov A.I., Yermagambetova M., Махмаджанов С., Ortaev A., **Turuspekov Y.**
+  authors: Ibraimov A., Yermagambetova M., Махмаджанов С., Ortaev A., **Turuspekov Y.**
   journal: 'Fundamental and Experimental Biology 12331(3): 66–85'
   doi: 10.31489/2026feb3/66-85
   url: ''
@@ -243,7 +261,7 @@ items:
   journal: 'Genes 17(3): 261'
   doi: 10.3390/genes17030261
   url: ''
-  citations: 5
+  citations: 6
   openalex: W7131640354
 - type: article
   year: 2026
@@ -275,7 +293,7 @@ items:
 - type: article
   year: 2025
   title: 'Complete plastome sequences of Lonicera L. species: implications for phylogeny and comparative analysis'
-  authors: Almerekova S., Yermagambetova M., Yerbolatov D., Ishmuratova M., **Turuspekov Y.**
+  authors: Almerekova S., Yermagambetova M., Yerbolatov D., Ishmuratova M.Y., **Turuspekov Y.**
   journal: 'Vavilov Journal of Genetics and Breeding 29(6): 883–895'
   doi: 10.18699/vjgb-25-95
   url: ''
@@ -365,7 +383,7 @@ items:
 - type: article
   year: 2025
   title: SNP Effects on Yield and Agronomic Traits in an International Winter Wheat Collection Grown in Western Siberia
-  authors: Shamanin V.P., Шепелев С.С., Ковальчук А., Morgounov A.I., **Turuspekov Y.**, Pototskaya I.V.
+  authors: Shamanin V.P., Шепелев С.С., Kovalchuk A.M., Morgounov A.I., **Turuspekov Y.**, Pototskaya I.V.
   journal: 'Crops 5(4): 41'
   doi: 10.3390/crops5040041
   url: ''
@@ -378,7 +396,7 @@ items:
   journal: 'Crops 5(5): 63'
   doi: 10.3390/crops5050063
   url: ''
-  citations: 17
+  citations: 18
   openalex: W4414287647
 - type: article
   year: 2025
@@ -562,6 +580,15 @@ items:
   openalex: W4399732054
 - type: article
   year: 2024
+  title: SSR-BASED ASSESSMENT OF GENETIC DIVERSITY IN BARLEY COLLECTION FROM THE STATE COMMISSION FOR VARIETY TESTING OF AGRICULTURAL CROPS OF KAZAKHSTAN
+  authors: Genievskaya Y., Ажгалиев Т.Б., Абугалиева С., **Turuspekov Y.**
+  journal: 'Eurasian journal of applied biotechnology: 20–36'
+  doi: 10.11134/btp.3.2024.3
+  url: ''
+  citations: 2
+  openalex: W4402088009
+- type: article
+  year: 2024
   title: SSR-BASED ASSESSMENT OF GENETIC DIVERSITY IN TOMATO CULTIVARS AND LINES GROWN IN KAZAKHSTAN
   authors: Genievskaya Y., Jantassov S., Nurbayeva E., **Turuspekov Y.**
   journal: 'Eurasian journal of applied biotechnology: 3–15'
@@ -678,6 +705,24 @@ items:
   citations: 17
   openalex: W4303579221
 - type: article
+  year: 2022
+  title: Illumina sequencing data of the complete chloroplast genome of rare species Juniperus seravschanica (Cupressaceae) from Kazakhstan
+  authors: Yermagambetova M., Абугалиева С., **Turuspekov Y.**, Almerekova S.
+  journal: 'Data in Brief 46: 108866'
+  doi: 10.1016/j.dib.2022.108866
+  url: ''
+  citations: 13
+  openalex: W4313219747
+- type: article
+  year: 2022
+  title: The complete chloroplast genome sequencing data of Juniperus sabina L. (Cupressaceae Bartl.) from Kazakhstan
+  authors: Almerekova S., Yermagambetova M., Абугалиева С., **Turuspekov Y.**
+  journal: 'Data in Brief 45: 108644'
+  doi: 10.1016/j.dib.2022.108644
+  url: ''
+  citations: 4
+  openalex: W4298111643
+- type: article
   year: 2021
   title: Agronomic performance of common wheat nested association mapping (NAM) population in Kazakhstan
   authors: Amalova A., **Turuspekov Y.**
@@ -720,7 +765,7 @@ items:
   journal: 'Plants 10(10): 2025'
   doi: 10.3390/plants10102025
   url: ''
-  citations: 30
+  citations: 31
   openalex: W3203716752
 - type: article
   year: 2021
@@ -932,7 +977,7 @@ items:
 - type: article
   year: 2018
   title: Phylogenetic Taxonomy of Artemisia L. Species from Kazakhstan Based on Mat k Analyses
-  authors: '**Turuspekov Y.**, Genievskaya Y., Baibulatova A., Затыбеков А., Kotuhov Y., Ishmuratova M., Imanbayeva A.A., Абугалиева С.'
+  authors: '**Turuspekov Y.**, Genievskaya Y., Baibulatova A., Затыбеков А., Kotuhov Y., Ishmuratova M.Y., Imanbayeva A.A., Абугалиева С.'
   journal: 'Proceedings of the Latvian Academy of Sciences Section B Natural Exact and Applied Sciences 72(1): 29–37'
   doi: 10.1515/prolas-2017-0068
   url: ''
@@ -954,7 +999,7 @@ items:
   journal: 'BMC Plant Biology 17(S1): 190'
   doi: 10.1186/s12870-017-1131-2
   url: ''
-  citations: 108
+  citations: 109
   openalex: W2770985158
 - type: article
   year: 2017
