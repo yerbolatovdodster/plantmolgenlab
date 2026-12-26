@@ -140,6 +140,14 @@ def latin_names(works_by_orcid):
     return {k: max(sorted(c), key=c.get) for k, c in seen.items()}
 
 
+def cyr_key(name, surname_first=False):
+    """'Ерлан Туруспеков' → 'туруспеков е'"""
+    p = (name or "").lower().split()
+    if len(p) < 2:
+        return ""
+    return f"{p[0]} {p[1][0]}" if surname_first else f"{p[-1]} {p[0][0]}"
+
+
 def author_name(a, team_names, latin):
     """Имя автора всегда латиницей (в профилях OpenAlex часть имён записана кириллицей)."""
     author = a.get("author") or {}
@@ -152,6 +160,9 @@ def author_name(a, team_names, latin):
             return short_name(full)
     if not CYR.search(shown):
         return short_name(shown)
+    own = team_names.get(cyr_key(shown))             # второй профиль сотрудника без ORCID: 'Туруспеков Е.'
+    if own:
+        return short_name(own)
     return raw_to_short(a.get("raw_author_name")) or latin.get(author.get("id")) or short_name(translit(shown))
 
 
@@ -238,6 +249,7 @@ def main(getter=http_get_json, out_path=OUT):
         works_by_orcid[orcid] = works
 
     team_names = {clean_orcid(m.get("orcid")): m["name_en"] for m in team.get("members", []) if clean_orcid(m.get("orcid")) and m.get("name_en")}
+    team_names.update({cyr_key(m.get("name"), True): m["name_en"] for m in team.get("members", []) if clean_orcid(m.get("orcid")) and m.get("name_en")})
     items = convert(works_by_orcid, team_names)
     header = (
         "# ФАЙЛ СОЗДАЁТСЯ АВТОМАТИЧЕСКИ (scripts/fetch_publications.py, раз в неделю).\n"
