@@ -77,7 +77,7 @@ items:
 - type: article
   year: 2026
   title: DEVELOPMENT OF THE CROPPOPSTRUCTURE GENOMIC PLATFORM FOR GENETIC DIVERSITY ANALYSIS AND SUPPORT OF BREEDING DECISIONS
-  authors: '**Yerbolatov D.**, **Amalova A.**, Yuliya G., Turuspekov Y.K.'
+  authors: '**Yerbolatov D.**, **Amalova A.**, Yuliya G., **Turuspekov Y.K.**'
   journal: 'Eurasian journal of applied biotechnology: 25–32'
   doi: 10.11134/btp.4.2026.3
   url: ''
@@ -140,7 +140,7 @@ items:
 - type: article
   year: 2026
   title: 'Genetic resistance to major fungal diseases of barley in Kazakhstan: advances, challenges, and breeding perspectives'
-  authors: '**Genievskaya Y.**, Turuspekov Y.K.'
+  authors: '**Genievskaya Y.**, **Turuspekov Y.K.**'
   journal: 'Eurasian Agrotechnical Journal: 28–45'
   doi: 10.51452/eaj.2026.2(130).2208
   url: ''
@@ -599,7 +599,7 @@ items:
 - type: article
   year: 2024
   title: GENETIC DIVERSITY AND POPULATION STRUCTURE OF JUNIPERUS SERAVSCHANICA KOM. IN CENTRAL ASIA REVEALED BY MICROSATELLITE MARKERS
-  authors: '**Yermagambetova M.**, **Almerekova S.**, **Абугалиева С.**, Turginov O.T., Sultangaziev O., Turuspekov Y.K.'
+  authors: '**Yermagambetova M.**, **Almerekova S.**, **Абугалиева С.**, Turginov O.T., Sultangaziev O., **Turuspekov Y.K.**'
   journal: Eurasian journal of applied biotechnology
   doi: 10.11134/symposium.10
   url: ''
@@ -1247,7 +1247,7 @@ items:
 - type: article
   year: 2018
   title: GWAS of a soybean breeding collection from South East and South Kazakhstan for resistance to fungal diseases
-  authors: '**Затыбеков А.**, **Абугалиева С.**, Didorenko S.V., Rsaliyev A., Turuspekov Y.K.'
+  authors: '**Затыбеков А.**, **Абугалиева С.**, Didorenko S.V., Rsaliyev A., **Turuspekov Y.K.**'
   journal: 'Vavilov Journal of Genetics and Breeding 22(5): 536–543'
   doi: 10.18699/vj18.392
   url: ''
@@ -1301,7 +1301,7 @@ items:
 - type: article
   year: 2018
   title: Оценка генетического разнообразия сортов твердой пшеницы (Triticum durum Desf.) с использованием микросателлитных маркеров
-  authors: '**Anuarbek S.**, **Абугалиева С.**, Turuspekov Y.K.'
+  authors: '**Anuarbek S.**, **Абугалиева С.**, **Turuspekov Y.K.**'
   journal: 'Experimental biology 74(1): 88–98'
   doi: 10.26577/eb-2018-1-1318
   url: ''
@@ -1427,7 +1427,7 @@ items:
 - type: article
   year: 2016
   title: Генотипирование мировой коллекции овса с использованием микросателлитных маркеров
-  authors: Ashimova A.N., Yermekbayev K., Turuspekov Y.K., **Абугалиева С.**
+  authors: Ashimova A.N., Yermekbayev K., **Turuspekov Y.K.**, **Абугалиева С.**
   journal: '66(1): 134–143'
   doi: ''
   url: https://bb.kaznu.kz/index.php/biology/article/download/1168/1109
@@ -1445,7 +1445,7 @@ items:
 - type: article
   year: 2016
   title: Фенотипирование сортов яровой мягкой пшеницы Казахстана по показателям качества зерна
-  authors: Абугалиева А.И., **Абугалиева С.**, Chudinov V., Turuspekov Y.K.
+  authors: Абугалиева А.И., **Абугалиева С.**, Chudinov V., **Turuspekov Y.K.**
   journal: '67(2): 34–49'
   doi: ''
   url: https://bb.kaznu.kz/index.php/biology/article/download/1180/1121
@@ -1481,7 +1481,7 @@ items:
 - type: article
   year: 2015
   title: ПОИСК ДНК-МАРКЕРОВ УСТОЙЧИВОСТИ ЯЧМЕНЯ К СТЕБЛЕВОЙ РЖАВЧИНЕ / АРПАНЫҢ САБАҚТЫҢ ТАТЫНА ТӨЗІМДІЛІГІНІҢ ДНҚ-МАРКЕРЛЕРІН ІЗДЕУ
-  authors: Turuspekov Y.K., Rsaliyev S., Rsaliev A.S., Yermekbayev K., **Абугалиева С.**
+  authors: '**Turuspekov Y.K.**, Rsaliyev S., Rsaliev A.S., Yermekbayev K., **Абугалиева С.**'
   journal: '65(3): 162–169'
   doi: ''
   url: https://bb.kaznu.kz/index.php/biology/article/download/1112/1063
@@ -1517,7 +1517,7 @@ items:
 - type: article
   year: 2014
   title: Variability of nucleotide and amino acid sequences of hordoindoline genes in collection of spring barley from Kazakhstan
-  authors: Volkova L., **Абугалиева С.**, Turuspekov Y.K.
+  authors: Volkova L., **Абугалиева С.**, **Turuspekov Y.K.**
   journal: 'Biotechnology Theory and practice: 48–58'
   doi: 10.11134/btp.2.2014.7
   url: ''
