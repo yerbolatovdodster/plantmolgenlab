@@ -5,7 +5,7 @@ items:
 - type: article
   year: 2026
   title: Assessing Diversity of Russian Durum Wheat Cultivars and Breeding Germplasm for Grain Heavy Metal Content Using GWAS
-  authors: Леонова И.Н., Kiseleva A.A., Mal’chikov P.N., **Абугалиева С.**, Vinichenko N.A., Kelbin V.N.
+  authors: Леонова И.Н., Kiseleva A.A., Mal’chikov P.N., Абугалиева С., Vinichenko N.A., Kelbin V.N.
   journal: 'International Journal of Molecular Sciences 27(23): 10696'
   doi: 10.3390/ijms272310696
   url: ''
@@ -14,7 +14,7 @@ items:
 - type: article
   year: 2026
   title: ASSESSMENT OF GENETIC DIVERSITY AND POPULATION STRUCTURE OF IRIS KOLPAKOWSKIANA REGEL FROM KAZAKHSTAN USING MICROSATELLITE MARKERS
-  authors: '**Yermagambetova M.**, **Абугалиева С.**, **Turuspekov Y.**, **Almerekova S.**'
+  authors: Yermagambetova M., Абугалиева С., Turuspekov Y., Almerekova S.
   journal: 'Eurasian journal of applied biotechnology: 94–104'
   doi: 10.11134/btp.2.2026.10
   url: ''
@@ -23,7 +23,7 @@ items:
 - type: article
   year: 2026
   title: Characterization and comparative analysis of the complete chloroplast genomes of twelve Allium species from Kazakhstan
-  authors: '**Yermagambetova M.**, **Almerekova S.**, **Ibraimov A.**, Osmonali B., **Turuspekov Y.**, **Abugalieva S.**'
+  authors: Yermagambetova M., Almerekova S., Ibraimov A., Osmonali B., Turuspekov Y., Abugalieva S.
   journal: 'Scientific Reports 16(1): 28312'
   doi: 10.1038/s41598-026-58942-9
   url: ''
@@ -32,7 +32,7 @@ items:
 - type: article
   year: 2026
   title: Chloroplast Genome Characterization, Comparative Analysis, and Phylogenetic Insights into Five Aegilops Species
-  authors: '**Almerekova S.**, **Yermagambetova M.**, Turemuratova S., **Anuarbek S.**, Yessimbekova M., Sakuma S., **Turuspekov Y.**'
+  authors: Almerekova S., Yermagambetova M., Turemuratova S., Anuarbek S., Yessimbekova M., Sakuma S., Turuspekov Y.
   journal: 'International Journal of Molecular Sciences 27(13): 5680'
   doi: 10.3390/ijms27135680
   url: ''
@@ -41,7 +41,7 @@ items:
 - type: article
   year: 2026
   title: Complete chloroplast genome sequence data of Iris kuschakewiczii B.Fedtsch., an endemic species of the Northern Tien Shan mountains
-  authors: Alikhanova A., **Almerekova S.**, **Turuspekov Y.**
+  authors: Alikhanova A., Almerekova S., Turuspekov Y.
   journal: 'Data in Brief 65: 112563'
   doi: 10.1016/j.dib.2026.112563
   url: ''
@@ -50,7 +50,7 @@ items:
 - type: article
   year: 2026
   title: Complete plastome data of rare Allium microdictyon, an edible and medicinally important wild onion from the Kazakhstan Altay
-  authors: '**Almerekova S.**, **Ibraimov A.**, **Yermagambetova M.**, **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Almerekova S., Ibraimov A., Yermagambetova M., Абугалиева С., Turuspekov Y.
   journal: 'Data in Brief 67: 112928'
   doi: 10.1016/j.dib.2026.112928
   url: ''
@@ -59,7 +59,7 @@ items:
 - type: article
   year: 2026
   title: Current and Future Distributions of Allium karataviense and A. turkestanicum in Central Asia Using MaxEnt Modeling
-  authors: '**Ibraimov A.**, Alikhanova A., **Абугалиева С.**, **Almerekova S.**'
+  authors: Ibraimov A., Alikhanova A., Абугалиева С., Almerekova S.
   journal: 'Ecology and Evolution 16(9): e74315'
   doi: 10.1002/ece3.74315
   url: ''
@@ -68,7 +68,7 @@ items:
 - type: article
   year: 2026
   title: DEVELOPMENT OF MUTANT FORMS OF AGRIOPHYLLUM SQUARROSUM (L.) MOQ. VIA EMS MUTAGENESIS FOR DOMESTICATION IN ARID ENVIRONMENTS
-  authors: '**Genievskaya Y.**, **Абугалиева С.**, **Turuspekov Y.**, **Затыбеков А.**'
+  authors: Genievskaya Y., Абугалиева С., Turuspekov Y., Затыбеков А.
   journal: 'Vestnik of M Kozybayev North Kazakhstan University: 35–44'
   doi: 10.54596/2958-0048-2026-3-35-44
   url: ''
@@ -77,7 +77,7 @@ items:
 - type: article
   year: 2026
   title: DEVELOPMENT OF THE CROPPOPSTRUCTURE GENOMIC PLATFORM FOR GENETIC DIVERSITY ANALYSIS AND SUPPORT OF BREEDING DECISIONS
-  authors: '**Yerbolatov D.**, **Amalova A.**, Yuliya G., **Turuspekov Y.K.**'
+  authors: Yerbolatov D., Amalova A., Yuliya G., Turuspekov Y.K.
   journal: 'Eurasian journal of applied biotechnology: 25–32'
   doi: 10.11134/btp.4.2026.3
   url: ''
@@ -86,7 +86,7 @@ items:
 - type: article
   year: 2026
   title: 'Endemic species Allium kujukense Vved. in Kazakhstan: distribution, history, and prospects for study'
-  authors: Ivashchenko A., **Yermagambetova M.**
+  authors: Ivashchenko A., Yermagambetova M.
   journal: 'Fundamental and Experimental Biology 12231(2): 105–117'
   doi: 10.31489/2026feb2/105-117
   url: ''
@@ -95,7 +95,7 @@ items:
 - type: article
   year: 2026
   title: 'Establishment of the first speed breeding facility in Central Asia: development of an accessible bread wheat (Triticum aestivum L.) protocol for resource-limited research institutions'
-  authors: Yermekbayev K., Abduakassov A., Shoken M., Sartbayeva Z., Baimyrzayev K., Bauyrzhan M., **Абугалиева С.**, **Turuspekov Y.**, Mahmood Z.
+  authors: Yermekbayev K., Abduakassov A., Shoken M., Sartbayeva Z., Baimyrzayev K., Bauyrzhan M., Абугалиева С., Turuspekov Y., Mahmood Z.
   journal: 'Frontiers in Plant Science 17: 1876304'
   doi: 10.3389/fpls.2026.1876304
   url: ''
@@ -104,7 +104,7 @@ items:
 - type: article
   year: 2026
   title: Exploratory SSR-Based Assessment of Genetic Diversity and Differentiation Among Four Wild Almond Populations in Kazakhstan
-  authors: Orazov A., Samarkhanov T., Myrzagaliyeva A., **Yermagambetova M.**, Kauanov S., **Turuspekov Y.**, Irsaliyev S., Tustubayeva S., Turalin B.
+  authors: Orazov A., Samarkhanov T., Myrzagaliyeva A., Yermagambetova M., Kauanov S., Turuspekov Y., Irsaliyev S., Tustubayeva S., Turalin B.
   journal: 'International Journal of Plant Biology 17(8): 67'
   doi: 10.3390/ijpb17080067
   url: ''
@@ -113,7 +113,7 @@ items:
 - type: article
   year: 2026
   title: 'FLUORESCENCE IMAGING CAPABILITIES IN SECONDARY LYMPHEDEMA FOLLOWING COMPREHENSIVE TREATMENT OF MALIGNANT NEOPLASMS: A CASE SERIES'
-  authors: Gazizova Y., Kairov U.E., Begimbetova D.A., Макишев А.К., **Turuspekov Y.**
+  authors: Gazizova Y., Kairov U.E., Begimbetova D.A., Макишев А.К., Turuspekov Y.
   journal: 'Eurasian journal of applied biotechnology: 372–380'
   doi: 10.11134/btp.3.2026.39
   url: ''
@@ -122,7 +122,7 @@ items:
 - type: article
   year: 2026
   title: Genetic Diversity and Population Structure of a Cucumber (Cucumis sativus L.) Breeding Collection from Kazakhstan Revealed by SSR Markers
-  authors: '**Yermagambetova M.**, Kruglikova V., **Genievskaya Y.**, Jantassov S., Нусупова А., **Абугалиева С.**, **Затыбеков А.**'
+  authors: Yermagambetova M., Kruglikova V., Genievskaya Y., Jantassov S., Нусупова А., Абугалиева С., Затыбеков А.
   journal: 'Diversity 18(9): 535'
   doi: 10.3390/d18090535
   url: ''
@@ -131,7 +131,7 @@ items:
 - type: article
   year: 2026
   title: Genetic diversity of Allium atrosanguineum populations in Kazakhstan using simple sequence repeat markers
-  authors: '**Ibraimov A.**, **Yermagambetova M.**, **Абугалиева С.**, **Turuspekov Y.**, **Almerekova S.**'
+  authors: Ibraimov A., Yermagambetova M., Абугалиева С., Turuspekov Y., Almerekova S.
   journal: 'Journal of Asia-Pacific Biodiversity 19(4): 676–685'
   doi: 10.1016/j.japb.2026.03.009
   url: ''
@@ -140,7 +140,7 @@ items:
 - type: article
   year: 2026
   title: 'Genetic resistance to major fungal diseases of barley in Kazakhstan: advances, challenges, and breeding perspectives'
-  authors: '**Genievskaya Y.**, **Turuspekov Y.K.**'
+  authors: Genievskaya Y., Turuspekov Y.K.
   journal: 'Eurasian Agrotechnical Journal: 28–45'
   doi: 10.51452/eaj.2026.2(130).2208
   url: ''
@@ -149,7 +149,7 @@ items:
 - type: article
   year: 2026
   title: Genome-wide association mapping and functional annotation of loci conferring resistance to Pyrenophora teres f. teres in barley
-  authors: '**Genievskaya Y.**, Maulenbay A., **Затыбеков А.**, **Turuspekov Y.**'
+  authors: Genievskaya Y., Maulenbay A., Затыбеков А., Turuspekov Y.
   journal: 'Frontiers in Agronomy 8: 1839648'
   doi: 10.3389/fagro.2026.1839648
   url: ''
@@ -158,7 +158,7 @@ items:
 - type: article
   year: 2026
   title: Genome-Wide Characterization of Genetic Diversity and Population Structure in a Kazakhstani Two-Row Spring Barley Breeding Panel
-  authors: '**Genievskaya Y.**, Chudinov V., Sereda G., Тохетова Л., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Genievskaya Y., Chudinov V., Sereda G., Тохетова Л., Абугалиева С., Turuspekov Y.
   journal: 'International Journal of Molecular Sciences 27(16): 7466'
   doi: 10.3390/ijms27167466
   url: ''
@@ -167,7 +167,7 @@ items:
 - type: article
   year: 2026
   title: 'GWAS-Derived Marker–Trait Associations and KASP Marker Development for Barley Breeding in Kazakhstan: Achievements, Limitations, and Future Prospects'
-  authors: '**Almerekova S.**, **Genievskaya Y.**, **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Almerekova S., Genievskaya Y., Абугалиева С., Turuspekov Y.
   journal: 'Crops 6(5): 89'
   doi: 10.3390/crops6050089
   url: ''
@@ -176,7 +176,7 @@ items:
 - type: article
   year: 2026
   title: 'Integrated Analysis of Fatty Acids and Phenolic Compounds in Agriophyllum squarrosum (L.) Moq.: A Promising Desert Crop for Functional Foods and Sustainable Health'
-  authors: '**Genievskaya Y.**, Almukhamed M., Zhao P., **Абугалиева С.**, **Turuspekov Y.**, **Затыбеков А.**'
+  authors: Genievskaya Y., Almukhamed M., Zhao P., Абугалиева С., Turuspekov Y., Затыбеков А.
   journal: 'Biomolecules 16(7): 950'
   doi: 10.3390/biom16070950
   url: ''
@@ -185,7 +185,7 @@ items:
 - type: article
   year: 2026
   title: Integrated Breeding Approaches for Ascochyta Blight Resistance in Chickpea
-  authors: Akan K., Sarı D., Sari H., Eker T., Toker P., Ешенгалиева А., **Затыбеков А.**, **Turuspekov Y.**, Tar’an B., Toker C.
+  authors: Akan K., Sarı D., Sari H., Eker T., Toker P., Ешенгалиева А., Затыбеков А., Turuspekov Y., Tar’an B., Toker C.
   journal: 'International Journal of Molecular Sciences 27(15): 7006'
   doi: 10.3390/ijms27157006
   url: ''
@@ -194,7 +194,7 @@ items:
 - type: article
   year: 2026
   title: Machine Learning-Guided Stress Atlases Reveal Co-Expression Rewiring and Divergent Cellular Deployment of Abiotic Stress Programs in Rice and Wheat
-  authors: Wang Z., Ge Z., Chao H., **Затыбеков А.**, He Q., Zheng X., Wang Y., Zhang S., Zhao Z., Yao R., Иванисенко В.А., Feng C., Chen M.
+  authors: Wang Z., Ge Z., Chao H., Затыбеков А., He Q., Zheng X., Wang Y., Zhang S., Zhao Z., Yao R., Иванисенко В.А., Feng C., Chen M.
   journal: 'International Journal of Molecular Sciences 27(15): 7005'
   doi: 10.3390/ijms27157005
   url: ''
@@ -203,7 +203,7 @@ items:
 - type: article
   year: 2026
   title: Microsatellite-based genetic diversity evaluation of Zea mays L. accessions from different geographical origins
-  authors: '**Ibraimov A.**, **Yermagambetova M.**, Махмаджанов С., Ortaev A., **Turuspekov Y.**'
+  authors: Ibraimov A., Yermagambetova M., Махмаджанов С., Ortaev A., Turuspekov Y.
   journal: 'Fundamental and Experimental Biology 12331(3): 66–85'
   doi: 10.31489/2026feb3/66-85
   url: ''
@@ -212,7 +212,7 @@ items:
 - type: article
   year: 2026
   title: Morphometric and Biochemical Variation in Seeds of Agriophyllum squarrosum (L.) Moq. Across Kazakhstan and Their Implications for Nutritional Quality and Breeding
-  authors: '**Genievskaya Y.**, Almukhamed M., Yespanov A., Zhao P., **Абугалиева С.**, **Turuspekov Y.**, **Затыбеков А.**'
+  authors: Genievskaya Y., Almukhamed M., Yespanov A., Zhao P., Абугалиева С., Turuspekov Y., Затыбеков А.
   journal: 'Plants 15(13): 1937'
   doi: 10.3390/plants15131937
   url: ''
@@ -221,7 +221,7 @@ items:
 - type: article
   year: 2026
   title: Multi-Environment GWAS Identifies Germplasm and Genomic Resources for Breeding Pre-Harvest Sprouting-Resistant Spring Wheat in Kazakhstan
-  authors: '**Amalova A.**, **Genievskaya Y.**, Chudinov V., **Turuspekov Y.**'
+  authors: Amalova A., Genievskaya Y., Chudinov V., Turuspekov Y.
   journal: 'Agriculture 16(19): 2095'
   doi: 10.3390/agriculture16192095
   url: ''
@@ -230,7 +230,7 @@ items:
 - type: article
   year: 2026
   title: Multi-Location Evaluation of GWAS-Derived PACE Markers for Yield-Related Traits in Spring Barley
-  authors: '**Genievskaya Y.**, Chudinov V., Savin T., Gulin A., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Genievskaya Y., Chudinov V., Savin T., Gulin A., Абугалиева С., Turuspekov Y.
   journal: 'Agriculture 16(19): 2053'
   doi: 10.3390/agriculture16192053
   url: ''
@@ -239,7 +239,7 @@ items:
 - type: article
   year: 2026
   title: Multi-Season Multi-Model GWAS Prioritizes Stable Genomic Loci and Candidate Genes for Six Agronomic Traits in Soybean Under Conditions in Southeastern Kazakhstan
-  authors: '**Затыбеков А.**, **Genievskaya Y.**, Fang C., Wang Z., Didorenko S.V., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Затыбеков А., Genievskaya Y., Fang C., Wang Z., Didorenko S.V., Абугалиева С., Turuspekov Y.
   journal: 'Plants 15(18): 2800'
   doi: 10.3390/plants15182800
   url: ''
@@ -248,7 +248,7 @@ items:
 - type: article
   year: 2026
   title: New Collaborative Genetics and Breeding Community in Kazakhstan as a Strategic Imperative for Scientific Excellence
-  authors: '**Turuspekov Y.**'
+  authors: Turuspekov Y.
   journal: 1(1)
   doi: 10.66273/3134-6359.2026.1.1.001
   url: ''
@@ -257,7 +257,7 @@ items:
 - type: article
   year: 2026
   title: Nuclear phylogenomic analysis of Allium (Amaryllidaceae) species from Kazakhstan reveals incomplete lineage sorting and gene flow
-  authors: '**Almerekova S.**, **Yerbolatov D.**, **Yermagambetova M.**, **Abugalieva S.**, **Turuspekov Y.**'
+  authors: Almerekova S., Yerbolatov D., Yermagambetova M., Abugalieva S., Turuspekov Y.
   journal: 'BMC Plant Biology 26(1): 1411'
   doi: 10.1186/s12870-026-09260-9
   url: ''
@@ -266,7 +266,7 @@ items:
 - type: article
   year: 2026
   title: Phylogenomics, divergence time estimation, and biogeography of Iris species from Kazakhstan using plastome sequence analysis
-  authors: '**Almerekova S.**, **Yermagambetova M.**, Alikhanova A., **Yerbolatov D.**, Osmonali B., **Turuspekov Y.**'
+  authors: Almerekova S., Yermagambetova M., Alikhanova A., Yerbolatov D., Osmonali B., Turuspekov Y.
   journal: 'Frontiers in Plant Science 17: 1860819'
   doi: 10.3389/fpls.2026.1860819
   url: ''
@@ -275,7 +275,7 @@ items:
 - type: article
   year: 2026
   title: 'Plant Genetics and Breeding in Kazakhstan: Current Status, Crop-Specific Advances, and Strategic Priorities for 2025-2030'
-  authors: '**Turuspekov Y.**'
+  authors: Turuspekov Y.
   journal: 1(1)
   doi: 10.66273/3134-6359.2026.1.1.007
   url: ''
@@ -284,7 +284,7 @@ items:
 - type: article
   year: 2026
   title: 'PRE-HARVEST SPROUTING AND SEED DORMANCY IN SPRING WHEAT COLLECTION: RELATIONSHIPS WITH YIELD COMPONENTS UNDER CONTRASTING ENVIRONMENTS IN KAZAKHSTAN'
-  authors: '**Amalova A.**, **Genievskaya Y.**, **Yermagambetova M.**, Chudinov V., **Turuspekov Y.**'
+  authors: Amalova A., Genievskaya Y., Yermagambetova M., Chudinov V., Turuspekov Y.
   journal: 'Bulletin of Korkyt Ata Kyzylorda University 77(2): 37–54'
   doi: 10.52081/bkaku.2026.v77.i2.325
   url: ''
@@ -293,7 +293,7 @@ items:
 - type: article
   year: 2026
   title: Prediction of distribution areas of the rare Iris kuschakewiczii B.Fedtsch. species across its range using the MaxEnt model
-  authors: Alikhanova A., **Abugalieva S.**, **Almerekova S.**, **Turuspekov Y.**
+  authors: Alikhanova A., Abugalieva S., Almerekova S., Turuspekov Y.
   journal: 'Scientific Reports 16(1): 28629'
   doi: 10.1038/s41598-026-59315-y
   url: ''
@@ -302,7 +302,7 @@ items:
 - type: article
   year: 2026
   title: QTL Mapping of Grain Quality Traits in Bread Wheat Using the Avalon × Cadenza Double Haploid Mapping Population Across Three Contrasting Regions of Kazakhstan
-  authors: '**Amalova A.**, Griffiths S., Абугалиева А.И., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Amalova A., Griffiths S., Абугалиева А.И., Абугалиева С., Turuspekov Y.
   journal: 'Agronomy 16(8): 832'
   doi: 10.3390/agronomy16080832
   url: ''
@@ -311,7 +311,7 @@ items:
 - type: article
   year: 2026
   title: SCREENING BARLEY GERMPLASM FOR RESISTANCE TO NET FORM NET BLOTCH CAUSED BY PYRENOPHORA TERES F. TERES IN KAZAKHSTAN
-  authors: Maulenbay A., Savin T., Тохетова Л., **Абугалиева С.**, **Turuspekov Y.**
+  authors: Maulenbay A., Savin T., Тохетова Л., Абугалиева С., Turuspekov Y.
   journal: 'Bulletin of Korkyt Ata Kyzylorda University 78(3): 184–197'
   doi: 10.52081/bkaku.2026.v78.i3.362
   url: ''
@@ -320,7 +320,7 @@ items:
 - type: article
   year: 2026
   title: SSR-Based Analysis of Genetic Diversity and Resistance to Barley Scald and Net Blotch in a Collection of Barley from Kazakhstan
-  authors: '**Genievskaya Y.**, Maulenbay A., **Затыбеков А.**, **Abugalieva S.**, **Turuspekov Y.**'
+  authors: Genievskaya Y., Maulenbay A., Затыбеков А., Abugalieva S., Turuspekov Y.
   journal: 'Genes 17(3): 261'
   doi: 10.3390/genes17030261
   url: ''
@@ -329,7 +329,7 @@ items:
 - type: article
   year: 2026
   title: Uncovering Stable Genetic Loci for Sustainable Pea (Pisum sativum L.) Production Through Genome-Wide Association Mapping
-  authors: '**Затыбеков А.**, Тен Е.А., Ошергина И.П., Radul S., **Amalova A.**, **Abugalieva S.**, **Turuspekov Y.**'
+  authors: Затыбеков А., Тен Е.А., Ошергина И.П., Radul S., Amalova A., Abugalieva S., Turuspekov Y.
   journal: 'Agronomy 16(9): 934'
   doi: 10.3390/agronomy16090934
   url: ''
@@ -338,7 +338,7 @@ items:
 - type: article
   year: 2026
   title: VALIDATION OF KASP MARKERS FOR ADAPTATION AND YIELD-RELATED TRAITS IN SPRING BREAD WHEAT BREEDING LINES OF KAZAKHSTAN
-  authors: '**Amalova A.**, Savin T., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Amalova A., Savin T., Абугалиева С., Turuspekov Y.
   journal: 'Eurasian journal of applied biotechnology: 261–275'
   doi: 10.11134/btp.3.2026.28
   url: ''
@@ -347,7 +347,7 @@ items:
 - type: article
   year: 2026
   title: 'Vascular Plant Flora of the Koktau Mountains (Kalba Ridge): Diversity, Phytogeographical Relationships, and Conservation Significance in the Kazakhstan Altai'
-  authors: Sumbembayev A.A., Kotukhov Y., Danilova A.N., Nowak S., **Genievskaya Y.**
+  authors: Sumbembayev A.A., Kotukhov Y., Danilova A.N., Nowak S., Genievskaya Y.
   journal: 'Biology 15(15): 1309'
   doi: 10.3390/biology15151309
   url: ''
@@ -356,7 +356,7 @@ items:
 - type: article
   year: 2026
   title: КОНСПЕКТ ВИДОВ РОДА AEGILOPS L., ПРОИЗРАСТАЮЩИХ НА ТЕРРИТОРИИ КАЗАХСТАНА
-  authors: Turemuratova S., **Anuarbek S.**, **Amalova A.**, **Turuspekov Y.**
+  authors: Turemuratova S., Anuarbek S., Amalova A., Turuspekov Y.
   journal: Eurasian Journal of Ecology 87(2)
   doi: 10.26577/eje872202610
   url: ''
@@ -365,7 +365,7 @@ items:
 - type: article
   year: 2026
   title: СЕЛЕКЦИОННАЯ ЦЕННОСТЬ ЛИНИЙ И ГИБРИДНЫХ ПОПУЛЯЦИЙ ЯЧМЕНЯ (HORDEUM VULGARE L.) В АРИДНЫХ УСЛОВИЯХ КЫЗЫЛОРДИНСКОЙ ОБЛАСТИ
-  authors: Тохетова Л., Абугалиева С., Туруспеков Е., Baimbetova G., **Genievskaya Y.**, Demesinova A., Султан Н.
+  authors: Тохетова Л., Абугалиева С., Туруспеков Е., Baimbetova G., Genievskaya Y., Demesinova A., Султан Н.
   journal: 'Agricultural Systems and Natural Resources 1(1): 267–289'
   doi: 10.52578/3134-8556-2026-1-267-289
   url: ''
@@ -374,7 +374,7 @@ items:
 - type: article
   year: 2025
   title: Characterization of the Four Rosa L. Species from Kazakhstan Based on Complete Plastomes and Nuclear Ribosomal Internal Transcribed Spacer (ITS) Sequences
-  authors: '**Yermagambetova M.**, Imanbayeva A.A., Ishmuratova M.Y., Sumbembayev A.A., **Almerekova S.**'
+  authors: Yermagambetova M., Imanbayeva A.A., Ishmuratova M.Y., Sumbembayev A.A., Almerekova S.
   journal: 'Genes 16(8): 852'
   doi: 10.3390/genes16080852
   url: ''
@@ -383,7 +383,7 @@ items:
 - type: article
   year: 2025
   title: 'Complete plastome sequences of Lonicera L. species: implications for phylogeny and comparative analysis'
-  authors: '**Almerekova S.**, **Yermagambetova M.**, **Yerbolatov D.**, Ishmuratova M.Y., **Turuspekov Y.**'
+  authors: Almerekova S., Yermagambetova M., Yerbolatov D., Ishmuratova M.Y., Turuspekov Y.
   journal: 'Vavilov Journal of Genetics and Breeding 29(6): 883–895'
   doi: 10.18699/vjgb-25-95
   url: ''
@@ -392,7 +392,7 @@ items:
 - type: article
   year: 2025
   title: Dissecting adult plant resistance to stem rust through multi-model GWAS in a diverse barley germplasm panel
-  authors: '**Genievskaya Y.**, Maulenbay A., Rsaliyev S., **Абугалиева С.**, Rsaliyev A., **Затыбеков А.**, **Turuspekov Y.**'
+  authors: Genievskaya Y., Maulenbay A., Rsaliyev S., Абугалиева С., Rsaliyev A., Затыбеков А., Turuspekov Y.
   journal: 'Frontiers in Plant Science 16: 1681398'
   doi: 10.3389/fpls.2025.1681398
   url: ''
@@ -401,7 +401,7 @@ items:
 - type: article
   year: 2025
   title: Field Evaluation and Diversity of 238 Global Chickpea (Cicer arietinum L.) Genotypes Grown in South-East Kazakhstan
-  authors: '**Затыбеков А.**, Ешенгалиева А., **Anuarbek S.**, Кудайбергенов М., **Turuspekov Y.**, **Абугалиева С.**'
+  authors: Затыбеков А., Ешенгалиева А., Anuarbek S., Кудайбергенов М., Turuspekov Y., Абугалиева С.
   journal: 'Fundamental and Experimental Biology 11930(3): 48–58'
   doi: 10.31489/2025feb3/48-58
   url: ''
@@ -410,7 +410,7 @@ items:
 - type: article
   year: 2025
   title: GENETIC DIVERSITY ANALYSIS OF ZEA MAYS L. ACCESSIONS BASED ON MICROSATELLITE MARKERS
-  authors: '**Yermagambetova M.**, **Ibraimov A.**, Ortaev A., Makhmadzhanov S.P., **Turuspekov Y.**'
+  authors: Yermagambetova M., Ibraimov A., Ortaev A., Makhmadzhanov S.P., Turuspekov Y.
   journal: 'Eurasian journal of applied biotechnology: 24–34'
   doi: 10.11134/btp.3.2025.3
   url: ''
@@ -428,7 +428,7 @@ items:
 - type: article
   year: 2025
   title: GWAS for QTLs associated with agronomic traits in Chickpea (Cicer arietinum L.) harvested in South-East Kazakhstan
-  authors: '**Затыбеков А.**, **Genievskaya Y.**, **Anuarbek S.**, Varshney R.K., Barmukh R., Кудайбергенов М., **Turuspekov Y.**, **Абугалиева С.**'
+  authors: Затыбеков А., Genievskaya Y., Anuarbek S., Varshney R.K., Barmukh R., Кудайбергенов М., Turuspekov Y., Абугалиева С.
   journal: 'BMC Plant Biology 26(1): 42'
   doi: 10.1186/s12870-025-07749-3
   url: ''
@@ -437,7 +437,7 @@ items:
 - type: article
   year: 2025
   title: Identification of QTLs associated with grain yield-related traits of spring barley
-  authors: '**Genievskaya Y.**, **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Genievskaya Y., Абугалиева С., Turuspekov Y.
   journal: 'BMC Plant Biology 25(1): 554'
   doi: 10.1186/s12870-025-06588-6
   url: ''
@@ -446,7 +446,7 @@ items:
 - type: article
   year: 2025
   title: Identification of Quantitative Trait Loci for Grain Quality Traits in a Pamyati Azieva × Paragon Bread Wheat Mapping Population Grown in Kazakhstan
-  authors: '**Amalova A.**, Griffiths S., Абугалиева А.И., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Amalova A., Griffiths S., Абугалиева А.И., Абугалиева С., Turuspekov Y.
   journal: 'Plants 14(11): 1728'
   doi: 10.3390/plants14111728
   url: ''
@@ -455,7 +455,7 @@ items:
 - type: article
   year: 2025
   title: Molecular phylogenetic analysis of six Ribes L. species from Kazakhstan based on DNA barcodes of nuclear and chloroplast genomes
-  authors: '**Almerekova S.**, **Yermagambetova M.**, Sumbembayev A.A., Ivashchenko A., Imanbayeva A.A., **Turuspekov Y.**'
+  authors: Almerekova S., Yermagambetova M., Sumbembayev A.A., Ivashchenko A., Imanbayeva A.A., Turuspekov Y.
   journal: 'Fundamental and Experimental Biology 11930(3): 138–147'
   doi: 10.31489/2025feb3/138-147
   url: ''
@@ -464,7 +464,7 @@ items:
 - type: article
   year: 2025
   title: NEW SPRING BARLEY VARIETY BATYRKHAN
-  authors: Тохетова Л., **Абугалиева С.**, Baimbetova G., **Genievskaya Y.**, Duisen A.
+  authors: Тохетова Л., Абугалиева С., Baimbetova G., Genievskaya Y., Duisen A.
   journal: 'Bulletin of Korkyt Ata Kyzylorda University 75(4): 62–73'
   doi: 10.52081/bkaku.2025.v75.i4.285
   url: ''
@@ -473,7 +473,7 @@ items:
 - type: article
   year: 2025
   title: Phenotypic and Genetic Diversity of Chickpea (Cicer arietinum L.) Accessions from Kazakhstan
-  authors: '**Затыбеков А.**, **Genievskaya Y.**, **Anuarbek S.**, Кудайбергенов М., **Turuspekov Y.**, **Абугалиева С.**'
+  authors: Затыбеков А., Genievskaya Y., Anuarbek S., Кудайбергенов М., Turuspekov Y., Абугалиева С.
   journal: 'Diversity 17(9): 664'
   doi: 10.3390/d17090664
   url: ''
@@ -482,7 +482,7 @@ items:
 - type: article
   year: 2025
   title: SNP Effects on Yield and Agronomic Traits in an International Winter Wheat Collection Grown in Western Siberia
-  authors: Shamanin V.P., Шепелев С.С., Kovalchuk A.M., Morgounov A.I., **Turuspekov Y.**, Pototskaya I.V.
+  authors: Shamanin V.P., Шепелев С.С., Kovalchuk A.M., Morgounov A.I., Turuspekov Y., Pototskaya I.V.
   journal: 'Crops 5(4): 41'
   doi: 10.3390/crops5040041
   url: ''
@@ -491,7 +491,7 @@ items:
 - type: article
   year: 2025
   title: 'Spring Wheat Breeding in Northern Kazakhstan: Drivers of Diversity and Performance'
-  authors: Savin T., **Turuspekov Y.**, **Amalova A.**, **Anuarbek S.**, Babkenov A., Chudinov V., Fedorenko E., Kairzhanov Y., Maulenbay A., Sereda G., Sereda S., Tajibayev D., Цыганков В.И., Tsygankov A., Zotova L., et al.
+  authors: Savin T., Turuspekov Y., Amalova A., Anuarbek S., Babkenov A., Chudinov V., Fedorenko E., Kairzhanov Y., Maulenbay A., Sereda G., Sereda S., Tajibayev D., Цыганков В.И., Tsygankov A., Zotova L., et al.
   journal: 'Crops 5(5): 63'
   doi: 10.3390/crops5050063
   url: ''
@@ -500,7 +500,7 @@ items:
 - type: article
   year: 2025
   title: Study and conservation of the genetic potential of the wild plant Agriophyllum squarrosum L. in the deserts and semi-deserts of Western Kazakhstan
-  authors: Zhubanysheva A., Yessimbekova M., **Turuspekov Y.**
+  authors: Zhubanysheva A., Yessimbekova M., Turuspekov Y.
   journal: 'Brazilian Journal of Development 11(1): e76934'
   doi: 10.34117/bjdv11n1-066
   url: ''
@@ -509,7 +509,7 @@ items:
 - type: article
   year: 2025
   title: Uncovering the genetic landscape of soybean accessions from Kazakhstan in comparison with global germplasm using whole genome resequencing
-  authors: '**Затыбеков А.**, **Genievskaya Y.**, Fang C.Q., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Затыбеков А., Genievskaya Y., Fang C.Q., Абугалиева С., Turuspekov Y.
   journal: 'BMC Genomics 26(1): 802'
   doi: 10.1186/s12864-025-12024-8
   url: ''
@@ -518,7 +518,7 @@ items:
 - type: article
   year: 2025
   title: ОСОБЕННОСТИ РАСПРОСТРАНЕНИЯ РЕДКОГО ВИДА IRIS KUSCHAKEWICZII B. FEDTSCH. НА ТЕРРИТОРИИ КАЗАХСТАНА
-  authors: Alikhanova A., Osmonali B.B., **Turuspekov Y.**, **Almerekova S.**
+  authors: Alikhanova A., Osmonali B.B., Turuspekov Y., Almerekova S.
   journal: 'Experimental biology 103(2): 4–16'
   doi: 10.26577/bb202510321
   url: ''
@@ -527,7 +527,7 @@ items:
 - type: article
   year: 2024
   title: Assessment of Complete Plastid Genome Sequences of Tulipa alberti Regel and Tulipa greigii Regel Species from Kazakhstan
-  authors: '**Almerekova S.**, **Yermagambetova M.**, Ivashchenko A., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Almerekova S., Yermagambetova M., Ivashchenko A., Абугалиева С., Turuspekov Y.
   journal: 'Genes 15(11): 1447'
   doi: 10.3390/genes15111447
   url: ''
@@ -536,7 +536,7 @@ items:
 - type: article
   year: 2024
   title: BREEDING AND GENETIC EVALUATION OF INTERNATIONAL WINTER WHEAT COLLECTION UNDER CONDITIONS OF WESTERN SIBERIA
-  authors: Pototskaya I.V., Шепелев С.С., **Turuspekov Y.**, Morgounov A.I., Chursin A.S., Kovalchuk A.M., Savin T., Shamanin V.P.
+  authors: Pototskaya I.V., Шепелев С.С., Turuspekov Y., Morgounov A.I., Chursin A.S., Kovalchuk A.M., Savin T., Shamanin V.P.
   journal: 'Siberian Journal of Life Sciences and Agriculture 16(6): 313–338'
   doi: 10.12731/2658-6649-2024-16-6-995
   url: ''
@@ -545,7 +545,7 @@ items:
 - type: article
   year: 2024
   title: Characterization of the Plastid Genomes of Four Caroxylon Thunb. Species from Kazakhstan
-  authors: '**Almerekova S.**, **Yermagambetova M.**, Osmonali B.B., Vesselova P.V., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Almerekova S., Yermagambetova M., Osmonali B.B., Vesselova P.V., Абугалиева С., Turuspekov Y.
   journal: 'Plants 13(10): 1332'
   doi: 10.3390/plants13101332
   url: ''
@@ -554,7 +554,7 @@ items:
 - type: article
   year: 2024
   title: Comparative analysis of chloroplast genomes of seven Juniperus species from Kazakhstan
-  authors: '**Almerekova S.**, **Yermagambetova M.**, Jumanov S., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Almerekova S., Yermagambetova M., Jumanov S., Абугалиева С., Turuspekov Y.
   journal: 'PLoS ONE 19(1): e0295550'
   doi: 10.1371/journal.pone.0295550
   url: ''
@@ -563,7 +563,7 @@ items:
 - type: article
   year: 2024
   title: Comparative Analysis of Plastome Sequences of Seven Tulipa L. (Liliaceae Juss.) Species from Section Kolpakowskianae Raamsd. Ex Zonn and Veldk.
-  authors: '**Almerekova S.**, **Yermagambetova M.**, Ivaschenko A., **Turuspekov Y.**, **Абугалиева С.**'
+  authors: Almerekova S., Yermagambetova M., Ivaschenko A., Turuspekov Y., Абугалиева С.
   journal: 'International Journal of Molecular Sciences 25(14): 7874'
   doi: 10.3390/ijms25147874
   url: ''
@@ -572,7 +572,7 @@ items:
 - type: article
   year: 2024
   title: 'Complete Plastid Genome Sequences of Four Salsoleae s.l. Species: Comparative and Phylogenetic Analyses'
-  authors: '**Almerekova S.**, **Yermagambetova M.**, Osmonali B.B., Vesselova P.V., **Turuspekov Y.**, **Абугалиева С.**'
+  authors: Almerekova S., Yermagambetova M., Osmonali B.B., Vesselova P.V., Turuspekov Y., Абугалиева С.
   journal: 'Biomolecules 14(8): 890'
   doi: 10.3390/biom14080890
   url: ''
@@ -581,7 +581,7 @@ items:
 - type: article
   year: 2024
   title: DNA BARCODING OF HIPPOPHAE RHAMNOIDES L. COLLECTED FROM NATURAL AND INTRODUCED POPULATIONS IN KAZAKHSTAN
-  authors: '**Almerekova S.**, **Yermagambetova M.**, Sumbembayev A.A., Imanbayeva A.A., **Turuspekov Y.**'
+  authors: Almerekova S., Yermagambetova M., Sumbembayev A.A., Imanbayeva A.A., Turuspekov Y.
   journal: 'Eurasian journal of applied biotechnology: 9–19'
   doi: 10.11134/btp.3.2024.2
   url: ''
@@ -590,7 +590,7 @@ items:
 - type: article
   year: 2024
   title: GENETIC DIVERSITY AND DIGITAL DOCUMENTATION OF KAZAKHSTAN'S FLORA
-  authors: '**Абугалиева С.**, **Almerekova S.**, **Yermagambetova M.**, **Turuspekov Y.**'
+  authors: Абугалиева С., Almerekova S., Yermagambetova M., Turuspekov Y.
   journal: Eurasian journal of applied biotechnology
   doi: 10.11134/symposium.4
   url: ''
@@ -599,7 +599,7 @@ items:
 - type: article
   year: 2024
   title: GENETIC DIVERSITY AND POPULATION STRUCTURE OF JUNIPERUS SERAVSCHANICA KOM. IN CENTRAL ASIA REVEALED BY MICROSATELLITE MARKERS
-  authors: '**Yermagambetova M.**, **Almerekova S.**, **Абугалиева С.**, Turginov O.T., Sultangaziev O., **Turuspekov Y.K.**'
+  authors: Yermagambetova M., Almerekova S., Абугалиева С., Turginov O.T., Sultangaziev O., Turuspekov Y.K.
   journal: Eurasian journal of applied biotechnology
   doi: 10.11134/symposium.10
   url: ''
@@ -608,7 +608,7 @@ items:
 - type: article
   year: 2024
   title: GENETIC DIVERSITY AND POPULATION STRUCTURE OF TULIPA BUHSEANA USING SIMPLE SEQUENCE REPEAT MARKERS
-  authors: '**Yermagambetova M.**, **Almerekova S.**, Ivaschenko A., **Абугалиева С.**'
+  authors: Yermagambetova M., Almerekova S., Ivaschenko A., Абугалиева С.
   journal: 'Experimental biology 100(3): 69–82'
   doi: 10.26577/bb.2024.v100.i3.06
   url: ''
@@ -617,7 +617,7 @@ items:
 - type: article
   year: 2024
   title: Genetic Diversity of Tulipa alberti and T. greigii Populations from Kazakhstan Based on Application of Expressed Sequence Tag Simple Sequence Repeat Markers
-  authors: '**Yermagambetova M.**, **Almerekova S.**, Ivashchenko A., **Turuspekov Y.**, **Абугалиева С.**'
+  authors: Yermagambetova M., Almerekova S., Ivashchenko A., Turuspekov Y., Абугалиева С.
   journal: 'Plants 13(18): 2667'
   doi: 10.3390/plants13182667
   url: ''
@@ -626,7 +626,7 @@ items:
 - type: article
   year: 2024
   title: Genome-Wide Association Study of Seed Quality and Yield Traits in a Soybean Collection from Southeast Kazakhstan
-  authors: Doszhanova B.N., **Затыбеков А.**, Didorenko S.V., Fang C., **Абугалиева С.**, **Turuspekov Y.**
+  authors: Doszhanova B.N., Затыбеков А., Didorenko S.V., Fang C., Абугалиева С., Turuspekov Y.
   journal: 'Agronomy 14(11): 2746'
   doi: 10.3390/agronomy14112746
   url: ''
@@ -635,7 +635,7 @@ items:
 - type: article
   year: 2024
   title: Genome-Wide Association Study of Yield-Related Traits in a Nested Association Mapping Population Grown in Kazakhstan
-  authors: '**Amalova A.**, Griffiths S., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Amalova A., Griffiths S., Абугалиева С., Turuspekov Y.
   journal: 'Agronomy 14(8): 1848'
   doi: 10.3390/agronomy14081848
   url: ''
@@ -644,7 +644,7 @@ items:
 - type: article
   year: 2024
   title: Identification of Quantitative Trait Loci Associated with Plant Adaptation Traits Using Nested Association Mapping Population
-  authors: '**Amalova A.**, Babkenov A., Philp C., Griffiths S., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Amalova A., Babkenov A., Philp C., Griffiths S., Абугалиева С., Turuspekov Y.
   journal: 'Plants 13(18): 2623'
   doi: 10.3390/plants13182623
   url: ''
@@ -653,7 +653,7 @@ items:
 - type: article
   year: 2024
   title: Identification of quantitative trait loci of pod dehiscence in a collection of soybean grown in the southeast of Kazakhstan
-  authors: Doszhanova B.N., **Затыбеков А.**, Didorenko S.V., Suzuki T., Yamashita Y., **Turuspekov Y.**
+  authors: Doszhanova B.N., Затыбеков А., Didorenko S.V., Suzuki T., Yamashita Y., Turuspekov Y.
   journal: 'Vavilov Journal of Genetics and Breeding 28(5): 515–522'
   doi: 10.18699/vjgb-24-58
   url: ''
@@ -662,7 +662,7 @@ items:
 - type: article
   year: 2024
   title: Novel QTL Hotspots for Barley Flowering Time, Plant Architecture, and Grain Yield
-  authors: '**Genievskaya Y.**, Chudinov V., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Genievskaya Y., Chudinov V., Абугалиева С., Turuspekov Y.
   journal: 'Agronomy 14(7): 1478'
   doi: 10.3390/agronomy14071478
   url: ''
@@ -671,7 +671,7 @@ items:
 - type: article
   year: 2024
   title: Plant height variation and genetic diversity between Prunus ledebouriana (Schlecht.) YY Yao and Prunus tenella Batsch based on using SSR markers in East Kazakhstan
-  authors: Orazov A., **Yermagambetova M.**, Myrzagaliyeva A., Mukhitdinov N., Tustubayeva S., **Turuspekov Y.**, **Almerekova S.**
+  authors: Orazov A., Yermagambetova M., Myrzagaliyeva A., Mukhitdinov N., Tustubayeva S., Turuspekov Y., Almerekova S.
   journal: 'PeerJ 12: e16735'
   doi: 10.7717/peerj.16735
   url: ''
@@ -680,7 +680,7 @@ items:
 - type: article
   year: 2024
   title: 'PLASTID GENOME SEQUENCING OF TULIPA SPECIES FROM KAZAKHSTAN: INSIGHTS INTO GENOMIC STRUCTURE, REPEATS, NUCLEOTIDE DIVERSITY, AND PHYLOGENETIC RELATIONSHIPS'
-  authors: '**Almerekova S.**, **Yermagambetova M.**, Ivaschenko A., **Turuspekov Y.**, **Абугалиева С.**'
+  authors: Almerekova S., Yermagambetova M., Ivaschenko A., Turuspekov Y., Абугалиева С.
   journal: Eurasian journal of applied biotechnology
   doi: 10.11134/symposium.3
   url: ''
@@ -689,7 +689,7 @@ items:
 - type: article
   year: 2024
   title: Population genetic insights into the conservation of common walnut (Juglans regia) in Central Asia
-  authors: Ye L., Shavvon R.S., Qi H., Wu H., Fan P., Shalizi M.N., Khurram S., Mamadzhanov D., **Turuspekov Y.**, Liu J.
+  authors: Ye L., Shavvon R.S., Qi H., Wu H., Fan P., Shalizi M.N., Khurram S., Mamadzhanov D., Turuspekov Y., Liu J.
   journal: 'Acta Botanica Yunnanica 46(5): 600–610'
   doi: 10.1016/j.pld.2024.06.001
   url: ''
@@ -698,7 +698,7 @@ items:
 - type: article
   year: 2024
   title: SSR-BASED ASSESSMENT OF GENETIC DIVERSITY IN BARLEY COLLECTION FROM THE STATE COMMISSION FOR VARIETY TESTING OF AGRICULTURAL CROPS OF KAZAKHSTAN
-  authors: '**Genievskaya Y.**, Ажгалиев Т.Б., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Genievskaya Y., Ажгалиев Т.Б., Абугалиева С., Turuspekov Y.
   journal: 'Eurasian journal of applied biotechnology: 20–36'
   doi: 10.11134/btp.3.2024.3
   url: ''
@@ -707,7 +707,7 @@ items:
 - type: article
   year: 2024
   title: SSR-BASED ASSESSMENT OF GENETIC DIVERSITY IN TOMATO CULTIVARS AND LINES GROWN IN KAZAKHSTAN
-  authors: '**Genievskaya Y.**, Jantassov S., Nurbayeva E., **Turuspekov Y.**'
+  authors: Genievskaya Y., Jantassov S., Nurbayeva E., Turuspekov Y.
   journal: 'Eurasian journal of applied biotechnology: 3–15'
   doi: 10.11134/btp.2.2024.1
   url: ''
@@ -716,7 +716,7 @@ items:
 - type: article
   year: 2024
   title: Subfunctionalisation and self-repression of duplicated E1 homologues finetunes soybean flowering and adaptation
-  authors: Fang C., Sun Z., Li S., Su T., Wang L., Dong L., Li H., Li L., Kong L., Yang Z., Lin X., **Затыбеков А.**, Liu B., Kong F., Lu S.
+  authors: Fang C., Sun Z., Li S., Su T., Wang L., Dong L., Li H., Li L., Kong L., Yang Z., Lin X., Затыбеков А., Liu B., Kong F., Lu S.
   journal: 'Nature Communications 15(1): 6184'
   doi: 10.1038/s41467-024-50623-3
   url: ''
@@ -725,7 +725,7 @@ items:
 - type: article
   year: 2024
   title: YIELD STABILITY ANALYSIS OF BREAD WHEAT GENOTYPES IN KAZAKHSTAN
-  authors: '**Anuarbek S.**, Chudinov V., Sereda S., Babkenov A., Savin T., Fedorenko E.N., Цыганков В.И., Tsygankov A., **Amalova A.**, **Turuspekov Y.**'
+  authors: Anuarbek S., Chudinov V., Sereda S., Babkenov A., Savin T., Fedorenko E.N., Цыганков В.И., Tsygankov A., Amalova A., Turuspekov Y.
   journal: 'Experimental biology 100(3): 56–68'
   doi: 10.26577/bb.2024.v100.i3.05
   url: ''
@@ -734,7 +734,7 @@ items:
 - type: article
   year: 2023
   title: Association Mapping of Quantitative Trait Loci for Agronomic Traits in a Winter Wheat Collection Grown in Kazakhstan
-  authors: '**Amalova A.**, Yessimbekova M., Ortaev A., Rsaliyev S., Griffiths S., Burakhoja A., **Turuspekov Y.**, **Абугалиева С.**'
+  authors: Amalova A., Yessimbekova M., Ortaev A., Rsaliyev S., Griffiths S., Burakhoja A., Turuspekov Y., Абугалиева С.
   journal: 'Agronomy 13(8): 2054'
   doi: 10.3390/agronomy13082054
   url: ''
@@ -743,7 +743,7 @@ items:
 - type: article
   year: 2023
   title: Genetic Diversity Analysis of Soybean Collection Using Simple Sequence Repeat Markers
-  authors: '**Затыбеков А.**, **Yermagambetova M.**, **Genievskaya Y.**, Didorenko S.V., **Абугалиева С.**'
+  authors: Затыбеков А., Yermagambetova M., Genievskaya Y., Didorenko S.V., Абугалиева С.
   journal: 'Plants 12(19): 3445'
   doi: 10.3390/plants12193445
   url: ''
@@ -752,7 +752,7 @@ items:
 - type: article
   year: 2023
   title: Genetic Diversity and Population Structure of Juniperus seravschanica Kom. Collected in Central Asia
-  authors: '**Yermagambetova M.**, **Almerekova S.**, Turginov O.T., Sultangaziev O., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Yermagambetova M., Almerekova S., Turginov O.T., Sultangaziev O., Абугалиева С., Turuspekov Y.
   journal: 'Plants 12(16): 2961'
   doi: 10.3390/plants12162961
   url: ''
@@ -761,7 +761,7 @@ items:
 - type: article
   year: 2023
   title: Genome-wide association study for charcoal rot resistance in soybean harvested in Kazakhstan
-  authors: '**Затыбеков А.**, **Абугалиева С.**, Didorenko S.V., Rsaliyev A., Maulenbay A., Fang C., **Turuspekov Y.**'
+  authors: Затыбеков А., Абугалиева С., Didorenko S.V., Rsaliyev A., Maulenbay A., Fang C., Turuspekov Y.
   journal: 'Vavilov Journal of Genetics and Breeding 27(6): 565–571'
   doi: 10.18699/vjgb-23-68
   url: ''
@@ -770,7 +770,7 @@ items:
 - type: article
   year: 2023
   title: GENOME-WIDE ASSOCIATION STUDY FOR GRAIN QUALITY TRAITS IN SPRING BARLEY COLLECTION GROWN IN NORTH KAZAKHSTAN
-  authors: '**Genievskaya Y.**, **Almerekova S.**, **Абугалиева С.**, Абугалиева А.И., Chudinov V., **Turuspekov Y.**'
+  authors: Genievskaya Y., Almerekova S., Абугалиева С., Абугалиева А.И., Chudinov V., Turuspekov Y.
   journal: 'Eurasian journal of applied biotechnology: 42–54'
   doi: 10.11134/btp.4.2023.5
   url: ''
@@ -779,7 +779,7 @@ items:
 - type: article
   year: 2023
   title: Identification of Quantitative Trait Loci Associated with Powdery Mildew Resistance in Spring Barley under Conditions of Southeastern Kazakhstan
-  authors: '**Genievskaya Y.**, **Затыбеков А.**, **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Genievskaya Y., Затыбеков А., Абугалиева С., Turuspekov Y.
   journal: 'Plants 12(12): 2375'
   doi: 10.3390/plants12122375
   url: ''
@@ -788,7 +788,7 @@ items:
 - type: article
   year: 2023
   title: Identification of SNPs Associated with Grain Quality Traits in Spring Barley Collection Grown in Southeastern Kazakhstan
-  authors: '**Genievskaya Y.**, **Almerekova S.**, **Абугалиева С.**, Абугалиева А.И., Sato K., **Turuspekov Y.**'
+  authors: Genievskaya Y., Almerekova S., Абугалиева С., Абугалиева А.И., Sato K., Turuspekov Y.
   journal: 'Agronomy 13(6): 1560'
   doi: 10.3390/agronomy13061560
   url: ''
@@ -797,7 +797,7 @@ items:
 - type: article
   year: 2023
   title: Peculiarities of species composition of phytocenoses with dominance and participation species of the genus Salsola L. in desert and semi-desert regions of Kazakhstan
-  authors: Osmonali B.B., **Yermagambetova M.**, **Almerekova S.**
+  authors: Osmonali B.B., Yermagambetova M., Almerekova S.
   journal: 'Проблемы ботаники Южной Сибири и Монголии 22(1): 251–258'
   doi: 10.14258/pbssm.2023049
   url: ''
@@ -806,7 +806,7 @@ items:
 - type: article
   year: 2023
   title: PHENOTYPIC VARIATION OF WINTER WHEAT COLLECTION FROM CENTRAL ASIA HARVESTED IN KAZAKHSTAN
-  authors: '**Amalova A.**, Yessimbekova M., Ortaev A., Baimagambetova M., Burakhoja A., **Abugalieva S.**, **Turuspekov Y.**'
+  authors: Amalova A., Yessimbekova M., Ortaev A., Baimagambetova M., Burakhoja A., Abugalieva S., Turuspekov Y.
   journal: 'Experimental biology 96(3): 82–90'
   doi: 10.26577/eb.2023.v96.i3.06
   url: ''
@@ -815,7 +815,7 @@ items:
 - type: article
   year: 2023
   title: Population Structure of Modern Winter Wheat Accessions from Central Asia
-  authors: '**Amalova A.**, Yermekbayev K., Griffiths S., Winfield M., Morgounov A.I., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Amalova A., Yermekbayev K., Griffiths S., Winfield M., Morgounov A.I., Абугалиева С., Turuspekov Y.
   journal: 'Plants 12(12): 2233'
   doi: 10.3390/plants12122233
   url: ''
@@ -824,7 +824,7 @@ items:
 - type: article
   year: 2023
   title: ФЛОРИСТИЧЕСКИЙ СОСТАВ НЕКОТОРЫХ РАСТИТЕЛЬНЫХ СООБЩЕСТВ С УЧАСТИЕМ JUNIPERUS SERAVSCHANICA KOM. В АКСУ-ЖАБАГЛИНСКОМ ГОСУДАРСТВЕННОМ ПРИРОДНОМ ЗАПОВЕДНИКЕ
-  authors: '**Yermagambetova M.**, Ivashchenko A.A., **Абугалиева С.**, **Almerekova S.**'
+  authors: Yermagambetova M., Ivashchenko A.A., Абугалиева С., Almerekova S.
   journal: Eurasian Journal of Ecology 76(3)
   doi: 10.26577/eje.2023.v76.i3.010
   url: ''
@@ -833,7 +833,7 @@ items:
 - type: article
   year: 2022
   title: Conspectus of the genus Juniperus L. growing in Kazakhstan
-  authors: '**Yermagambetova M.**, **Абугалиева С.**, **Turuspekov Y.**, **Almerekova S.**'
+  authors: Yermagambetova M., Абугалиева С., Turuspekov Y., Almerekova S.
   journal: 'PROCEEDINGS ON APPLIED BOTANY GENETICS AND BREEDING 183(3): 161–170'
   doi: 10.30901/2227-8834-2022-3-161-170
   url: ''
@@ -842,7 +842,7 @@ items:
 - type: article
   year: 2022
   title: Genetic Variation in Populations of Picea schrenkiana Fisch. et C.A. Mey. Based on Simple Sequence Repeat Markers
-  authors: '**Yermagambetova M.**, **Almerekova S.**, Крекова Я., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Yermagambetova M., Almerekova S., Крекова Я., Абугалиева С., Turuspekov Y.
   journal: 'Moscow University Biological Sciences Bulletin 77(2): 76–83'
   doi: 10.3103/s0096392522020134
   url: ''
@@ -851,7 +851,7 @@ items:
 - type: article
   year: 2022
   title: Genetic variation of soybean collection based on microsatellite DNA markers related to plant height
-  authors: Podzorova T., **Затыбеков А.**, Didorenko S.V., **Абугалиева С.**
+  authors: Podzorova T., Затыбеков А., Didorenko S.V., Абугалиева С.
   journal: 'Eurasian journal of applied biotechnology: 3–12'
   doi: 10.11134/btp.2.2022.1
   url: ''
@@ -860,7 +860,7 @@ items:
 - type: article
   year: 2022
   title: Genome-Wide Association Study of Leaf Rust and Stem Rust Seedling and Adult Resistances in Tetraploid Wheat Accessions Harvested in Kazakhstan
-  authors: '**Genievskaya Y.**, Pecchioni N., Laidò G., **Anuarbek S.**, Rsaliyev A., Chudinov V., **Затыбеков А.**, **Turuspekov Y.**, **Абугалиева С.**'
+  authors: Genievskaya Y., Pecchioni N., Laidò G., Anuarbek S., Rsaliyev A., Chudinov V., Затыбеков А., Turuspekov Y., Абугалиева С.
   journal: 'Plants 11(15): 1904'
   doi: 10.3390/plants11151904
   url: ''
@@ -869,7 +869,7 @@ items:
 - type: article
   year: 2022
   title: Identification of quantitative trait loci of agronomic traits in bread wheat using a Pamyati Azieva × Paragon mapping population harvested in three regions of Kazakhstan
-  authors: '**Amalova A.**, Yermekbayev K., Griffiths S., **Абугалиева С.**, Babkenov A., Fedorenko E., Абугалиева А.И., **Turuspekov Y.**'
+  authors: Amalova A., Yermekbayev K., Griffiths S., Абугалиева С., Babkenov A., Fedorenko E., Абугалиева А.И., Turuspekov Y.
   journal: 'PeerJ 10: e14324'
   doi: 10.7717/peerj.14324
   url: ''
@@ -878,7 +878,7 @@ items:
 - type: article
   year: 2022
   title: Identification of SNP Markers Associated with Grain Quality Traits in a Barley Collection (Hordeum vulgare L.) Harvested in Kazakhstan
-  authors: '**Genievskaya Y.**, **Almerekova S.**, **Абугалиева С.**, Chudinov V., Blake T.K., Абугалиева А.И., **Turuspekov Y.**'
+  authors: Genievskaya Y., Almerekova S., Абугалиева С., Chudinov V., Blake T.K., Абугалиева А.И., Turuspekov Y.
   journal: 'Agronomy 12(10): 2431'
   doi: 10.3390/agronomy12102431
   url: ''
@@ -887,7 +887,7 @@ items:
 - type: article
   year: 2022
   title: Illumina sequencing data of the complete chloroplast genome of rare species Juniperus seravschanica (Cupressaceae) from Kazakhstan
-  authors: '**Yermagambetova M.**, **Абугалиева С.**, **Turuspekov Y.**, **Almerekova S.**'
+  authors: Yermagambetova M., Абугалиева С., Turuspekov Y., Almerekova S.
   journal: 'Data in Brief 46: 108866'
   doi: 10.1016/j.dib.2022.108866
   url: ''
@@ -896,7 +896,7 @@ items:
 - type: article
   year: 2022
   title: The complete chloroplast genome sequencing data of Juniperus sabina L. (Cupressaceae Bartl.) from Kazakhstan
-  authors: '**Almerekova S.**, **Yermagambetova M.**, **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Almerekova S., Yermagambetova M., Абугалиева С., Turuspekov Y.
   journal: 'Data in Brief 45: 108644'
   doi: 10.1016/j.dib.2022.108644
   url: ''
@@ -905,7 +905,7 @@ items:
 - type: article
   year: 2022
   title: Validation of KASP assays associated with barley adaptation and productivity traits
-  authors: '**Genievskaya Y.**, **Almerekova S.**, Chudinov V., **Turuspekov Y.**, **Абугалиева С.**'
+  authors: Genievskaya Y., Almerekova S., Chudinov V., Turuspekov Y., Абугалиева С.
   journal: 'Eurasian journal of applied biotechnology: 64–74'
   doi: 10.11134/btp.3.2022.8
   url: ''
@@ -914,7 +914,7 @@ items:
 - type: article
   year: 2022
   title: VALIDATION OF MARKER-TRAIT ASSOCIATIONS IN SIX-ROWED BARLEY LINES BRED IN KAZAKHSTAN
-  authors: '**Amalova A.**, **Genievskaya Y.**, **Абугалиева С.**, Chudinov V., **Turuspekov Y.**'
+  authors: Amalova A., Genievskaya Y., Абугалиева С., Chudinov V., Turuspekov Y.
   journal: 'Eurasian journal of applied biotechnology: 40–48'
   doi: 10.11134/btp.4.2022.5
   url: ''
@@ -923,7 +923,7 @@ items:
 - type: article
   year: 2021
   title: Agronomic performance of common wheat nested association mapping (NAM) population in Kazakhstan
-  authors: '**Amalova A.**, **Turuspekov Y.**'
+  authors: Amalova A., Turuspekov Y.
   journal: 'Eurasian Journal of Ecology 67(2): 58–67'
   doi: 10.26577/eje.2021.v67.i2.06
   url: ''
@@ -932,7 +932,7 @@ items:
 - type: article
   year: 2021
   title: ESTABLISHMENT OF THE WORKING COLLECTIONS OF SWEET POTATOES (Ipomoéa batátas) FOR INTRODUCTION INTO KAZAKHSTAN
-  authors: '**Затыбеков А.**, Шамекова М., Жамбакин К.'
+  authors: Затыбеков А., Шамекова М., Жамбакин К.
   journal: 'SERIES OF BIOLOGICAL AND MEDICAL 5(341): 34–43'
   doi: 10.32014/2020.2519-1629.38
   url: ''
@@ -941,7 +941,7 @@ items:
 - type: article
   year: 2021
   title: Flora accompanying Prunus ledebouriana (Schltdl.) Y.Y.Yao in the Tarbagatai State National Park in Kazakhstan
-  authors: Orazov A., Tustubayeva S., Alemseytova J., Mukhitdinov N., Myrzagaliyeva A., **Turuspekov Y.**, Sramkó G.
+  authors: Orazov A., Tustubayeva S., Alemseytova J., Mukhitdinov N., Myrzagaliyeva A., Turuspekov Y., Sramkó G.
   journal: 'International Journal of Biology and Chemistry 14(1): 21–34'
   doi: 10.26577/ijbch.2021.v14.i1.02
   url: ''
@@ -950,7 +950,7 @@ items:
 - type: article
   year: 2021
   title: Flower morphometry of members of the genus Dactylorhiza Necker ex Nevski (Orchidaceae) from the Altai Mountains of Kazakhstan
-  authors: Sumbembayev A.A., **Абугалиева С.**, Danilova A.N., Matveyeva E.V., Szlachetko D.L.
+  authors: Sumbembayev A.A., Абугалиева С., Danilova A.N., Matveyeva E.V., Szlachetko D.L.
   journal: Biodiversitas Journal of Biological Diversity 22(8)
   doi: 10.13057/biodiv/d220855
   url: ''
@@ -959,7 +959,7 @@ items:
 - type: article
   year: 2021
   title: GENOME-WIDE ASSOCIATION STUDY OF GRAIN QUALITY TRAITS IN SPRING BARLEY COLLECTION GROWN IN KYZYLORDA REGION
-  authors: '**Genievskaya Y.**, **Almerekova S.**, Абугалиева А.И., **Абугалиева С.**'
+  authors: Genievskaya Y., Almerekova S., Абугалиева А.И., Абугалиева С.
   journal: 'Experimental biology 87(2): 36–47'
   doi: 10.26577/eb.2021.v87.i2.04
   url: ''
@@ -968,7 +968,7 @@ items:
 - type: article
   year: 2021
   title: Genome-wide association study of yield components in spring wheat collection harvested under two water regimes in Northern Kazakhstan
-  authors: '**Amalova A.**, **Абугалиева С.**, Babkenov A., Babkenova S., **Turuspekov Y.**'
+  authors: Amalova A., Абугалиева С., Babkenov A., Babkenova S., Turuspekov Y.
   journal: 'PeerJ 9: e11857'
   doi: 10.7717/peerj.11857
   url: ''
@@ -977,7 +977,7 @@ items:
 - type: article
   year: 2021
   title: Genotype × environment interactions in grain quality traits and yield of barley grown in Kostanay and Almaty regions
-  authors: '**Genievskaya Y.**, **Almerekova S.**, Abugalieva A.I., Chudinov V.A., **Abugalieva S.I.**'
+  authors: Genievskaya Y., Almerekova S., Abugalieva A.I., Chudinov V.A., Abugalieva S.I.
   journal: 'Eurasian Journal of Ecology 68(3): 44–54'
   doi: 10.26577/eje.2021.v68.i3.05
   url: ''
@@ -986,7 +986,7 @@ items:
 - type: article
   year: 2021
   title: Identification of Quantitative Trait Loci for Leaf Rust and Stem Rust Seedling Resistance in Bread Wheat Using a Genome-Wide Association Study
-  authors: '**Затыбеков А.**, **Genievskaya Y.**, Rsaliyev A., Maulenbay A., Yskakova G., Savin T., **Turuspekov Y.**, **Абугалиева С.**'
+  authors: Затыбеков А., Genievskaya Y., Rsaliyev A., Maulenbay A., Yskakova G., Savin T., Turuspekov Y., Абугалиева С.
   journal: 'Plants 11(1): 74'
   doi: 10.3390/plants11010074
   url: ''
@@ -995,7 +995,7 @@ items:
 - type: article
   year: 2021
   title: Innate Immunomodulatory Activity of Cedrol, a Component of Essential Oils Isolated from Juniperus Species
-  authors: Özek G., Schepetkin I.A., **Yermagambetova M.**, Özek T., Kirpotina L.N., **Almerekova S.**, **Абугалиева С.**, Khlebnikov A.I., Quinn M.T.
+  authors: Özek G., Schepetkin I.A., Yermagambetova M., Özek T., Kirpotina L.N., Almerekova S., Абугалиева С., Khlebnikov A.I., Quinn M.T.
   journal: 'Molecules 26(24): 7644'
   doi: 10.3390/molecules26247644
   url: ''
@@ -1004,7 +1004,7 @@ items:
 - type: article
   year: 2021
   title: Population Structure and Genetic Diversity of Two-Rowed Barley Accessions from Kazakhstan Based on SNP Genotyping Data
-  authors: '**Almerekova S.**, **Genievskaya Y.**, **Абугалиева С.**, Sato K., **Turuspekov Y.**'
+  authors: Almerekova S., Genievskaya Y., Абугалиева С., Sato K., Turuspekov Y.
   journal: 'Plants 10(10): 2025'
   doi: 10.3390/plants10102025
   url: ''
@@ -1013,7 +1013,7 @@ items:
 - type: article
   year: 2021
   title: QTL mapping of agronomic traits in wheat using the UK Avalon × Cadenza reference mapping population grown in Kazakhstan
-  authors: '**Amalova A.**, **Абугалиева С.**, Chudinov V., Sereda G., Тохетова Л., Abdikhalyk A., **Turuspekov Y.**'
+  authors: Amalova A., Абугалиева С., Chudinov V., Sereda G., Тохетова Л., Abdikhalyk A., Turuspekov Y.
   journal: 'PeerJ 9: e10733'
   doi: 10.7717/peerj.10733
   url: ''
@@ -1022,7 +1022,7 @@ items:
 - type: article
   year: 2020
   title: A study of the genetic diversity in the world soybean collection using microsatellite markers associated with fungal disease resistance
-  authors: '**Затыбеков А.**, **Turuspekov Y.**, Doszhanova B.N., **Абугалиева С.**'
+  authors: Затыбеков А., Turuspekov Y., Doszhanova B.N., Абугалиева С.
   journal: 'PROCEEDINGS ON APPLIED BOTANY GENETICS AND BREEDING 181(3): 81–90'
   doi: 10.30901/2227-8834-2020-3-81-90
   url: ''
@@ -1031,7 +1031,7 @@ items:
 - type: article
   year: 2020
   title: Construction of a Genetic Map of RILs Derived from Wheat (T. aestivum L.) Varieties Pamyati Azieva × Paragon Using High-Throughput SNP Genotyping Platform KASP—Kompetitive Allele Specific PCR
-  authors: Yermekbayev K., Griffiths S., Chhetry M., Leverington‐Waite M., Orford S., **Amalova A.**, **Абугалиева С.**, **Turuspekov Y.**
+  authors: Yermekbayev K., Griffiths S., Chhetry M., Leverington‐Waite M., Orford S., Amalova A., Абугалиева С., Turuspekov Y.
   journal: 'Russian Journal of Genetics 56(9): 1090–1098'
   doi: 10.1134/s102279542009015x
   url: ''
@@ -1040,7 +1040,7 @@ items:
 - type: article
   year: 2020
   title: Cross-Genera Transferability of Microsatellite Markers and Phylogenetic Assessment of Three Salsola Species from Western Kazakhstan
-  authors: '**Almerekova S.**, Favarisova N., **Turuspekov Y.**, **Абугалиева С.**'
+  authors: Almerekova S., Favarisova N., Turuspekov Y., Абугалиева С.
   journal: 'Proceedings of the Latvian Academy of Sciences Section B Natural Exact and Applied Sciences 74(5): 325–334'
   doi: 10.2478/prolas-2020-0049
   url: ''
@@ -1049,7 +1049,7 @@ items:
 - type: article
   year: 2020
   title: Effect of Population Size on Genome-Wide Association Study of Agronomic Traits in Soybean
-  authors: '**Затыбеков А.**, **Turuspekov Y.**, Doszhanova B.N., Didorenko S.V., **Абугалиева С.**'
+  authors: Затыбеков А., Turuspekov Y., Doszhanova B.N., Didorenko S.V., Абугалиева С.
   journal: 'Proceedings of the Latvian Academy of Sciences Section B Natural Exact and Applied Sciences 74(4): 244–251'
   doi: 10.2478/prolas-2020-0039
   url: ''
@@ -1058,7 +1058,7 @@ items:
 - type: article
   year: 2020
   title: Genome-wide association mapping for resistance to leaf, stem, and yellow rusts of common wheat under field conditions of South Kazakhstan
-  authors: '**Genievskaya Y.**, **Turuspekov Y.**, Rsaliyev A., **Абугалиева С.**'
+  authors: Genievskaya Y., Turuspekov Y., Rsaliyev A., Абугалиева С.
   journal: 'PeerJ 8: e9820'
   doi: 10.7717/peerj.9820
   url: ''
@@ -1067,7 +1067,7 @@ items:
 - type: article
   year: 2020
   title: List of orchidaceae family of the kazakhstan part of the altai mountains
-  authors: Sumbembayev A.A., Danilova A.N., **Абугалиева С.**
+  authors: Sumbembayev A.A., Danilova A.N., Абугалиева С.
   journal: 'Experimental biology 82(1): 87–94'
   doi: 10.26577//eb.2020.v82.i1.07
   url: ''
@@ -1076,7 +1076,7 @@ items:
 - type: article
   year: 2020
   title: Optimization of PCR conditions for Agriophyllum, Haloxylon and Salsola microsatellite markers
-  authors: Favarisova N., Kusmangazinov A., Karelova D., **Yermagambetova M.**, **Абугалиева С.**
+  authors: Favarisova N., Kusmangazinov A., Karelova D., Yermagambetova M., Абугалиева С.
   journal: 'International Journal of Biology and Chemistry 13(1): 57–68'
   doi: 10.26577/ijbch.2020.v13.i1.06
   url: ''
@@ -1085,7 +1085,7 @@ items:
 - type: article
   year: 2020
   title: Phenotypic and genetic variability of a tetraploid wheat collection grown in Kazakhstan
-  authors: '**Затыбеков А.**, **Anuarbek S.**, **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Затыбеков А., Anuarbek S., Абугалиева С., Turuspekov Y.
   journal: 'Vavilov Journal of Genetics and Breeding 24(6): 605–612'
   doi: 10.18699/vj20.654
   url: ''
@@ -1094,7 +1094,7 @@ items:
 - type: article
   year: 2020
   title: PHYLOGENETIC ASSESSMENT OF TREE SPECIES OF ACONITUM L. FROM KAZAKHSTAN BY USING ITS AND MATK MARKERS
-  authors: '**Almerekova S.**, Ivaschenko A., Kaparbay R., Myrzagalieva A., **Turuspekov Y.**'
+  authors: Almerekova S., Ivaschenko A., Kaparbay R., Myrzagalieva A., Turuspekov Y.
   journal: 'EurasianUnionofScientists 2(10(79)): 4–9'
   doi: 10.31618/esu.2413-9335.2020.2.79.1036
   url: ''
@@ -1103,7 +1103,7 @@ items:
 - type: article
   year: 2020
   title: QTL Mapping for Seedling and Adult Plant Resistance to Leaf and Stem Rusts in Pamyati Azieva × Paragon Mapping Population of Bread Wheat
-  authors: '**Genievskaya Y.**, **Абугалиева С.**, Rsaliyev A., Yskakova G., **Turuspekov Y.**'
+  authors: Genievskaya Y., Абугалиева С., Rsaliyev A., Yskakova G., Turuspekov Y.
   journal: 'Agronomy 10(9): 1285'
   doi: 10.3390/agronomy10091285
   url: ''
@@ -1112,7 +1112,7 @@ items:
 - type: article
   year: 2020
   title: Quantitative trait loci for agronomic traits in tetraploid wheat for enhancing grain yield in Kazakhstan environments
-  authors: '**Anuarbek S.**, **Абугалиева С.**, Pecchioni N., Laidò G., Maccaferri M., Tuberosa R., **Turuspekov Y.**'
+  authors: Anuarbek S., Абугалиева С., Pecchioni N., Laidò G., Maccaferri M., Tuberosa R., Turuspekov Y.
   journal: 'PLoS ONE 15(6): e0234863'
   doi: 10.1371/journal.pone.0234863
   url: ''
@@ -1121,7 +1121,7 @@ items:
 - type: article
   year: 2020
   title: SSR-based evaluation of genetic diversity in populations of Agriophyllum squarrosum L. and Agriophyllum minus Fisch. & Mey. collected in South-East Kazakhstan
-  authors: '**Genievskaya Y.**, Karelova D., **Абугалиева С.**, Zhao P., Chen G., **Turuspekov Y.**'
+  authors: Genievskaya Y., Karelova D., Абугалиева С., Zhao P., Chen G., Turuspekov Y.
   journal: 'Vavilov Journal of Genetics and Breeding 24(7): 697–704'
   doi: 10.18699/vj20.664
   url: ''
@@ -1130,7 +1130,7 @@ items:
 - type: article
   year: 2020
   title: Study of changes in anatomical structures of young needles Picea schrenkiana Fisch et C.A. Mey and shoots of Haloxylon bunge species in Kazakhstan
-  authors: '**Yermagambetova M.**, Kusmangazinov A., Kurmanbayeva M.S., Höhn M.'
+  authors: Yermagambetova M., Kusmangazinov A., Kurmanbayeva M.S., Höhn M.
   journal: 'International Journal of Biology and Chemistry 13(1): 47–56'
   doi: 10.26577/ijbch.2020.v13.i1.05
   url: ''
@@ -1139,7 +1139,7 @@ items:
 - type: article
   year: 2020
   title: The molecular taxonomy of three endemic Central Asian species of Ranunculus(Ranunculaceae)
-  authors: '**Almerekova S.**, Щеголева Н.В., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Almerekova S., Щеголева Н.В., Абугалиева С., Turuspekov Y.
   journal: 'PLoS ONE 15(10): e0240121'
   doi: 10.1371/journal.pone.0240121
   url: ''
@@ -1148,7 +1148,7 @@ items:
 - type: article
   year: 2019
   title: Analysis of soybean world collection in conditions of south-eastern Kazakhstan
-  authors: Doszhanova B.N., Didorenko S.V., **Затыбеков А.**, **Turuspekov Y.**, **Абугалиева С.**
+  authors: Doszhanova B.N., Didorenko S.V., Затыбеков А., Turuspekov Y., Абугалиева С.
   journal: 'International Journal of Biology and Chemistry 12(1): 33–40'
   doi: 10.26577/ijbch-2019-1-i5
   url: ''
@@ -1157,7 +1157,7 @@ items:
 - type: article
   year: 2019
   title: Association mapping for agronomic traits in six-rowed spring barley from the USA harvested in Kazakhstan
-  authors: '**Almerekova S.**, Sariev B., Абугалиева А.И., Chudinov V., Sereda G., Тохетова Л., Ortaev A., Цыганков В.И., Blake T.K., Chao S., **Genievskaya Y.**, **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Almerekova S., Sariev B., Абугалиева А.И., Chudinov V., Sereda G., Тохетова Л., Ortaev A., Цыганков В.И., Blake T.K., Chao S., Genievskaya Y., Абугалиева С., Turuspekov Y.
   journal: 'PLoS ONE 14(8): e0221064'
   doi: 10.1371/journal.pone.0221064
   url: ''
@@ -1166,7 +1166,7 @@ items:
 - type: article
   year: 2019
   title: Identification of QTLs for resistance to leaf and stem rusts in bread wheat (Triticum aestivum L.) using a mapping population of ‘Pamyati Azieva × Paragon’
-  authors: '**Genievskaya Y.**, Fedorenko Y., Sarbayev A., **Amalova A.**, **Абугалиева С.**, Griffiths S., **Turuspekov Y.**'
+  authors: Genievskaya Y., Fedorenko Y., Sarbayev A., Amalova A., Абугалиева С., Griffiths S., Turuspekov Y.
   journal: 'Vavilov Journal of Genetics and Breeding 23(7): 887–895'
   doi: 10.18699/vj19.563
   url: ''
@@ -1175,7 +1175,7 @@ items:
 - type: article
   year: 2019
   title: Isolation and characterization of 15 SSR loci for the endangered European tetraploid species Gladiolus palustris (Iridaceae)
-  authors: Malkócs T., **Almerekova S.**, Bereczki J., Cservenka J., Meglécz E., Sramkó G.
+  authors: Malkócs T., Almerekova S., Bereczki J., Cservenka J., Meglécz E., Sramkó G.
   journal: 'Applications in Plant Sciences 7(5): e01245'
   doi: 10.1002/aps3.1245
   url: ''
@@ -1184,7 +1184,7 @@ items:
 - type: article
   year: 2019
   title: Morphological, anatomical structure and molecular phylogenetics of Anthemis trotzkiana claus
-  authors: Izbastina K.S., Kurmanbayeva M., Bazargaliyeva A., Аблайханова Н., Zarina I., Moldakaryzova A., Мухтубаева С., **Turuspekov Y.**
+  authors: Izbastina K.S., Kurmanbayeva M., Bazargaliyeva A., Аблайханова Н., Zarina I., Moldakaryzova A., Мухтубаева С., Turuspekov Y.
   journal: Pakistan Journal of Botany 52(3)
   doi: 10.30848/pjb2020-3(39)
   url: ''
@@ -1193,7 +1193,7 @@ items:
 - type: article
   year: 2019
   title: Phenotypic variation of common wheat mapping population Pamyati Azieva x Paragon in south-east of Kazakhstan
-  authors: '**Amalova A.**, Yermekbayev K., Griffiths S., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Amalova A., Yermekbayev K., Griffiths S., Абугалиева С., Turuspekov Y.
   journal: 'International Journal of Biology and Chemistry 12(1): 11–17'
   doi: 10.26577/ijbch-2019-i1-3
   url: ''
@@ -1202,7 +1202,7 @@ items:
 - type: article
   year: 2019
   title: Resistance of common wheat (Triticum aestivum L.) mapping population Pamyati Azieva × Paragon to leaf and stem rusts in conditions of South-East Kazakhstan
-  authors: '**Genievskaya Y.**, **Amalova A.**, Sarbayev A., Griffths S., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Genievskaya Y., Amalova A., Sarbayev A., Griffths S., Абугалиева С., Turuspekov Y.
   journal: 'Eurasian Journal of Ecology 61(4): 14–23'
   doi: 10.26577/eje.2019.v61.i4.02
   url: ''
@@ -1211,7 +1211,7 @@ items:
 - type: article
   year: 2019
   title: Validation of Bread Wheat KASP Markers in Durum Wheat Lines in Kazakhstan
-  authors: '**Anuarbek S.**, **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Anuarbek S., Абугалиева С., Turuspekov Y.
   journal: 'Proceedings of the Latvian Academy of Sciences Section B Natural Exact and Applied Sciences 73(5): 462–465'
   doi: 10.2478/prolas-2019-0071
   url: ''
@@ -1220,7 +1220,7 @@ items:
 - type: article
   year: 2019
   title: Распространение и характеристика ценопопуляций Amygdalus ledebouriana Schlecht. на территории Нарымского хребта
-  authors: Orazov A., Mukhitdinov N., Myrzagaliyeva A., **Turuspekov Y.**, Shramko G., Кубентаев С.
+  authors: Orazov A., Mukhitdinov N., Myrzagaliyeva A., Turuspekov Y., Shramko G., Кубентаев С.
   journal: 'Experimental biology 78(1): 36–45'
   doi: 10.26577/eb-2019-1-1401
   url: ''
@@ -1229,7 +1229,7 @@ items:
 - type: article
   year: 2018
   title: ANALYSIS OF RESISTANCE TO SEPTORIA GLYCINES IN SOYBEAN WORLD COLLECTION HARVESTED IN SOUTH-EASTERN KAZAKHSTAN
-  authors: '**Затыбеков А.**, Агибаев А., Didorenko S.V., **Абугалиева С.**, **Туруспеков Е.**'
+  authors: Затыбеков А., Агибаев А., Didorenko S.V., Абугалиева С., Туруспеков Е.
   journal: 'Izvestiâ Nacionalʹnoj akademii nauk Respubliki Kazahstan 47(5): 44–52'
   doi: 10.32014/2018.2224-526x.6
   url: ''
@@ -1238,7 +1238,7 @@ items:
 - type: article
   year: 2018
   title: Genetic diversity and population genetic structure of the endangered kazakh endemic Oxytropis almaatensis (fabaceae)
-  authors: '**Almerekova S.**, Szabó Z., Mukhitdinov N., Kurmanbayeva M.S., Abidkulova K.T., Sramkó G.'
+  authors: Almerekova S., Szabó Z., Mukhitdinov N., Kurmanbayeva M.S., Abidkulova K.T., Sramkó G.
   journal: 'Acta Botanica Hungarica 60(3-4): 263–278'
   doi: 10.1556/034.2018.1
   url: ''
@@ -1247,7 +1247,7 @@ items:
 - type: article
   year: 2018
   title: GWAS of a soybean breeding collection from South East and South Kazakhstan for resistance to fungal diseases
-  authors: '**Затыбеков А.**, **Абугалиева С.**, Didorenko S.V., Rsaliyev A., **Turuspekov Y.K.**'
+  authors: Затыбеков А., Абугалиева С., Didorenko S.V., Rsaliyev A., Turuspekov Y.K.
   journal: 'Vavilov Journal of Genetics and Breeding 22(5): 536–543'
   doi: 10.18699/vj18.392
   url: ''
@@ -1256,7 +1256,7 @@ items:
 - type: article
   year: 2018
   title: Marker-trait associations in two-rowed spring barley accessions from Kazakhstan and the USA
-  authors: '**Genievskaya Y.**, **Almerekova S.**, Sariev B., Chudinov V., Тохетова Л., Sereda G., Ortaev A., Цыганков В.И., Blake T.K., Chao S., Sato K., **Абугалиева С.**, **Turuspekov Y.**'
+  authors: Genievskaya Y., Almerekova S., Sariev B., Chudinov V., Тохетова Л., Sereda G., Ortaev A., Цыганков В.И., Blake T.K., Chao S., Sato K., Абугалиева С., Turuspekov Y.
   journal: 'PLoS ONE 13(10): e0205421'
   doi: 10.1371/journal.pone.0205421
   url: ''
@@ -1265,7 +1265,7 @@ items:
 - type: article
   year: 2018
   title: ONTOGENETIC STRUCTURE OF CENOPOPULATIONS OF TULIPA OSTROWSKIANA REGEL IN ZAILIYSKY ALATAU
-  authors: '**Amalova A.**, Kurmanbayeva M.S., **Turuspekov Y.**, Ivashchenko A., Abidkulova K.T.'
+  authors: Amalova A., Kurmanbayeva M.S., Turuspekov Y., Ivashchenko A., Abidkulova K.T.
   journal: 'Eurasian Journal of Ecology 3(56): 101–114'
   doi: 10.26577/eje-2018-3-834
   url: ''
@@ -1274,7 +1274,7 @@ items:
 - type: article
   year: 2018
   title: Phylogenetic Taxonomy of Artemisia L. Species from Kazakhstan Based on Mat k Analyses
-  authors: '**Turuspekov Y.**, **Genievskaya Y.**, Baibulatova A., **Затыбеков А.**, Kotuhov Y., Ishmuratova M.Y., Imanbayeva A.A., **Абугалиева С.**'
+  authors: Turuspekov Y., Genievskaya Y., Baibulatova A., Затыбеков А., Kotuhov Y., Ishmuratova M.Y., Imanbayeva A.A., Абугалиева С.
   journal: 'Proceedings of the Latvian Academy of Sciences Section B Natural Exact and Applied Sciences 72(1): 29–37'
   doi: 10.1515/prolas-2017-0068
   url: ''
@@ -1283,7 +1283,7 @@ items:
 - type: article
   year: 2018
   title: Taxonomic assessment of the Oxytropis species from South-East of Kazakhstan
-  authors: '**Almerekova S.**, **Абугалиева С.**, Mukhitdinov N.'
+  authors: Almerekova S., Абугалиева С., Mukhitdinov N.
   journal: 'Vavilov Journal of Genetics and Breeding 22(2): 285–290'
   doi: 10.18699/vj18.362
   url: ''
@@ -1292,7 +1292,7 @@ items:
 - type: article
   year: 2018
   title: The agronomic performance of sand rice (Agriophyllum squarrosum), a potential semi-arid crop species
-  authors: Zhang J., Zhao J., Zhou Q., Hu J., Ma Y., Zhao X.Q., Zhao P., **Turuspekov Y.**, Xie Z., Chen G.
+  authors: Zhang J., Zhao J., Zhou Q., Hu J., Ma Y., Zhao X.Q., Zhao P., Turuspekov Y., Xie Z., Chen G.
   journal: 'Genetic Resources and Crop Evolution 65(8): 2293–2301'
   doi: 10.1007/s10722-018-0689-3
   url: ''
@@ -1301,7 +1301,7 @@ items:
 - type: article
   year: 2018
   title: Оценка генетического разнообразия сортов твердой пшеницы (Triticum durum Desf.) с использованием микросателлитных маркеров
-  authors: '**Anuarbek S.**, **Абугалиева С.**, **Turuspekov Y.K.**'
+  authors: Anuarbek S., Абугалиева С., Turuspekov Y.K.
   journal: 'Experimental biology 74(1): 88–98'
   doi: 10.26577/eb-2018-1-1318
   url: ''
@@ -1310,7 +1310,7 @@ items:
 - type: article
   year: 2017
   title: Ecological and biological features of cenopopulations of rare and endemic species Oxytropis almaatensis Bajt
-  authors: Mukhitdinov N., As A., **Almerekova S.**, Abidkulova K.T.
+  authors: Mukhitdinov N., As A., Almerekova S., Abidkulova K.T.
   journal: 'Eurasian Journal of Ecology 2(51): 68–81'
   doi: 10.26577/eje-2017-2-768
   url: ''
@@ -1319,7 +1319,7 @@ items:
 - type: article
   year: 2017
   title: GWAS for plant growth stages and yield components in spring wheat (Triticum aestivum L.) harvested in three regions of Kazakhstan
-  authors: '**Turuspekov Y.**, Baibulatova A., Yermekbayev K., Тохетова Л., Chudinov V., Sereda G., Ganal M.W., Griffiths S., **Абугалиева С.**'
+  authors: Turuspekov Y., Baibulatova A., Yermekbayev K., Тохетова Л., Chudinov V., Sereda G., Ganal M.W., Griffiths S., Абугалиева С.
   journal: 'BMC Plant Biology 17(S1): 190'
   doi: 10.1186/s12870-017-1131-2
   url: ''
@@ -1328,7 +1328,7 @@ items:
 - type: article
   year: 2017
   title: GWAS of agronomic traits in soybean collection included in breeding pool in Kazakhstan
-  authors: '**Затыбеков А.**, **Абугалиева С.**, Didorenko S.V., Gerasimova Y., Сидорик И., **Anuarbek S.**, **Turuspekov Y.**'
+  authors: Затыбеков А., Абугалиева С., Didorenko S.V., Gerasimova Y., Сидорик И., Anuarbek S., Turuspekov Y.
   journal: 'BMC Plant Biology 17(S1): 179'
   doi: 10.1186/s12870-017-1125-0
   url: ''
@@ -1337,7 +1337,7 @@ items:
 - type: article
   year: 2017
   title: Morphological description and DNA barcoding study of sand rice (Agriophyllum squarrosum, Chenopodiaceae) collected in Kazakhstan
-  authors: '**Genievskaya Y.**, **Абугалиева С.**, Zhubanysheva A., **Turuspekov Y.**'
+  authors: Genievskaya Y., Абугалиева С., Zhubanysheva A., Turuspekov Y.
   journal: 'BMC Plant Biology 17(S1): 177'
   doi: 10.1186/s12870-017-1132-1
   url: ''
@@ -1346,7 +1346,7 @@ items:
 - type: article
   year: 2017
   title: Phylogenetic and Morphological Analysis of Birch Mice (Genus Sicista, Family Sminthidae, Rodentia) in the Kazak Cradle with Description of a New Species
-  authors: Cserkész T., Fülöp A., **Almerekova S.**, Kondor T., Laczkó L., Sramkó G.
+  authors: Cserkész T., Fülöp A., Almerekova S., Kondor T., Laczkó L., Sramkó G.
   journal: 'Journal of Mammalian Evolution 26(1): 147–163'
   doi: 10.1007/s10914-017-9409-6
   url: ''
@@ -1355,7 +1355,7 @@ items:
 - type: article
   year: 2017
   title: Phylogenetic study of the endemic species Oxytropis almaatensis (Fabaceae) based on nuclear ribosomal DNA ITS sequences
-  authors: '**Almerekova S.**, Mukhitdinov N., **Абугалиева С.**'
+  authors: Almerekova S., Mukhitdinov N., Абугалиева С.
   journal: 'BMC Plant Biology 17(S1): 173'
   doi: 10.1186/s12870-017-1128-x
   url: ''
@@ -1364,7 +1364,7 @@ items:
 - type: article
   year: 2017
   title: Taxonomic assessment of Allium species from Kazakhstan based on ITS and matK markers
-  authors: '**Абугалиева С.**, Volkova L., **Genievskaya Y.**, Ivashchenko A., Kotukhov Y., Sakauova G., **Turuspekov Y.**'
+  authors: Абугалиева С., Volkova L., Genievskaya Y., Ivashchenko A., Kotukhov Y., Sakauova G., Turuspekov Y.
   journal: 'BMC Plant Biology 17(S2): 258'
   doi: 10.1186/s12870-017-1194-0
   url: ''
@@ -1373,7 +1373,7 @@ items:
 - type: article
   year: 2016
   title: Assessment of Soybean Flowering and Seed Maturation Time in Different Latitude Regions of Kazakhstan
-  authors: '**Абугалиева С.**, Didorenko S.V., **Anuarbek S.**, Volkova L., Gerasimova Y., Сидорик И., **Turuspekov Y.**'
+  authors: Абугалиева С., Didorenko S.V., Anuarbek S., Volkova L., Gerasimova Y., Сидорик И., Turuspekov Y.
   journal: 'PLoS ONE 11(12): e0166894'
   doi: 10.1371/journal.pone.0166894
   url: ''
@@ -1382,7 +1382,7 @@ items:
 - type: article
   year: 2016
   title: Biometric data of anatomical structure of vegetative organs of rare, narrowly endemic species Oxytropis almaatensis Bajt. in Trans-Ili Alatau mountains (Kazakhstan)
-  authors: '**Almerekova S.**, Mukhitdinov N., Kurmanbayeva M.S.'
+  authors: Almerekova S., Mukhitdinov N., Kurmanbayeva M.S.
   journal: '68(3): 4–13'
   doi: ''
   url: https://bb.kaznu.kz/index.php/biology/article/download/1197/1138
@@ -1391,7 +1391,7 @@ items:
 - type: article
   year: 2016
   title: Characteristics of some plant communities with participation narrowly endemic species Oxytropis almaatensis Bajt. in Trans-Ili Alatau mountains
-  authors: Амetov А.А., Mukhitdinov N., Abidkulova K.T., **Almerekova S.**, Ydyrys A.
+  authors: Амetov А.А., Mukhitdinov N., Abidkulova K.T., Almerekova S., Ydyrys A.
   journal: 'Eurasian Journal of Ecology 49(4): 86–96'
   doi: 10.26577/eje-2016-4-905
   url: ''
@@ -1400,7 +1400,7 @@ items:
 - type: article
   year: 2016
   title: Genetic architecture of adaptation to novel environmental conditions in a predominantly selfing allopolyploid plant
-  authors: Volis S., Ormanbekova D., Yermekbayev K., **Абугалиева С.**, **Turuspekov Y.**, Shulgina I.
+  authors: Volis S., Ormanbekova D., Yermekbayev K., Абугалиева С., Turuspekov Y., Shulgina I.
   journal: 'Heredity 116(6): 485–490'
   doi: 10.1038/hdy.2016.2
   url: ''
@@ -1409,7 +1409,7 @@ items:
 - type: article
   year: 2016
   title: Genome-wide association study on stem rust resistance in Kazakh spring barley lines
-  authors: '**Turuspekov Y.**, Ormanbekova D., Rsaliyev A., **Абугалиева С.**'
+  authors: Turuspekov Y., Ormanbekova D., Rsaliyev A., Абугалиева С.
   journal: 'BMC Plant Biology 16(S1): 6'
   doi: 10.1186/s12870-015-0686-z
   url: ''
@@ -1418,7 +1418,7 @@ items:
 - type: article
   year: 2016
   title: Problems of study and conservation of flora biodiversity in Kazakhstan
-  authors: Ryabushkina N.A., **Абугалиева С.**, **Turuspekov Y.**
+  authors: Ryabushkina N.A., Абугалиева С., Turuspekov Y.
   journal: Biotechnology Theory and practice
   doi: 10.11134/btp.3.2016.2
   url: ''
@@ -1427,7 +1427,7 @@ items:
 - type: article
   year: 2016
   title: Генотипирование мировой коллекции овса с использованием микросателлитных маркеров
-  authors: Ashimova A.N., Yermekbayev K., **Turuspekov Y.K.**, **Абугалиева С.**
+  authors: Ashimova A.N., Yermekbayev K., Turuspekov Y.K., Абугалиева С.
   journal: '66(1): 134–143'
   doi: ''
   url: https://bb.kaznu.kz/index.php/biology/article/download/1168/1109
@@ -1436,7 +1436,7 @@ items:
 - type: article
   year: 2016
   title: Особенности структуры ценопопуляций редкого, эндемичного растения Заилийского Алатау Oxytropis almaatensis Bajt.
-  authors: Abidkulova K.T., Mukhitdinov N., Амetov А.А., Ivashchenko A., **Almerekova S.**, Ydyrys A.
+  authors: Abidkulova K.T., Mukhitdinov N., Амetov А.А., Ivashchenko A., Almerekova S., Ydyrys A.
   journal: '68(3): 24–33'
   doi: ''
   url: https://bb.kaznu.kz/index.php/biology/article/download/1199/1140
@@ -1445,7 +1445,7 @@ items:
 - type: article
   year: 2016
   title: Фенотипирование сортов яровой мягкой пшеницы Казахстана по показателям качества зерна
-  authors: Абугалиева А.И., **Абугалиева С.**, Chudinov V., **Turuspekov Y.K.**
+  authors: Абугалиева А.И., Абугалиева С., Chudinov V., Turuspekov Y.K.
   journal: '67(2): 34–49'
   doi: ''
   url: https://bb.kaznu.kz/index.php/biology/article/download/1180/1121
@@ -1454,7 +1454,7 @@ items:
 - type: article
   year: 2015
   title: Mutagenesis in Microspore Culture of Brassica napus
-  authors: Zhambakin K., **Затыбеков А.**, Volkov D., Шамекова М.
+  authors: Zhambakin K., Затыбеков А., Volkov D., Шамекова М.
   journal: 'Biotechnology Theory and practice: 20–32'
   doi: 10.11134/btp.3.2015.3
   url: ''
@@ -1463,7 +1463,7 @@ items:
 - type: article
   year: 2015
   title: Phylogenetic analysis of wheat cultivars in Kazakhstan based on the wheat 90 K single nucleotide polymorphism array
-  authors: '**Turuspekov Y.**, Plieske J., Ganal M.W., Akhunov E.D., **Абугалиева С.**'
+  authors: Turuspekov Y., Plieske J., Ganal M.W., Akhunov E.D., Абугалиева С.
   journal: 'Plant Genetic Resources 15(1): 29–35'
   doi: 10.1017/s1479262115000325
   url: ''
@@ -1472,7 +1472,7 @@ items:
 - type: article
   year: 2015
   title: ИСПОЛЬЗОВАНИЕ ИНДУЦИРОВАННОГО ХИМИЧЕСКОГО МУТАГЕНЕЗА ДЛЯ ПОЛУЧЕНИЯ РАСТЕНИЙ С ЗАДАННЫМИ СВОЙСТВАМИ / ҚАЛАҒАН БЕЛГІЛЕРІ БАР ӨСІМДІКТЕРДІ АЛУ ҮШІН ИНДУЦИЯЛАНҒАН ХИМИЯЛЫҚ МУТАГЕНЕЗДІ ҚОЛДАНУ
-  authors: Жамбакин К., Volkov D., **Затыбеков А.**, Шамекова М.
+  authors: Жамбакин К., Volkov D., Затыбеков А., Шамекова М.
   journal: '65(3): 338–345'
   doi: ''
   url: https://bb.kaznu.kz/index.php/biology/article/view/1136
@@ -1481,7 +1481,7 @@ items:
 - type: article
   year: 2015
   title: ПОИСК ДНК-МАРКЕРОВ УСТОЙЧИВОСТИ ЯЧМЕНЯ К СТЕБЛЕВОЙ РЖАВЧИНЕ / АРПАНЫҢ САБАҚТЫҢ ТАТЫНА ТӨЗІМДІЛІГІНІҢ ДНҚ-МАРКЕРЛЕРІН ІЗДЕУ
-  authors: '**Turuspekov Y.K.**, Rsaliyev S., Rsaliev A.S., Yermekbayev K., **Абугалиева С.**'
+  authors: Turuspekov Y.K., Rsaliyev S., Rsaliev A.S., Yermekbayev K., Абугалиева С.
   journal: '65(3): 162–169'
   doi: ''
   url: https://bb.kaznu.kz/index.php/biology/article/download/1112/1063
@@ -1490,7 +1490,7 @@ items:
 - type: article
   year: 2014
   title: Anatomic-Morphological and Biochemical Characteristics of Patrinia intermedia (Horn.) Roem. et Shult in Conditions of the South-East of Kazakhstan
-  authors: '**Almerekova S.**'
+  authors: Almerekova S.
   journal: ''
   doi: ''
   url: http://www.idosi.org/wasj/wasj29(12)14/1.pdf
@@ -1499,7 +1499,7 @@ items:
 - type: article
   year: 2014
   title: Genetic characterization of wild barley populations (Hordeum vulgare ssp. spontaneum) from Kazakhstan based on genome wide SNP analysis
-  authors: '**Turuspekov Y.**, **Абугалиева С.**, Yermekbayev K., Sato K.'
+  authors: Turuspekov Y., Абугалиева С., Yermekbayev K., Sato K.
   journal: 'Ikushugaku zasshi 64(4): 399–403'
   doi: 10.1270/jsbbs.64.399
   url: ''
@@ -1508,7 +1508,7 @@ items:
 - type: article
   year: 2014
   title: THE PROSPECT OF GROWING SAFFLOWER IN KAZAKHSTAN
-  authors: Zhambakin K., Shamekova M., Volkov D., **Затыбеков А.**
+  authors: Zhambakin K., Shamekova M., Volkov D., Затыбеков А.
   journal: Eurasian journal of applied biotechnology
   doi: ''
   url: https://biotechlink.org/index.php/journal/article/view/215
@@ -1517,7 +1517,7 @@ items:
 - type: article
   year: 2014
   title: Variability of nucleotide and amino acid sequences of hordoindoline genes in collection of spring barley from Kazakhstan
-  authors: Volkova L., **Абугалиева С.**, **Turuspekov Y.K.**
+  authors: Volkova L., Абугалиева С., Turuspekov Y.K.
   journal: 'Biotechnology Theory and practice: 48–58'
   doi: 10.11134/btp.2.2014.7
   url: ''
@@ -1526,7 +1526,7 @@ items:
 - type: article
   year: 2014
   title: Перспективы выращивания сафлора в Казахстане
-  authors: Жамбакин К., Шамекова М., Волков Д., **Затыбеков А.**
+  authors: Жамбакин К., Шамекова М., Волков Д., Затыбеков А.
   journal: 'Biotechnology Theory and practice: 4–11'
   doi: 10.11134/btp.1.2014.1
   url: ''
@@ -1535,7 +1535,7 @@ items:
 - type: article
   year: 2014
   title: СОДЕРЖАНИЕ FE, ZN И S В ЗЕРНЕ ПОПУЛЯЦИИ ДИГАПЛОИДНЫХ ЛИНИЙ МЯГКОЙ ПШЕНИЦЫ CHINESE SPRING × SQ1
-  authors: Абугалиева А.И., **Абугалиева С.**, Кворри С.А., **Turuspekov Y.**, Чакмак И., Savin T., Ганеев В.А.
+  authors: Абугалиева А.И., Абугалиева С., Кворри С.А., Turuspekov Y., Чакмак И., Savin T., Ганеев В.А.
   journal: 'DOAJ (DOAJ: Directory of Open Access Journals) 16: 894–901'
   doi: ''
   url: https://doaj.org/article/00400c56765549e2b2affb7601c34365
@@ -1544,7 +1544,7 @@ items:
 - type: article
   year: 2013
   title: Genotype × environment interaction patterns for grain yield of spring barley in different regions of Kazakhstan
-  authors: '**Turuspekov Y.**, Sariev B., Chudinov V., Sereda G., Тохетова Л., Ortaev A., Цыганков В.И., Doszhanov M., Volis S., **Абугалиева С.**'
+  authors: Turuspekov Y., Sariev B., Chudinov V., Sereda G., Тохетова Л., Ortaev A., Цыганков В.И., Doszhanov M., Volis S., Абугалиева С.
   journal: 'Russian Journal of Genetics 49(2): 196–205'
   doi: 10.1134/s1022795413020129
   url: ''
@@ -1553,7 +1553,7 @@ items:
 - type: article
   year: 2013
   title: Genotype ∞ Environment Interaction Patterns for Grain Yield of Spring Barley in Different Regions of Kazakhstan
-  authors: '**Turuspekov Y.**, Sariev B., Chudinov V., Sereda G., Тохетова Л., Ortaev A., Цыганков В.И., Doszhanov M., Volis S., **Абугалиева С.**'
+  authors: Turuspekov Y., Sariev B., Chudinov V., Sereda G., Тохетова Л., Ortaev A., Цыганков В.И., Doszhanov M., Volis S., Абугалиева С.
   journal: 'Генетика 49(2): 224–234'
   doi: 10.7868/s0016675813020124
   url: ''
@@ -1562,7 +1562,7 @@ items:
 - type: article
   year: 2013
   title: Формирование рабочей коллекции для создания отечественных сортов рапса
-  authors: Жамбакин К., Шамекова М., Пилюк Я., Волков Д., **Затыбеков А.**, Хавкин Э.
+  authors: Жамбакин К., Шамекова М., Пилюк Я., Волков Д., Затыбеков А., Хавкин Э.
   journal: Biotechnology Theory and practice
   doi: 10.11134/btp.3.2012.13
   url: ''
@@ -1571,7 +1571,7 @@ items:
 - type: article
   year: 2012
   title: Генотипирование коммерческих сортов яровой мягкой пшеницы казахстана с использованием микросателлитных днк-маркеров
-  authors: '**Абугалиева С.**, Волкова Л., Ермекбаев К., Yermekbayev K.'
+  authors: Абугалиева С., Волкова Л., Ермекбаев К., Yermekbayev K.
   journal: Biotechnology Theory and practice
   doi: 10.11134/btp.2.2012.4
   url: ''

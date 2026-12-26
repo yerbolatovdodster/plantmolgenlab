@@ -90,22 +90,13 @@ def short_name(display_name):
     return f"{parts[-1]} {initials}"
 
 
-def name_key(name):
-    """'Turuspekov Y.K.' → 'turuspekov y' (фамилия и первая буква имени)"""
-    surname, _, initials = name.partition(" ")
-    return f"{surname} {initials[:1]}".lower()
-
-
-def format_authors(authorships, lab_orcids, lab_names=(), limit=15):
+def format_authors(authorships, limit=15):
     names = []
     for a in authorships or []:
         author = a.get("author") or {}
         name = short_name(author.get("display_name"))
         if not name:
             continue
-        # у части авторов в OpenAlex нет ORCID, поэтому сверяем и имя из карточки сотрудника
-        if clean_orcid(author.get("orcid")) in lab_orcids or name_key(name) in lab_names:
-            name = f"**{name}**"  # сотрудники лаборатории выделяются жирным
         names.append(name)
     if len(names) > limit:
         names = names[:limit] + ["et al."]
@@ -137,7 +128,7 @@ def strip_tags(t):
     return re.sub(r"<[^>]+>", "", t or "").strip()
 
 
-def convert(works_by_orcid, lab_orcids, lab_names=()):
+def convert(works_by_orcid):
     seen, items = {}, []
     for orcid, works in works_by_orcid.items():
         for w in works:
@@ -161,7 +152,7 @@ def convert(works_by_orcid, lab_orcids, lab_names=()):
                 "type": "book" if wtype in BOOK_TYPES else "article",
                 "year": w.get("publication_year"),
                 "title": title,
-                "authors": format_authors(w.get("authorships"), lab_orcids, lab_names),
+                "authors": format_authors(w.get("authorships")),
                 "journal": format_source(w),
                 "doi": doi,
                 "url": "" if doi else ((w.get("primary_location") or {}).get("landing_page_url") or ""),
@@ -186,8 +177,7 @@ def main(getter=http_get_json, out_path=OUT):
         print(f"{orcid}: {len(works)} работ в OpenAlex")
         works_by_orcid[orcid] = works
 
-    lab_names = {name_key(short_name(m.get("name_en"))) for m in team.get("members", []) if clean_orcid(m.get("orcid")) and " " in (m.get("name_en") or "")}
-    items = convert(works_by_orcid, lab_orcids, lab_names)
+    items = convert(works_by_orcid)
     header = (
         "# ФАЙЛ СОЗДАЁТСЯ АВТОМАТИЧЕСКИ (scripts/fetch_publications.py, раз в неделю).\n"
         "# Не редактируйте его вручную — изменения будут перезаписаны.\n"
