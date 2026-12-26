@@ -1,0 +1,27 @@
+{{- /* Методы направления. Данные — data/methods.yaml. Своя картинка (image) заменяет временную схему (assets/methods/<scheme>-<язык>.svg). */ -}}
+{{- $lang := site.Language.Lang -}}
+{{- $items := slice -}}
+{{- if .File }}{{ $items = where (hugo.Data.methods.items | default slice) "direction" .File.ContentBaseName }}{{ end -}}
+{{- with $items -}}
+<section class="methods" aria-labelledby="meth-h">
+  <h2 id="meth-h">{{ i18n "methods" }}</h2>
+  {{- range . }}
+  {{- $title := or (index . (printf "title_%s" $lang)) .title_ru -}}
+  {{- $text := or (index . (printf "text_%s" $lang)) .text_ru -}}
+  {{- $caption := index . (printf "caption_%s" $lang) -}}
+  {{- $svg := "" -}}
+  {{- if and .scheme (not .image) }}{{ with resources.Get (printf "methods/%s-%s.svg" .scheme $lang) }}{{ $svg = .Content }}{{ end }}{{ end }}
+  <section class="method">
+    <h3>{{ $title }}</h3>
+    <div class="method-row{{ if not (or .image $svg) }} method-row-text{{ end }}">
+      <div class="method-text">{{ $text | markdownify }}</div>
+      {{- if .image }}
+      <figure><img src="{{ strings.TrimPrefix "/" .image | relURL }}" alt="{{ or $caption $title }}" loading="lazy">{{ with $caption }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+      {{- else if $svg }}
+      <figure>{{ $svg | safeHTML }}<figcaption>{{ i18n "scheme" }}</figcaption></figure>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+</section>
+{{- end -}}

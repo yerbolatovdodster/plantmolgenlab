@@ -472,6 +472,43 @@ content:
       - {value: plum, label: Сливовый}
   - {name: crops, label: Культуры, type: string, list: true}
   - {name: body, label: Текст, type: rich-text}
+- name: methods
+  label: Методы (на страницах направлений)
+  type: file
+  path: data/methods.yaml
+  fields:
+  - name: items
+    label: Методы
+    type: object
+    list: true
+    fields:
+    - name: direction
+      label: Направление
+      type: select
+      options:
+        values:
+        - {value: genomic-breeding, label: Геномная селекция}
+        - {value: wild-flora, label: Биоразнообразие флоры}
+    - {name: title_ru, label: Название (рус), type: string, required: true}
+    - {name: title_kk, label: Атауы (қаз), type: string}
+    - {name: title_en, label: Title (eng), type: string}
+    - {name: text_ru, label: Текст (рус), type: text}
+    - {name: text_kk, label: Мәтін (қаз), type: text}
+    - {name: text_en, label: Text (eng), type: text}
+    - {name: image, label: Своя картинка (заменит временную схему), type: image}
+    - {name: caption_ru, label: Подпись к картинке (рус), type: string}
+    - {name: caption_kk, label: Қолтаңба (қаз), type: string}
+    - {name: caption_en, label: Caption (eng), type: string}
+    - name: scheme
+      label: Временная схема (если нет своей картинки)
+      type: select
+      options:
+        values:
+        - {value: barcoding, label: ДНК-баркодирование}
+        - {value: genomics, label: Сравнительная геномика}
+        - {value: phylogeny, label: Филогенетика}
+        - {value: population, label: Популяционная генетика}
+        - {value: herbarium, label: Гербарий и база данных}
 - name: featured
   label: Избранные публикации (на страницах направлений)
   type: file

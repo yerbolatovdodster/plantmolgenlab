@@ -17,7 +17,7 @@
   </div>
   {{ if eq .Kind "section" }}{{ partial "subgroups.html" . }}{{ end }}
   {{ partial "spotlight.html" . }}
-  {{ if eq .Section "research" }}{{ partial "featured-pubs.html" . }}{{ end }}
+  {{ if eq .Section "research" }}{{ partial "methods.html" . }}{{ partial "featured-pubs.html" . }}{{ end }}
   {{ if .Params.app_button }}
   <p class="page-actions">
     <a class="btn" href="{{ site.Params.appURL }}">{{ i18n "open_app" }}</a>

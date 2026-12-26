@@ -1279,3 +1279,27 @@ h3 { font-size: 1.08rem; }
   .hero-cloud { grid-template-columns: minmax(0, 1fr); }
   .hero-words { margin-block: 12px 0; max-width: 470px; }
 }
+
+/* ── Методы на страницах направлений ── */
+.methods { margin-top: var(--space); clear: both; position: relative; z-index: 1; }
+.methods > h2 { margin-bottom: 24px; }
+.method { margin-bottom: 44px; }
+.method:last-child { margin-bottom: 0; }
+.method h3 {
+  margin: 0 0 22px; padding: 11px 18px; border: 1px solid var(--line); border-radius: 10px;
+  font-size: 1.16rem; font-weight: 600;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--k2) 30%, var(--bg)), var(--surface) 75%);
+}
+.method-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.method-row-text { grid-template-columns: minmax(0, 1fr); }
+.method-text { padding-left: 18px; }
+.method-text p { margin: 0 0 14px; max-width: 56ch; }
+.method figure { margin: 0; }
+.method figure svg, .method figure img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); }
+.method figure svg { padding: 14px; }
+.method svg text { font-family: var(--sans); fill: var(--ink); }
+.method figcaption { margin-top: 8px; font-size: .86rem; color: var(--muted); }
+@media (max-width: 760px) {
+  .method-row { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .method-text { padding-left: 0; }
+}

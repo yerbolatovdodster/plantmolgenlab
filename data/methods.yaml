@@ -1,0 +1,107 @@
+# Методы на страницах направлений. Если image пусто, показывается временная схема (scheme).
+items:
+- direction: wild-flora
+  title_ru: ДНК-баркодирование
+  title_kk: ДНҚ-баркодтау
+  title_en: DNA barcoding
+  text_ru: |-
+    Короткие участки ДНК работают как штрихкод: по ним можно определить вид, даже если внешне растения очень похожи. Мы используем ядерный участок ITS и хлоропластный ген *matK*.
+
+    Пример: [систематика видов *Allium* Казахстана](https://doi.org/10.1186/s12870-017-1194-0).
+  text_kk: |-
+    ДНҚ-ның қысқа бөліктері штрих-код сияқты жұмыс істейді: өсімдіктер сырттай өте ұқсас болса да, олар арқылы түрді анықтауға болады. Біз ядролық ITS аймағын және хлоропласттық *matK* генін қолданамыз.
+
+    Мысал: [Қазақстандағы *Allium* түрлерінің систематикасы](https://doi.org/10.1186/s12870-017-1194-0).
+  text_en: |-
+    Short stretches of DNA work like a barcode: they identify a species even when plants look very similar. We use the nuclear ITS region and the chloroplast gene *matK*.
+
+    Example: [taxonomy of *Allium* species from Kazakhstan](https://doi.org/10.1186/s12870-017-1194-0).
+  image: ''
+  caption_ru: ''
+  caption_kk: ''
+  caption_en: ''
+  scheme: barcoding
+- direction: wild-flora
+  title_ru: Сравнительная геномика
+  title_kk: Салыстырмалы геномика
+  title_en: Comparative genomics
+  text_ru: |-
+    Мы собираем и аннотируем полные хлоропластные геномы, а затем сравниваем их у близких видов: строение, состав генов, повторы. Так находятся самые изменчивые участки, из которых можно сделать новые маркеры.
+
+    Примеры: [семь видов *Juniperus*](https://doi.org/10.1371/journal.pone.0295550), [семь видов *Tulipa*](https://doi.org/10.3390/ijms25147874), [двенадцать видов *Allium*](https://doi.org/10.1038/s41598-026-58942-9).
+  text_kk: |-
+    Біз хлоропласттың толық геномдарын құрастырып, аннотациялаймыз, содан кейін жақын түрлердің геномдарын салыстырамыз: құрылысы, гендер құрамы, қайталанулары. Осылайша жаңа маркерлер жасауға болатын ең өзгергіш аймақтар табылады.
+
+    Мысалдар: [*Juniperus* туысының жеті түрі](https://doi.org/10.1371/journal.pone.0295550), [*Tulipa* туысының жеті түрі](https://doi.org/10.3390/ijms25147874), [*Allium* туысының он екі түрі](https://doi.org/10.1038/s41598-026-58942-9).
+  text_en: |-
+    We assemble and annotate complete chloroplast genomes, then compare them between related species: structure, gene content and repeats. This reveals the most variable regions, which can become new markers.
+
+    Examples: [seven *Juniperus* species](https://doi.org/10.1371/journal.pone.0295550), [seven *Tulipa* species](https://doi.org/10.3390/ijms25147874), [twelve *Allium* species](https://doi.org/10.1038/s41598-026-58942-9).
+  image: ''
+  caption_ru: ''
+  caption_kk: ''
+  caption_en: ''
+  scheme: genomics
+- direction: wild-flora
+  title_ru: Молекулярная филогенетика
+  title_kk: Молекулалық филогенетика
+  title_en: Molecular phylogenetics
+  text_ru: |-
+    По последовательностям ДНК мы строим деревья родства и выясняем, как связаны виды, когда они разошлись и как расселялись. Для этого мы анализируем хлоропластные геномы и ядерные гены.
+
+    Примеры: [время расхождения и биогеография видов *Iris*](https://doi.org/10.3389/fpls.2026.1860819), [неполная сортировка линий и поток генов у *Allium*](https://doi.org/10.1186/s12870-026-09260-9).
+  text_kk: |-
+    ДНҚ тізбектері бойынша біз туыстық ағаштарын құрып, түрлердің қалай байланысқанын, қашан ажырағанын және қалай таралғанын анықтаймыз. Ол үшін хлоропласт геномдары мен ядролық гендерді талдаймыз.
+
+    Мысалдар: [*Iris* түрлерінің ажырау уақыты және биогеографиясы](https://doi.org/10.3389/fpls.2026.1860819), [*Allium* туысындағы линиялардың толық емес сұрыпталуы және ген ағыны](https://doi.org/10.1186/s12870-026-09260-9).
+  text_en: |-
+    We build evolutionary trees from DNA sequences to learn how species are related, when they diverged and how they spread. For this we analyse chloroplast genomes and nuclear genes.
+
+    Examples: [divergence times and biogeography of *Iris* species](https://doi.org/10.3389/fpls.2026.1860819), [incomplete lineage sorting and gene flow in *Allium*](https://doi.org/10.1186/s12870-026-09260-9).
+  image: ''
+  caption_ru: ''
+  caption_kk: ''
+  caption_en: ''
+  scheme: phylogeny
+- direction: wild-flora
+  title_ru: Популяционная генетика
+  title_kk: Популяциялық генетика
+  title_en: Population genetics
+  text_ru: |-
+    С помощью микросателлитных маркеров (SSR) мы измеряем генетическое разнообразие популяций и смотрим, насколько они отличаются друг от друга. Это помогает понять, какие популяции важнее всего сохранить.
+
+    Примеры: [*Juniperus seravschanica*](https://doi.org/10.3390/plants12162961), [*Tulipa alberti* и *T. greigii*](https://doi.org/10.3390/plants13182667).
+  text_kk: |-
+    Микросателлиттік маркерлер (SSR) арқылы біз популяциялардың генетикалық алуантүрлілігін өлшеп, олардың бір-бірінен қаншалықты ерекшеленетінін зерттейміз. Бұл қай популяцияларды сақтау маңыздырақ екенін түсінуге көмектеседі.
+
+    Мысалдар: [*Juniperus seravschanica*](https://doi.org/10.3390/plants12162961), [*Tulipa alberti* және *T. greigii*](https://doi.org/10.3390/plants13182667).
+  text_en: |-
+    With microsatellite (SSR) markers we measure the genetic diversity of populations and how much they differ from one another. This helps show which populations matter most for conservation.
+
+    Examples: [*Juniperus seravschanica*](https://doi.org/10.3390/plants12162961), [*Tulipa alberti* and *T. greigii*](https://doi.org/10.3390/plants13182667).
+  image: ''
+  caption_ru: ''
+  caption_kk: ''
+  caption_en: ''
+  scheme: population
+- direction: wild-flora
+  title_ru: Цифровой гербарий и база данных
+  title_kk: Цифрлық гербарий және дерекқор
+  title_en: Digital herbarium and database
+  text_ru: |-
+    Собранные сведения о растениях мы публикуем в открытой базе [kazflora.kz](https://kazflora.kz). В ней 481 запись: название на латыни, русском и казахском, семейство и регион.
+
+    Для части образцов есть и последовательности ДНК по маркерам ITS и *matK*, так что ботаническое описание связано с генетическими данными.
+  text_kk: |-
+    Өсімдіктер туралы жиналған мәліметтерді біз ашық [kazflora.kz](https://kazflora.kz) дерекқорында жариялаймыз. Онда 481 жазба бар: латын, орыс және қазақ тілдеріндегі атауы, тұқымдасы және аймағы.
+
+    Үлгілердің бір бөлігі үшін ITS және *matK* маркерлері бойынша ДНҚ тізбектері де бар, сондықтан ботаникалық сипаттама генетикалық деректермен байланысқан.
+  text_en: |-
+    We publish the plant data we collect in the open database [kazflora.kz](https://kazflora.kz). It holds 481 records with Latin, Russian and Kazakh names, family and region.
+
+    Some samples also have ITS and *matK* DNA sequences, which links the botanical description to genetic data.
+  image: ''
+  caption_ru: ''
+  caption_kk: ''
+  caption_en: ''
+  scheme: herbarium
