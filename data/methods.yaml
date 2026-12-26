@@ -132,6 +132,7 @@ items:
       Examples: [*Juniperus
       seravschanica*](https://doi.org/10.3390/plants12162961), [*Tulipa alberti*
       and *T. greigii*](https://doi.org/10.3390/plants13182667).
+    image: /images/Снимок экрана 2026-12-26 220914.png
     scheme: population
   - direction: wild-flora
     title_ru: Цифровой гербарий и база данных
@@ -139,12 +140,12 @@ items:
     title_en: Digital herbarium and database
     text_ru: >-
       Собранные сведения о растениях мы публикуем в открытой базе
-      [kazflora.kz](https://kazflora.kz). В ней 481 запись: название на латыни,
-      русском и казахском, семейство и регион.
+      [kazflora.kz](https://kazflora.kz). В ней более 480 записей: название на
+      латыни, русском и казахском, семейство и регион.
 
 
-      Для части образцов есть и последовательности ДНК по маркерам ITS и *matK*,
-      так что ботаническое описание связано с генетическими данными.
+      Для части образцов имеется последовательности ДНК по маркерам ITS и
+      *matK*.
     text_kk: >-
       Өсімдіктер туралы жиналған мәліметтерді біз ашық
       [kazflora.kz](https://kazflora.kz) дерекқорында жариялаймыз. Онда 481
@@ -163,4 +164,5 @@ items:
 
       Some samples also have ITS and *matK* DNA sequences, which links the
       botanical description to genetic data.
+    image: /images/ДНК-баркодирование.jpg
     scheme: herbarium
