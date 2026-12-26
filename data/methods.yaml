@@ -1,174 +1,295 @@
 items:
-  - direction: wild-flora
-    title_ru: ДНК-баркодирование
-    title_kk: ДНҚ-баркодтау
-    title_en: DNA barcoding
-    text_ru: >-
-      Короткие участки ДНК работают как штрихкод: по ним можно определить вид,
-      даже если внешне растения очень похожи. Мы используем ядерный участок ITS
-      и хлоропластный ген *matK*.
+- direction: wild-flora
+  title_ru: ДНК-баркодирование
+  title_kk: ДНҚ-баркодтау
+  title_en: DNA barcoding
+  text_ru: >-
+    ДНК-баркодирование — метод видовой идентификации, основанный на анализе коротких
+    стандартизированных участков генома. Он особенно важен для таксономически сложных
+    групп, в которых морфологические признаки изменчивы, перекрываются у близких видов
+    или доступны только в определённой фазе развития растения.
 
 
-      Пример: [систематика видов *Allium*
-      Казахстана](https://doi.org/10.1186/s12870-017-1194-0).
-    text_kk: >-
-      ДНҚ-ның қысқа бөліктері штрих-код сияқты жұмыс істейді: өсімдіктер сырттай
-      өте ұқсас болса да, олар арқылы түрді анықтауға болады. Біз ядролық ITS
-      аймағын және хлоропласттық *matK* генін қолданамыз.
+    В работе используются маркеры с разным типом наследования: внутренний транскрибируемый
+    спейсер ядерной рибосомной ДНК (ITS) и ген хлоропластного генома *matK*. Их совместный
+    анализ повышает надёжность определения вида и позволяет выявлять возможные случаи
+    гибридизации, при которых ядерные и хлоропластные данные расходятся.
 
 
-      Мысал: [Қазақстандағы *Allium* түрлерінің
-      систематикасы](https://doi.org/10.1186/s12870-017-1194-0).
-    text_en: >-
-      Short stretches of DNA work like a barcode: they identify a species even
-      when plants look very similar. We use the nuclear ITS region and the
-      chloroplast gene *matK*.
+    Исследование включает выделение геномной ДНК, амплификацию целевых участков методом
+    ПЦР, секвенирование, множественное выравнивание последовательностей и оценку внутри-
+    и межвидовой изменчивости. Полученные последовательности служат эталонами для
+    идентификации эндемичных, редких и исчезающих видов флоры Казахстана.
+  text_kk: >-
+    ДНҚ-баркодтау — геномның қысқа стандартталған аймақтарын талдауға негізделген
+    түрді анықтау әдісі. Ол морфологиялық белгілері өзгергіш, жақын түрлерде ұқсас
+    немесе өсімдік дамуының белгілі бір кезеңінде ғана байқалатын таксономиялық күрделі
+    топтар үшін ерекше маңызды.
 
 
-      Example: [taxonomy of *Allium* species from
-      Kazakhstan](https://doi.org/10.1186/s12870-017-1194-0).
-    below: false
-    scheme: barcoding
-  - direction: wild-flora
-    title_ru: Сравнительная геномика
-    title_kk: Салыстырмалы геномика
-    title_en: Comparative genomics
-    text_ru: >-
-      Мы собираем и аннотируем полные хлоропластные геномы, а затем сравниваем
-      их у близких видов: строение, состав генов, повторы. Так находятся самые
-      изменчивые участки, из которых можно сделать новые маркеры.
+    Жұмыста тұқым қуалау типі әртүрлі маркерлер қолданылады: ядролық рибосомалық ДНҚ-ның
+    ішкі транскрипцияланатын спейсері (ITS) және хлоропласт геномының *matK* гені.
+    Оларды бірге талдау түрді анықтаудың сенімділігін арттырады және ядролық пен хлоропласттық
+    деректер сәйкес келмейтін ықтимал будандасу жағдайларын анықтауға мүмкіндік береді.
 
 
-      Примеры: [семь видов
-      *Juniperus*](https://doi.org/10.1371/journal.pone.0295550), [семь видов
-      *Tulipa*](https://doi.org/10.3390/ijms25147874), [двенадцать видов
-      *Allium*](https://doi.org/10.1038/s41598-026-58942-9).
-    text_kk: >-
-      Біз хлоропласттың толық геномдарын құрастырып, аннотациялаймыз, содан
-      кейін жақын түрлердің геномдарын салыстырамыз: құрылысы, гендер құрамы,
-      қайталанулары. Осылайша жаңа маркерлер жасауға болатын ең өзгергіш
-      аймақтар табылады.
+    Зерттеу геномдық ДНҚ бөліп алуды, нысаналы аймақтарды ПТР әдісімен амплификациялауды,
+    секвенирлеуді, тізбектерді көптік туралауды және түрішілік пен түраралық өзгергіштікті
+    бағалауды қамтиды. Алынған тізбектер Қазақстан флорасының эндемик, сирек және
+    жойылып бара жатқан түрлерін анықтауда эталон ретінде қолданылады.
+  text_en: >-
+    DNA barcoding is a method of species identification based on short, standardised
+    regions of the genome. It is particularly valuable in taxonomically complex groups,
+    where morphological characters are variable, overlap between related species,
+    or can be observed only at a certain developmental stage.
 
 
-      Мысалдар: [*Juniperus* туысының жеті
-      түрі](https://doi.org/10.1371/journal.pone.0295550), [*Tulipa* туысының
-      жеті түрі](https://doi.org/10.3390/ijms25147874), [*Allium* туысының он
-      екі түрі](https://doi.org/10.1038/s41598-026-58942-9).
-    text_en: >-
-      We assemble and annotate complete chloroplast genomes, then compare them
-      between related species: structure, gene content and repeats. This reveals
-      the most variable regions, which can become new markers.
+    We use markers with different modes of inheritance: the internal transcribed spacer
+    of nuclear ribosomal DNA (ITS) and the chloroplast gene *matK*. Analysing them
+    together makes identification more reliable and helps to reveal possible hybridisation,
+    in which nuclear and chloroplast data disagree.
 
 
-      Examples: [seven *Juniperus*
-      species](https://doi.org/10.1371/journal.pone.0295550), [seven *Tulipa*
-      species](https://doi.org/10.3390/ijms25147874), [twelve *Allium*
-      species](https://doi.org/10.1038/s41598-026-58942-9).
-    image: /images/Снимок экрана 2026-12-26 204806.png
-    below: false
-    scheme: genomics
-  - direction: wild-flora
-    title_ru: Молекулярная филогенетика
-    title_kk: Молекулалық филогенетика
-    title_en: Molecular phylogenetics
-    text_ru: >-
-      По последовательностям ДНК мы строим деревья родства и выясняем, как
-      связаны виды, когда они разошлись и как расселялись. Для этого мы
-      анализируем хлоропластные геномы и ядерные гены.
+    The workflow includes extraction of genomic DNA, PCR amplification of the target
+    regions, sequencing, multiple sequence alignment, and assessment of variation
+    within and between species. The resulting sequences serve as references for identifying
+    endemic, rare and endangered species of the flora of Kazakhstan.
+  below: false
+  scheme: barcoding
+- direction: wild-flora
+  title_ru: Сравнительная геномика
+  title_kk: Салыстырмалы геномика
+  title_en: Comparative genomics
+  text_ru: >-
+    Сравнительная геномика позволяет изучать эволюцию растений на уровне целых геномов,
+    а не отдельных маркеров. Основным объектом служит хлоропластный геном: благодаря
+    консервативной структуре, небольшому размеру и, как правило, однородительскому
+    наследованию он удобен для сопоставления близкородственных видов.
 
 
-      Примеры: [время расхождения и биогеография видов
-      *Iris*](https://doi.org/10.3389/fpls.2026.1860819), [неполная сортировка
-      линий и поток генов у
-      *Allium*](https://doi.org/10.1186/s12870-026-09260-9).
-    text_kk: >-
-      ДНҚ тізбектері бойынша біз туыстық ағаштарын құрып, түрлердің қалай
-      байланысқанын, қашан ажырағанын және қалай таралғанын анықтаймыз. Ол үшін
-      хлоропласт геномдары мен ядролық гендерді талдаймыз.
+    Полные последовательности хлоропластных геномов получают методом высокопроизводительного
+    секвенирования с последующей сборкой и аннотацией. Сравнительный анализ охватывает
+    размер и структуру генома, состав и порядок генов, границы инвертированных повторов,
+    а также распределение микросателлитных и других повторяющихся последовательностей.
 
 
-      Мысалдар: [*Iris* түрлерінің ажырау уақыты және
-      биогеографиясы](https://doi.org/10.3389/fpls.2026.1860819), [*Allium*
-      туысындағы линиялардың толық емес сұрыпталуы және ген
-      ағыны](https://doi.org/10.1186/s12870-026-09260-9).
-    text_en: >-
-      We build evolutionary trees from DNA sequences to learn how species are
-      related, when they diverged and how they spread. For this we analyse
-      chloroplast genomes and nuclear genes.
+    Оценка нуклеотидного разнообразия вдоль генома выявляет наиболее изменчивые участки.
+    Они рассматриваются как потенциальные молекулярные маркеры для разграничения видов,
+    филогенетических реконструкций и изучения природных популяций.
+  text_kk: >-
+    Салыстырмалы геномика өсімдіктер эволюциясын жекелеген маркерлер емес, тұтас геномдар
+    деңгейінде зерттеуге мүмкіндік береді. Негізгі нысан — хлоропласт геномы: құрылымының
+    консервативтілігі, шағын көлемі және әдетте бір ата-анадан берілуі арқасында ол
+    жақын туыс түрлерді салыстыруға қолайлы.
 
 
-      Examples: [divergence times and biogeography of *Iris*
-      species](https://doi.org/10.3389/fpls.2026.1860819), [incomplete lineage
-      sorting and gene flow in
-      *Allium*](https://doi.org/10.1186/s12870-026-09260-9).
-    image: /images/allium_dated_tree_clean.svg
-    below: false
-    scheme: phylogeny
-  - direction: wild-flora
-    title_ru: Популяционная генетика
-    title_kk: Популяциялық генетика
-    title_en: Population genetics
-    text_ru: >-
-      С помощью микросателлитных маркеров (SSR) мы измеряем генетическое
-      разнообразие популяций и смотрим, насколько они отличаются друг от друга.
-      Это помогает понять, какие популяции важнее всего сохранить.
+    Хлоропласт геномдарының толық тізбектері жоғары өнімді секвенирлеу, одан кейінгі
+    құрастыру және аннотациялау арқылы алынады. Салыстырмалы талдау геномның көлемі
+    мен құрылымын, гендердің құрамы мен орналасу ретін, инверсияланған қайталанулардың
+    шекараларын, сондай-ақ микросателлиттік және басқа да қайталанатын тізбектердің
+    таралуын қамтиды.
 
 
-      Примеры: [*Juniperus
-      seravschanica*](https://doi.org/10.3390/plants12162961), [*Tulipa alberti*
-      и *T. greigii*](https://doi.org/10.3390/plants13182667).
-    text_kk: >-
-      Микросателлиттік маркерлер (SSR) арқылы біз популяциялардың генетикалық
-      алуантүрлілігін өлшеп, олардың бір-бірінен қаншалықты ерекшеленетінін
-      зерттейміз. Бұл қай популяцияларды сақтау маңыздырақ екенін түсінуге
-      көмектеседі.
+    Геном бойындағы нуклеотидтік алуантүрлілікті бағалау ең өзгергіш аймақтарды анықтайды.
+    Олар түрлерді ажыратуға, филогенетикалық реконструкцияларға және табиғи популяцияларды
+    зерттеуге арналған әлеуетті молекулалық маркерлер ретінде қарастырылады.
+  text_en: >-
+    Comparative genomics makes it possible to study plant evolution at the level of
+    whole genomes rather than individual markers. Our main focus is the chloroplast
+    genome: its conserved structure, small size and generally uniparental inheritance
+    make it well suited to comparing closely related species.
 
 
-      Мысалдар: [*Juniperus
-      seravschanica*](https://doi.org/10.3390/plants12162961), [*Tulipa alberti*
-      және *T. greigii*](https://doi.org/10.3390/plants13182667).
-    text_en: >-
-      With microsatellite (SSR) markers we measure the genetic diversity of
-      populations and how much they differ from one another. This helps show
-      which populations matter most for conservation.
+    Complete chloroplast genome sequences are obtained by high-throughput sequencing
+    followed by assembly and annotation. The comparative analysis covers genome size
+    and structure, gene content and order, the boundaries of the inverted repeats,
+    and the distribution of microsatellites and other repetitive sequences.
 
 
-      Examples: [*Juniperus
-      seravschanica*](https://doi.org/10.3390/plants12162961), [*Tulipa alberti*
-      and *T. greigii*](https://doi.org/10.3390/plants13182667).
-    image: /images/research/population-structure-map.png
-    below: true
-    scheme: population
-  - direction: wild-flora
-    title_ru: Цифровой гербарий и база данных
-    title_kk: Цифрлық гербарий және дерекқор
-    title_en: Digital herbarium and database
-    text_ru: >-
-      Собранные сведения о растениях мы публикуем в открытой базе
-      [kazflora.kz](https://kazflora.kz). В ней более 480 записей: название на
-      латыни, русском и казахском, семейство и регион.
+    Estimating nucleotide diversity along the genome reveals its most variable regions.
+    These are considered as candidate molecular markers for species delimitation,
+    phylogenetic reconstruction and studies of natural populations.
+  image: /images/Снимок экрана 2026-12-26 204806.png
+  below: false
+  scheme: genomics
+- direction: wild-flora
+  title_ru: Молекулярная филогенетика
+  title_kk: Молекулалық филогенетика
+  title_en: Molecular phylogenetics
+  text_ru: >-
+    Молекулярная филогенетика восстанавливает родственные связи и историю возникновения
+    видов по последовательностям ДНК. Исследования проводятся на таксономически сложных
+    группах флоры Казахстана с использованием полных хлоропластных геномов и наборов
+    ядерных генов.
 
 
-      Для части образцов имеется последовательности ДНК по маркерам ITS и
-      *matK*.
-    text_kk: >-
-      Өсімдіктер туралы жиналған мәліметтерді біз ашық
-      [kazflora.kz](https://kazflora.kz) дерекқорында жариялаймыз. Онда 481
-      жазба бар: латын, орыс және қазақ тілдеріндегі атауы, тұқымдасы және
-      аймағы.
+    Филогенетические деревья строят методом максимального правдоподобия, а при анализе
+    множества ядерных генов применяют также методы, основанные на мультивидовой коалесцентной
+    модели. Сопоставление отдельных генных деревьев с деревом видов позволяет оценить
+    их несогласованность и разграничить её основные причины: неполную сортировку предковых
+    линий и поток генов между видами.
 
 
-      Үлгілердің бір бөлігі үшін ITS және *matK* маркерлері бойынша ДНҚ
-      тізбектері де бар, сондықтан ботаникалық сипаттама генетикалық деректермен
-      байланысқан.
-    text_en: >-
-      We publish the plant data we collect in the open database
-      [kazflora.kz](https://kazflora.kz). It holds 481 records with Latin,
-      Russian and Kazakh names, family and region.
+    Время расхождения линий оценивают с помощью молекулярных часов, калиброванных
+    по палеонтологическим данным. Датированные деревья сопоставляют с геологическими
+    и климатическими событиями, такими как регрессия Паратетиса, поднятие гор и глобальное
+    похолодание, что помогает реконструировать историю формирования флоры Центральной
+    Азии.
+  text_kk: >-
+    Молекулалық филогенетика ДНҚ тізбектері бойынша түрлердің туыстық байланыстарын
+    және пайда болу тарихын қалпына келтіреді. Зерттеулер Қазақстан флорасының таксономиялық
+    күрделі топтарында хлоропласттың толық геномдары мен ядролық гендер жиынтығын
+    пайдалана отырып жүргізіледі.
 
 
-      Some samples also have ITS and *matK* DNA sequences, which links the
-      botanical description to genetic data.
-    image: /images/ДНК-баркодирование.jpg
-    below: false
-    scheme: herbarium
+    Филогенетикалық ағаштар максималды шындыққа ұқсастық әдісімен құрылады, ал көптеген
+    ядролық гендерді талдауда көптүрлік коалесценция моделіне негізделген әдістер
+    де қолданылады. Жекелеген гендердің ағаштарын түрлер ағашымен салыстыру олардың
+    сәйкессіздігін бағалауға және оның негізгі себептерін ажыратуға мүмкіндік береді:
+    арғы линиялардың толық емес сұрыпталуы және түрлер арасындағы ген ағыны.
+
+
+    Линиялардың ажырау уақыты палеонтологиялық деректермен калибрленген молекулалық
+    сағат көмегімен бағаланады. Даталанған ағаштар Паратетистің регрессиясы, таулардың
+    көтерілуі және жаһандық салқындау сияқты геологиялық және климаттық оқиғалармен
+    салыстырылады, бұл Орталық Азия флорасының қалыптасу тарихын қалпына келтіруге
+    көмектеседі.
+  text_en: >-
+    Molecular phylogenetics reconstructs the relationships and evolutionary history
+    of species from DNA sequences. We study taxonomically complex groups of the flora
+    of Kazakhstan using complete chloroplast genomes and sets of nuclear genes.
+
+
+    Phylogenetic trees are inferred by maximum likelihood; for analyses of many nuclear
+    genes we also apply methods based on the multispecies coalescent model. Comparing
+    individual gene trees with the species tree makes it possible to assess discordance
+    and to distinguish its main causes: incomplete lineage sorting and gene flow between
+    species.
+
+
+    Divergence times are estimated with molecular clocks calibrated by fossil evidence.
+    The dated trees are then compared with geological and climatic events, such as
+    the regression of the Paratethys Sea, mountain uplift and global cooling, which
+    helps to reconstruct how the flora of Central Asia was formed.
+  image: /images/allium_dated_tree_clean.svg
+  below: false
+  scheme: phylogeny
+- direction: wild-flora
+  title_ru: Популяционная генетика
+  title_kk: Популяциялық генетика
+  title_en: Population genetics
+  text_ru: >-
+    Популяционная генетика изучает распределение генетической изменчивости внутри
+    природных популяций и между ними. Для редких и эндемичных видов такие данные имеют
+    прямое природоохранное значение: снижение разнообразия и изоляция популяций уменьшают
+    их способность адаптироваться к изменениям среды.
+
+
+    Генотипирование проводится с использованием полиморфных микросателлитных маркеров
+    (SSR). Для каждой популяции рассчитывают число и эффективное число аллелей, индекс
+    Шеннона, долю полиморфных локусов и индекс генетического разнообразия Нея. Соотношение
+    внутри- и межпопуляционной изменчивости оценивают методом анализа молекулярной
+    дисперсии (AMOVA).
+
+
+    Генетическую структуру изучают с помощью байесовской кластеризации, анализа главных
+    координат (PCoA) и построения дендрограмм. Сопоставление выявленных кластеров
+    с географическим положением популяций позволяет определить группы, наиболее важные
+    для сохранения генофонда вида, и обосновать меры их охраны.
+  text_kk: >-
+    Популяциялық генетика генетикалық өзгергіштіктің табиғи популяциялар ішінде және
+    олардың арасында таралуын зерттейді. Сирек және эндемик түрлер үшін мұндай деректердің
+    табиғатты қорғаудағы маңызы тікелей: алуантүрліліктің төмендеуі мен популяциялардың
+    оқшаулануы олардың орта өзгерістеріне бейімделу қабілетін азайтады.
+
+
+    Генотиптеу полиморфты микросателлиттік маркерлер (SSR) арқылы жүргізіледі. Әр
+    популяция үшін аллельдер саны мен тиімді саны, Шеннон индексі, полиморфты локустардың
+    үлесі және Нейдің генетикалық алуантүрлілік индексі есептеледі. Популяция ішіндегі
+    және популяциялар арасындағы өзгергіштіктің арақатынасы молекулалық дисперсияны
+    талдау (AMOVA) әдісімен бағаланады.
+
+
+    Генетикалық құрылым байестік кластерлеу, негізгі координаталар талдауы (PCoA)
+    және дендрограммалар құру арқылы зерттеледі. Анықталған кластерлерді популяциялардың
+    географиялық орналасуымен салыстыру түрдің генофондын сақтау үшін ең маңызды топтарды
+    анықтауға және оларды қорғау шараларын негіздеуге мүмкіндік береді.
+  text_en: >-
+    Population genetics examines how genetic variation is distributed within and among
+    natural populations. For rare and endemic species such data are directly relevant
+    to conservation, because loss of diversity and isolation reduce the ability of
+    populations to adapt to environmental change.
+
+
+    Genotyping is carried out with polymorphic microsatellite (SSR) markers. For each
+    population we calculate the number and effective number of alleles, Shannon’s
+    information index, the percentage of polymorphic loci and Nei’s genetic diversity
+    index. The partitioning of variation within and among populations is assessed
+    by analysis of molecular variance (AMOVA).
+
+
+    Genetic structure is studied using Bayesian clustering, principal coordinate analysis
+    (PCoA) and dendrograms. Comparing the inferred clusters with the geographic location
+    of populations helps to identify the groups most important for preserving the
+    gene pool of a species and to justify conservation measures.
+  image: /images/research/population-structure-map.png
+  below: true
+  scheme: population
+- direction: wild-flora
+  title_ru: Цифровой гербарий и база данных
+  title_kk: Цифрлық гербарий және дерекқор
+  title_en: Digital herbarium and database
+  text_ru: >-
+    Документирование биоразнообразия требует объединения ботанических и молекулярно-генетических
+    данных в единой системе. С этой целью создана открытая база данных «Биоразнообразие
+    флоры Казахстана» — [kazflora.kz](https://kazflora.kz), посвящённая эндемичным,
+    редким, исчезающим и хозяйственно ценным видам.
+
+
+    Каталог содержит более 480 записей. Для каждой указаны идентификационный номер,
+    семейство, род и вид, названия на латинском, русском и казахском языках, а также
+    регион распространения. Для части образцов имеются нуклеотидные последовательности
+    маркеров ITS и *matK*.
+
+
+    Связь ботанического описания с последовательностями ДНК делает базу справочным
+    ресурсом для видовой идентификации, таксономических исследований и планирования
+    охраны генетических ресурсов растений. База создана в сотрудничестве с ботаническими
+    садами, национальными парками и заповедниками Казахстана.
+  text_kk: >-
+    Биоалуантүрлілікті құжаттау ботаникалық және молекулалық-генетикалық деректерді
+    бірыңғай жүйеге біріктіруді талап етеді. Осы мақсатта эндемик, сирек, жойылып
+    бара жатқан және шаруашылық маңызы бар түрлерге арналған «Қазақстан флорасының
+    биоалуантүрлілігі» ашық дерекқоры — [kazflora.kz](https://kazflora.kz) құрылды.
+
+
+    Каталогта 480-нен астам жазба бар. Әрқайсысында сәйкестендіру нөмірі, тұқымдасы,
+    туысы және түрі, латын, орыс және қазақ тілдеріндегі атаулары, сондай-ақ таралу
+    аймағы көрсетілген. Үлгілердің бір бөлігі үшін ITS және *matK* маркерлерінің нуклеотидтік
+    тізбектері бар.
+
+
+    Ботаникалық сипаттаманың ДНҚ тізбектерімен байланысы дерекқорды түрлерді анықтауға,
+    таксономиялық зерттеулерге және өсімдіктердің генетикалық ресурстарын қорғауды
+    жоспарлауға арналған анықтамалық ресурсқа айналдырады. Дерекқор Қазақстанның ботаникалық
+    бақтарымен, ұлттық саябақтарымен және қорықтарымен бірлесіп жасалған.
+  text_en: >-
+    Documenting biodiversity requires botanical and molecular genetic data to be brought
+    together in a single system. For this purpose we created the open database “Biodiversity
+    of the Flora of Kazakhstan”, [kazflora.kz](https://kazflora.kz), which covers
+    endemic, rare, endangered and economically valuable species.
+
+
+    The catalogue contains more than 480 records. Each gives an identification number,
+    the family, genus and species, the Latin, Russian and Kazakh names, and the region
+    of distribution. Nucleotide sequences of the ITS and *matK* markers are available
+    for some of the samples.
+
+
+    Linking botanical descriptions to DNA sequences makes the database a reference
+    resource for species identification, taxonomic research and planning the conservation
+    of plant genetic resources. It was developed together with botanical gardens,
+    national parks and nature reserves of Kazakhstan.
+  image: /images/ДНК-баркодирование.jpg
+  below: false
+  scheme: herbarium
