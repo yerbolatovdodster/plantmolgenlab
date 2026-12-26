@@ -90,14 +90,73 @@ def short_name(display_name):
     return f"{parts[-1]} {initials}"
 
 
-def format_authors(authorships, limit=15):
-    names = []
-    for a in authorships or []:
-        author = a.get("author") or {}
-        name = short_name(author.get("display_name"))
-        if not name:
-            continue
-        names.append(name)
+CYR = re.compile(r"[\u0400-\u04FF]")
+TRANSLIT = dict(zip(
+    "абвгдеёжзийклмнопрстуфхцчшщъыьэюяәғқңөұүһі",
+    ["a", "b", "v", "g", "d", "e", "e", "zh", "z", "i", "y", "k", "l", "m", "n", "o", "p", "r", "s", "t", "u", "f",
+     "kh", "ts", "ch", "sh", "shch", "", "y", "", "e", "yu", "ya", "a", "g", "k", "n", "o", "u", "u", "h", "i"]))
+
+
+def translit(s):
+    out = []
+    for ch in s:
+        lat = TRANSLIT.get(ch.lower())
+        out.append(ch if lat is None else (lat.capitalize() if ch.isupper() else lat))
+    return "".join(out)
+
+
+def raw_to_short(raw):
+    """Имя в том виде, как напечатано в статье → 'Фамилия И.'; '' если это не латиница или формат неясен."""
+    raw = re.sub(r"[\d*†‡]+", "", raw or "").strip(" ,;")
+    if not raw or CYR.search(raw):
+        return ""
+    if "," in raw:                                  # 'Turuspekov, Yerlan'
+        surname, _, given = raw.partition(",")
+        raw = f"{given.strip()} {surname.strip()}"
+    parts = raw.replace(".", ". ").split()
+    if len(parts) < 2:
+        return ""
+    def initial(p):
+        return len(p.rstrip(".")) == 1
+    if initial(parts[-1]) and not initial(parts[0]):  # 'Turuspekov Y. K.'
+        parts = parts[1:] + parts[:1]
+    if initial(parts[-1]):
+        return ""
+    if parts[-1].isupper():
+        parts[-1] = parts[-1].title()
+    return short_name(" ".join(parts))
+
+
+def latin_names(works_by_orcid):
+    """id автора в OpenAlex → самое частое латинское написание его имени в статьях."""
+    seen = {}
+    for works in works_by_orcid.values():
+        for w in works:
+            for a in w.get("authorships") or []:
+                name = raw_to_short(a.get("raw_author_name"))
+                if name:
+                    c = seen.setdefault((a.get("author") or {}).get("id"), {})
+                    c[name] = c.get(name, 0) + 1
+    return {k: max(sorted(c), key=c.get) for k, c in seen.items()}
+
+
+def author_name(a, team_names, latin):
+    """Имя автора всегда латиницей (в профилях OpenAlex часть имён записана кириллицей)."""
+    author = a.get("author") or {}
+    orcid = clean_orcid(author.get("orcid"))
+    if orcid in team_names:                         # сотрудник: пишем как в карточке на сайте
+        return short_name(team_names[orcid])
+    shown = author.get("display_name") or ""
+    for full in team_names.values():                # 'Genievskaya Yuliya' → 'Yuliya Genievskaya'
+        if shown.lower().split() == full.lower().split()[::-1]:
+            return short_name(full)
+    if not CYR.search(shown):
+        return short_name(shown)
+    return raw_to_short(a.get("raw_author_name")) or latin.get(author.get("id")) or short_name(translit(shown))
+
+
+def format_authors(authorships, team_names, latin, limit=15):
+    names = [n for n in (author_name(a, team_names, latin) for a in authorships or []) if n]
     if len(names) > limit:
         names = names[:limit] + ["et al."]
     return ", ".join(names)
@@ -128,7 +187,8 @@ def strip_tags(t):
     return re.sub(r"<[^>]+>", "", t or "").strip()
 
 
-def convert(works_by_orcid):
+def convert(works_by_orcid, team_names=None):
+    team_names, latin = team_names or {}, latin_names(works_by_orcid)
     seen, items = {}, []
     for orcid, works in works_by_orcid.items():
         for w in works:
@@ -152,7 +212,7 @@ def convert(works_by_orcid):
                 "type": "book" if wtype in BOOK_TYPES else "article",
                 "year": w.get("publication_year"),
                 "title": title,
-                "authors": format_authors(w.get("authorships")),
+                "authors": format_authors(w.get("authorships"), team_names, latin),
                 "journal": format_source(w),
                 "doi": doi,
                 "url": "" if doi else ((w.get("primary_location") or {}).get("landing_page_url") or ""),
@@ -177,7 +237,8 @@ def main(getter=http_get_json, out_path=OUT):
         print(f"{orcid}: {len(works)} работ в OpenAlex")
         works_by_orcid[orcid] = works
 
-    items = convert(works_by_orcid)
+    team_names = {clean_orcid(m.get("orcid")): m["name_en"] for m in team.get("members", []) if clean_orcid(m.get("orcid")) and m.get("name_en")}
+    items = convert(works_by_orcid, team_names)
     header = (
         "# ФАЙЛ СОЗДАЁТСЯ АВТОМАТИЧЕСКИ (scripts/fetch_publications.py, раз в неделю).\n"
         "# Не редактируйте его вручную — изменения будут перезаписаны.\n"
