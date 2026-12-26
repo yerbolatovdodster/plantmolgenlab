@@ -35,7 +35,8 @@ MAILTO = os.environ.get("OPENALEX_MAILTO", "ipbbkz@gmail.com")  # «вежлив
 FROM_YEAR = int(os.environ.get("PUBS_FROM_YEAR", "2010"))      # статьи старше не берём
 
 # Типы OpenAlex, которые показываем на сайте
-KEEP_TYPES = {"article", "review", "book", "book-chapter", "letter"}
+# data-paper — статьи о данных (например, Data in Brief)
+KEEP_TYPES = {"article", "review", "book", "book-chapter", "letter", "data-paper"}
 BOOK_TYPES = {"book", "book-chapter"}
 
 ORCID_RE = re.compile(r"\d{4}-\d{4}-\d{4}-\d{3}[\dX]")
