@@ -9,12 +9,12 @@
     {{ with .Params.topics }}<ul class="chips">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
     {{ with .Params.intro }}<p class="page-intro">{{ . }}</p>{{ end }}
   </header>
-  {{ if .Params.hero }}</div></div>
+  {{ if .Params.hero }}{{ with .Params.hero_art }}<div class="hero-art-box"><img class="hero-art" src="{{ strings.TrimPrefix "/" . | relURL }}" alt=""></div>{{ end }}</div></div>
 <article class="page page-after-hero wrap">{{ end }}
   {{ with .Params.image }}<img class="page-image" src="{{ strings.TrimPrefix "/" . | relURL }}" alt="">{{ end }}
-  <div class="side-zone{{ with .Params.bg }} has-side-bg{{ end }}"{{ with .Params.bg }} style="--side-bg: url('{{ strings.TrimPrefix "/" . | relURL }}')"{{ end }}>
+  {{ if .Content }}<div class="side-zone{{ with .Params.bg }} has-side-bg{{ end }}"{{ with .Params.bg }} style="--side-bg: url('{{ strings.TrimPrefix "/" . | relURL }}')"{{ end }}>
   <div class="prose">{{ .Content }}</div>
-  </div>
+  </div>{{ end }}
   {{ if eq .Kind "section" }}{{ partial "subgroups.html" . }}{{ end }}
   {{ partial "spotlight.html" . }}
   {{ if eq .Section "research" }}{{ partial "methods.html" . }}{{ partial "featured-pubs.html" . }}{{ end }}

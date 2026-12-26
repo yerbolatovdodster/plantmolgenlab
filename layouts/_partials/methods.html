@@ -13,7 +13,7 @@
   {{- if and .scheme (not .image) }}{{ with resources.Get (printf "methods/%s-%s.svg" .scheme $lang) }}{{ $svg = .Content }}{{ end }}{{ end }}
   <section class="method">
     <h3>{{ $title }}</h3>
-    <div class="method-row{{ if not (or .image $svg) }} method-row-text{{ end }}">
+    <div class="method-row{{ if not (or .image $svg) }} method-row-text{{ else if .below }} method-row-below{{ end }}">
       <div class="method-text">{{ $text | markdownify }}</div>
       {{- if .image }}
       <figure><img src="{{ strings.TrimPrefix "/" .image | relURL }}" alt="{{ or $caption $title }}" loading="lazy">{{ with $caption }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>

@@ -311,6 +311,7 @@ content:
   - {name: intro, label: Вступительный абзац (в шапке страницы), type: text}
   - {name: topics, label: Метки, type: string, list: true}
   - {name: hero, label: Фото в шапке (широкий пейзаж), type: image}
+  - {name: hero_art, label: Картинка в шапке справа (с прозрачным фоном), type: image}
   - {name: bg, label: Иллюстрация справа от текста, type: image}
   - {name: body, label: Текст, type: rich-text}
 - name: research-kk
@@ -326,6 +327,7 @@ content:
   - {name: intro, label: Вступительный абзац (в шапке страницы), type: text}
   - {name: topics, label: Метки, type: string, list: true}
   - {name: hero, label: Фото в шапке (широкий пейзаж), type: image}
+  - {name: hero_art, label: Картинка в шапке справа (с прозрачным фоном), type: image}
   - {name: bg, label: Иллюстрация справа от текста, type: image}
   - {name: body, label: Текст, type: rich-text}
 - name: research-en
@@ -341,6 +343,7 @@ content:
   - {name: intro, label: Вступительный абзац (в шапке страницы), type: text}
   - {name: topics, label: Метки, type: string, list: true}
   - {name: hero, label: Фото в шапке (широкий пейзаж), type: image}
+  - {name: hero_art, label: Картинка в шапке справа (с прозрачным фоном), type: image}
   - {name: bg, label: Иллюстрация справа от текста, type: image}
   - {name: body, label: Текст, type: rich-text}
 - name: gb-ru
@@ -496,6 +499,7 @@ content:
     - {name: text_kk, label: Мәтін (қаз), type: text}
     - {name: text_en, label: Text (eng), type: text}
     - {name: image, label: Своя картинка (заменит временную схему), type: image}
+    - {name: below, label: Картинка под текстом во всю ширину, type: boolean}
     - {name: caption_ru, label: Подпись к картинке (рус), type: string}
     - {name: caption_kk, label: Қолтаңба (қаз), type: string}
     - {name: caption_en, label: Caption (eng), type: string}

@@ -1303,3 +1303,37 @@ h3 { font-size: 1.08rem; }
   .method-row { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .method-text { padding-left: 0; }
 }
+
+/* ── Методы: широкая картинка под текстом ── */
+.method-row-below { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.method-row-below .method-text p { max-width: 80ch; }
+.method-row-below figure img { padding: clamp(8px, 1.5vw, 20px); background: #fff; }
+
+/* ── Картинка поверх пейзажа в шапке (гербарий с сиквенсами) ── */
+.page-hero:has(.hero-art) > .wrap { position: relative; align-self: stretch; }
+.page-after-hero > .methods:first-child { margin-top: 0; }
+@media (min-width: 861px) {
+  .page-hero:has(.hero-art) { min-height: clamp(470px, 40vw, 580px); }
+  .page-hero:has(.hero-art) .page-head { padding-bottom: 56px; }
+  .page-hero:has(.hero-art) > .wrap { --art: clamp(360px, 44vw, 670px); }
+  /* светлая дымка, чтобы тёмные листья читались на фоне леса */
+  .page-hero:has(.hero-art) > .wrap::before {
+    content: ""; position: absolute; z-index: -1; top: -60px; bottom: -40px;
+    width: calc(var(--art) * 1.3); right: calc(var(--art) * -.28);
+    background: radial-gradient(closest-side, color-mix(in srgb, var(--bg) 88%, transparent) 0%, color-mix(in srgb, var(--bg) 74%, transparent) 50%, transparent 100%);
+  }
+  /* картинка обрезана снизу по краю шапки */
+  .hero-art-box {
+    position: absolute; inset: 0 -400px 0 0; overflow: hidden; pointer-events: none;
+    -webkit-mask: linear-gradient(0deg, transparent 0, #000 90px); mask: linear-gradient(0deg, transparent 0, #000 90px);
+  }
+  .hero-art {
+    position: absolute; width: var(--art); height: auto; top: calc(var(--art) * -.035); right: calc(400px - var(--art) * .22);
+    -webkit-mask: linear-gradient(90deg, transparent 4%, #000 18%); mask: linear-gradient(90deg, transparent 4%, #000 18%);
+  }
+}
+@media (max-width: 860px) {
+  .page-hero:has(.hero-art) { align-items: stretch; }
+  .page-hero:has(.hero-art) .page-head { padding-bottom: 12px; }
+  .hero-art { display: block; width: min(100%, 340px); height: auto; margin: 0 auto 12px; }
+}

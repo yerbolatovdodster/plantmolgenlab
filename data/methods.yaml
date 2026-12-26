@@ -133,7 +133,8 @@ items:
       Examples: [*Juniperus
       seravschanica*](https://doi.org/10.3390/plants12162961), [*Tulipa alberti*
       and *T. greigii*](https://doi.org/10.3390/plants13182667).
-    image: /images/Снимок экрана 2026-12-26 220914.png
+    image: /images/research/population-structure-map.png
+    below: true
     scheme: population
   - direction: wild-flora
     title_ru: Цифровой гербарий и база данных
