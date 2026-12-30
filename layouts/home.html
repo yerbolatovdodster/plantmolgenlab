@@ -45,6 +45,8 @@
 
 <section class="app-band wrap" aria-labelledby="app-h">
   <div class="app-panel">
+    {{/* Анимированная схема пайплайна (assets/pipeline/croppop-metro.svg), стили — .app-metro в main.css */}}
+    {{ with resources.Get "pipeline/croppop-metro.svg" }}{{ .Content | safeHTML }}{{ end }}
     <div>
       <h2 id="app-h">CropPopStructure</h2>
       {{ with .Params.app_text }}<p>{{ . }}</p>{{ end }}
