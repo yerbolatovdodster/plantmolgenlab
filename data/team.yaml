@@ -166,9 +166,9 @@ members:
   - name: Ваше имя
     name_en: Your name
     group: students
-    role_ru: Лаборант
-    role_kk: Зертханашы
-    role_en: Laboratory assistant
+    role_ru: Будущий член команды
+    role_kk: Ұжымның болашақ мүшесі
+    role_en: Future member
     bio_ru: Будущий член команды
     bio_kk: Ұжымның болашақ мүшесі
     bio_en: Future member
