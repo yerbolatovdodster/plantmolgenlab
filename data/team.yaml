@@ -35,53 +35,53 @@ members:
     photo: /images/turuspekov.jpg
   - name: Абугалиева Сауле Изтелеуовна
     name_en: Saule Abugalieva
-    orcid: 0000-0002-9748-507X
     group: staff
     role_ru: Главный научный сотрудник, д.б.н., профессор
     role_kk: Бас ғылыми қызметкер, б.ғ.д., профессор
     role_en: Chief researcher, DSc, Professor
+    orcid: 0000-0002-9748-507X
   - name: Альмерекова Шырын Семизбайкызы
     name_en: Shyryn Almerekova
-    orcid: 0000-0002-6079-264X
     group: staff
     role_ru: Ведущий научный сотрудник, PhD, ассоциированный профессор
     role_kk: Жетекші ғылыми қызметкер, PhD, қауымдастырылған профессор
     role_en: Leading researcher, PhD, Associate Professor
+    orcid: 0000-0002-6079-264X
   - name: Затыбеков Алибек Камзабекович
     name_en: Alibek Zatybekov
-    orcid: 0000-0003-4310-5753
     group: staff
     role_ru: Ведущий научный сотрудник, PhD, ассоциированный профессор
     role_kk: Жетекші ғылыми қызметкер, PhD, қауымдастырылған профессор
     role_en: Leading researcher, PhD, Associate Professor
+    orcid: 0000-0003-4310-5753
   - name: Ануарбек Шынар Нурланкызы
     name_en: Shynar Anuarbek
-    orcid: 0000-0002-8673-9820
     group: staff
     role_ru: Научный сотрудник, PhD
     role_kk: Ғылыми қызметкер, PhD
     role_en: Researcher, PhD
+    orcid: 0000-0002-8673-9820
   - name: Амалова Акерке Ыкласкызы
     name_en: Akerke Amalova
-    orcid: 0000-0002-7903-3467
     group: staff
     role_ru: Научный сотрудник, PhD
     role_kk: Ғылыми қызметкер, PhD
     role_en: Researcher, PhD
+    orcid: 0000-0002-7903-3467
   - name: Гениевская Юлия Анатольевна
     name_en: Yuliya Genievskaya
-    orcid: 0000-0001-5987-2952
     group: staff
     role_ru: Научный сотрудник, PhD
     role_kk: Ғылыми қызметкер, PhD
     role_en: Researcher, PhD
+    orcid: 0000-0001-5987-2952
   - name: Ермагамбетова Молдир Макаткызы
     name_en: Moldir Yermagambetova
-    orcid: 0000-0002-4737-2384
     group: staff
     role_ru: Научный сотрудник, PhD
     role_kk: Ғылыми қызметкер, PhD
     role_en: Researcher, PhD
+    orcid: 0000-0002-4737-2384
   - name: Аружан
     name_en: Aruzhan
     group: phd
@@ -114,11 +114,11 @@ members:
     role_en: Laboratory assistant, PhD student, MSc
   - name: Ибраимов Алан Мадиярович
     name_en: Alan Ibraimov
-    orcid: 0009-0007-1244-5209
     group: masters
     role_ru: Лаборант, магистрант, бакалавр
     role_kk: Зертханашы, магистрант, бакалавр
     role_en: Laboratory assistant, Master's student, BSc
+    orcid: 0009-0007-1244-5209
   - name: Гулин Александр
     name_en: Alexander Gulin
     group: masters
@@ -127,11 +127,11 @@ members:
     role_en: Laboratory assistant, Master's student, BSc
   - name: Ерболатов Данияр Ерболатулы
     name_en: Daniyar Yerbolatov
-    orcid: 0009-0000-6060-0145
     group: masters
     role_ru: Лаборант, магистрант, бакалавр
     role_kk: Зертханашы, магистрант, бакалавр
     role_en: Laboratory assistant, Master's student, BSc
+    orcid: 0009-0000-6060-0145
     photo: /images/photo_dna_background.png
   - name: Гожамбердиева Наргиз
     name_en: Nargiz Gozhamberdieva
@@ -163,6 +163,15 @@ members:
     role_ru: Лаборант, студент
     role_kk: Зертханашы, студент
     role_en: Laboratory assistant, undergraduate student
+  - name: Ваше имя
+    name_en: Your name
+    group: students
+    role_ru: Лаборант
+    role_kk: Зертханашы
+    role_en: Laboratory assistant
+    bio_ru: Будущий член команды
+    bio_kk: Ұжымның болашақ мүшесі
+    bio_en: Future member
   - name: Ермекбаев Канат Абайевич
     name_en: Kanat Yermekbayev
     group: alumni
